@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-28T14:28:11Z",
+  "as_of": "2026-11-28T21:51:06Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -101,16 +101,16 @@
         "published": "2026-11-24T18:24:27Z"
       },
       {
-        "title": "Leaker Cyberleek Releases The Xbox Build Executable for GTA 6",
-        "outlet": "80 Level",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVc1ZmdkX0JXSFVTUkZSa3VrSGl3QVFwaWhCVkozU2VMSE90ejBJQUlRUmpMaFlzVjlqdU1LVHJKUVJrcThtNExWR2ltZV93SzdOeVdlSE5jc055MWswT1NucUhSRDViLWFDRmRocVM4N0pZeFkyck5kWXpuNnRscTlKZzZjT2RjU0lhQg?oc=5",
-        "published": "2026-11-24T12:38:35Z"
-      },
-      {
         "title": "Cyberleek claims modders could get GTA 6 running on PC within a week after reported Xbox build leak",
         "outlet": "TweakTown",
         "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOTBSZGdpTDFwZEhrNVAxNkxMWS1Ta1Z0TDhlTFpqNi11RHdfdjRHcGZXUGdGVEZBOWNXMWtpMXhUYU92Yzk1ckNVb2dFYV9mUU1fVEp6TEZoMXNkNFNWRjk5Vl9xS0JIanRIcFZmMUZELVhwcnhkZHdsZy1xdFRBWUhCYlE0SnJsVkY0bFlOMHBBU1NMb3pDeVIwLS1tc0RFRFA0eWlPVzJnN3ZMTUNoUmlFMVRZRW9wTVVxN2NCM0laVEVFRkYxc2RlTlVlN0JXV2duUkxOTkZzV2VrdWM3bExR?oc=5",
         "published": "2026-11-22T16:10:02Z"
+      },
+      {
+        "title": "Hex Package Manager Warns of Potential Data Breach",
+        "outlet": "SecurityWeek",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQnJvaElyVzd6UE1JWEI3ckZWZzQ4dkNtNVBUd21nUklmLVVKVHJiSEZ5azA4c004V0pHTFBLUUNzLTBMUHlpRElwcmRnWW54NThnQ0l4VHJ5MnhVdUZoUXZHN0xMY0NSRjVOaXh2bFo1RmNDQnNWMnVNT3FSbjJBblV2cWNTOTQ?oc=5",
+        "published": "2026-11-27T07:44:49Z"
       },
       {
         "title": "September 2026 Healthcare Data Breach Report",
@@ -125,10 +125,10 @@
         "published": "2026-11-23T16:59:54Z"
       },
       {
-        "title": "Hex Package Manager Warns of Potential Data Breach",
-        "outlet": "SecurityWeek",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQnJvaElyVzd6UE1JWEI3ckZWZzQ4dkNtNVBUd21nUklmLVVKVHJiSEZ5azA4c004V0pHTFBLUUNzLTBMUHlpRElwcmRnWW54NThnQ0l4VHJ5MnhVdUZoUXZHN0xMY0NSRjVOaXh2bFo1RmNDQnNWMnVNT3FSbjJBblV2cWNTOTQ?oc=5",
-        "published": "2026-11-27T07:44:49Z"
+        "title": "StanChart’s Crypto Custody Unit Suffers Data Breach",
+        "outlet": "Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPelp2M0xxeVgzWWkweXg0OWRHcllEdGluMFZmYjRpVnlvNERpVWNPNGJpc1liMEhOZFBKTldNOGI3b3A5aUdnWHktSTV3cTZiWThKZGJ0c1Z5Sk56amFQZmhEUEc3U041ODI2V2NCT3VmY2ppdFVjUWx2d0RRZHdtOUpIcEpTUzNfZWRLTmdwNUVINDFaUktROW9pRW9DbnVjS3dmUQ?oc=5",
+        "published": "2026-11-26T12:24:38Z"
       }
     ]
   },
