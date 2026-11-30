@@ -1,16 +1,24 @@
 {
-  "as_of": "2026-11-29T20:50:09Z",
+  "as_of": "2026-11-30T02:55:19Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
     "api": "https://haveibeenpwned.com/api/v3/breaches",
-    "catalog_total": 1055,
-    "breaches_2026": 95,
-    "pwn_2026": 302075053,
-    "added_2026": 120,
-    "added_7d": 1,
-    "added_30d": 7,
+    "catalog_total": 1056,
+    "breaches_2026": 96,
+    "pwn_2026": 302212588,
+    "added_2026": 121,
+    "added_7d": 2,
+    "added_30d": 8,
     "latest": [
+      {
+        "name": "Decathlon",
+        "title": "Decathlon",
+        "added": "2026-11-29T23:50:14Z",
+        "breach_date": "2026-11-22",
+        "pwn_count": 137535,
+        "url": "https://haveibeenpwned.com/PwnedWebsites#Decathlon"
+      },
       {
         "name": "Bromcom",
         "title": "Bromcom",
@@ -66,14 +74,6 @@
         "breach_date": "2025-11-18",
         "pwn_count": 850537,
         "url": "https://haveibeenpwned.com/PwnedWebsites#Harvard"
-      },
-      {
-        "name": "AfD",
-        "title": "AfD",
-        "added": "2026-10-27T07:01:06Z",
-        "breach_date": "2026-09-09",
-        "pwn_count": 345439,
-        "url": "https://haveibeenpwned.com/PwnedWebsites#AfD"
       }
     ]
   },
@@ -107,16 +107,16 @@
         "published": "2026-11-23T13:07:36Z"
       },
       {
+        "title": "Data Breach Class Action Lawsuit Settlements Reached Record Levels in 2025",
+        "outlet": "The D&O Diary",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUFNDSFFKdDN2cXBEc0dGZ19oOWFtYy1lcUFBQ0pCMUR4NTBIZy1INHFObE53NXpoaHMzWHkxMW5ZWXktS09uOG1PZ3hEbGtuRGh5aHUtX3ItdlFFSmlDLVRid0FlaGhhZVJfR2JzLWR0WUxLS2tZYWFWSXI1QThyY2lNd1JIYzJDUnRtLVRwTE1LM1plNy1YTVQ4OVBiNkVaa3c3TlIteHRGbjcyaWhQSS03eUJtUXZHNWZiY2x2LW9ybGlLZFFndnRiVENPVG9p?oc=5",
+        "published": "2026-11-29T13:42:12Z"
+      },
+      {
         "title": "Hex Package Manager Warns of Potential Data Breach",
         "outlet": "SecurityWeek",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQnJvaElyVzd6UE1JWEI3ckZWZzQ4dkNtNVBUd21nUklmLVVKVHJiSEZ5azA4c004V0pHTFBLUUNzLTBMUHlpRElwcmRnWW54NThnQ0l4VHJ5MnhVdUZoUXZHN0xMY0NSRjVOaXh2bFo1RmNDQnNWMnVNT3FSbjJBblV2cWNTOTQ?oc=5",
         "published": "2026-11-27T07:44:49Z"
-      },
-      {
-        "title": "September 2026 Healthcare Data Breach Report",
-        "outlet": "The HIPAA Journal",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TZTRTOVhFMG03WVhGRVJGMmY5MFd1R1Y1b3QwRm5uZHExXzVuaWRWM0FxaDVOcVNPSVpQR1hmTVJIRDJKUHpGNEpJU1h3dllicjVCOUFSRGVFbmI5cEZJYVRuMEJ1bFZEejlwWmswbnc4S3BfNVBsUWJycUx0MVU?oc=5",
-        "published": "2026-11-27T15:50:06Z"
       },
       {
         "title": "Cyberleek Reportedly Releases .exe File for Xbox Build",
@@ -125,10 +125,10 @@
         "published": "2026-11-23T16:59:54Z"
       },
       {
-        "title": "StanChart’s Crypto Custody Unit Suffers Data Breach",
-        "outlet": "Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPelp2M0xxeVgzWWkweXg0OWRHcllEdGluMFZmYjRpVnlvNERpVWNPNGJpc1liMEhOZFBKTldNOGI3b3A5aUdnWHktSTV3cTZiWThKZGJ0c1Z5Sk56amFQZmhEUEc3U041ODI2V2NCT3VmY2ppdFVjUWx2d0RRZHdtOUpIcEpTUzNfZWRLTmdwNUVINDFaUktROW9pRW9DbnVjS3dmUQ?oc=5",
-        "published": "2026-11-26T12:24:38Z"
+        "title": "September 2026 Healthcare Data Breach Report",
+        "outlet": "The HIPAA Journal",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TZTRTOVhFMG03WVhGRVJGMmY5MFd1R1Y1b3QwRm5uZHExXzVuaWRWM0FxaDVOcVNPSVpQR1hmTVJIRDJKUHpGNEpJU1h3dllicjVCOUFSRGVFbmI5cEZJYVRuMEJ1bFZEejlwWmswbnc4S3BfNVBsUWJycUx0MVU?oc=5",
+        "published": "2026-11-27T15:50:06Z"
       }
     ]
   },
