@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30T14:19:22Z",
+  "as_of": "2026-12-01T04:58:04Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -89,16 +89,10 @@
         "published": "2026-11-24T12:38:35Z"
       },
       {
-        "title": "Important Notice of Data Breach for ECM/HOME Team Clients",
-        "outlet": "Nevada County (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92ODAycXAyTDQ5dFp1a2Jxd1RLdzV1T0JTQklQYXE1bmNiQ0RlSERwcG5WSlpGZFJ2OWdfN1QxU1pxMTR6aU1McEYxSENKNzlOdGZjNU1UMXdITWZ1ZGM0VWZyd3VaZzk1RUE?oc=5",
-        "published": "2026-11-29T04:58:21Z"
-      },
-      {
-        "title": "Catastrophic GTA 6 leak officially kickstarts race for PC port",
-        "outlet": "Polygon.com",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLWdwSHRyMk81NWhEWE5RaGpyXzh6azhnWWVva2ZoaFFZN3RqNGU3cWpjSHVuWnBFd2RlWlhxWU5JSThBRGFNS1E1Z2Q3M0RCTklUQmxlcU9CWnVLNGxLdHhveF9MY0MtZHVtN2RCdEdZamdvb3EwU2hmUjduZkhhS2M4cnVlMWpyNjY4WXgwYXZHWUUxZnV3cXE2SQ?oc=5",
-        "published": "2026-11-24T18:24:27Z"
+        "title": "100,000 Potentially Impacted by Colorado Data Breach",
+        "outlet": "SecurityWeek",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON2twMHQyU2dLUHJteUpXZ1NhWEJYTGtRWVdXazBwdUZmei1QT2c0MlY3ZEJjeGZ4VEhZRHptUzlFYnN2ZUJFVGdWZll6bGNVSHU1WWlveGxxanQ2eTRTR2ZMVGZYV3RLWkZCcUtPWGNnN3MwdDV4SngzV3lfQ0lEcXYtNWlHMGw1?oc=5",
+        "published": "2026-11-27T09:30:54Z"
       },
       {
         "title": "Data Breach Class Action Lawsuit Settlements Reached Record Levels in 2025",
@@ -107,28 +101,34 @@
         "published": "2026-11-29T13:42:12Z"
       },
       {
-        "title": "Hex Package Manager Warns of Potential Data Breach",
-        "outlet": "SecurityWeek",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQnJvaElyVzd6UE1JWEI3ckZWZzQ4dkNtNVBUd21nUklmLVVKVHJiSEZ5azA4c004V0pHTFBLUUNzLTBMUHlpRElwcmRnWW54NThnQ0l4VHJ5MnhVdUZoUXZHN0xMY0NSRjVOaXh2bFo1RmNDQnNWMnVNT3FSbjJBblV2cWNTOTQ?oc=5",
-        "published": "2026-11-27T07:44:49Z"
+        "title": "Catastrophic GTA 6 leak officially kickstarts race for PC port",
+        "outlet": "Polygon.com",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLWdwSHRyMk81NWhEWE5RaGpyXzh6azhnWWVva2ZoaFFZN3RqNGU3cWpjSHVuWnBFd2RlWlhxWU5JSThBRGFNS1E1Z2Q3M0RCTklUQmxlcU9CWnVLNGxLdHhveF9MY0MtZHVtN2RCdEdZamdvb3EwU2hmUjduZkhhS2M4cnVlMWpyNjY4WXgwYXZHWUUxZnV3cXE2SQ?oc=5",
+        "published": "2026-11-24T18:24:27Z"
       },
       {
-        "title": "Cyberleek Reportedly Releases .exe File for Xbox Build",
-        "outlet": "IGN",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVzdFQWF2UjZrOWpDQVpzd3ZTcTQzTGk2N2NTNHpIZ3JMMGpDaTE4UDduWk9ERjZZYllXRjJmMm5EdTRJeUhTQjNLZ2UxMmUzbmdodENzWEtjbDduWTVSNWJBTml1QnVQeUZtNE9rMDB3V3NsU0l5b2U4b3AtZzZGVnkxR0thUm5hYUJRN3d5dkNUS2tGaVpLcHNVLWxjX2VGclFmOURmWmF0NVkybEFUeGtIREtiaVNGRXNjSG1HZlBhd2d5cVpmanNTdHB3RjZFUDVjcnVaN0ZLQWY2SThWdGNxVENYY3lDNDEzc1BfeWhOcGM?oc=5",
-        "published": "2026-11-23T16:59:54Z"
+        "title": "College Board Flags Possible AI-Enabled Data Breach",
+        "outlet": "GovTech",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ09HYXNmUzRoNXlIby1RU3lsOWlLc1ZKdlRJaS1vNi1GNV9kNUdtSUNJbThJOGZRNW1nYkN3Vl9jZGlub2pEbDJieXZrMEoweG9RNVppZ0JxSS1TSFhMdmR1Q3YxVlBxVUdDeG5ER3hTcllQVFpYZEZ3dkx2MUQzVnVjWFJUUU0zdDBXa2ZOQUhWcmEz?oc=5",
+        "published": "2026-12-01T00:02:16Z"
       },
       {
-        "title": "September 2026 Healthcare Data Breach Report",
-        "outlet": "The HIPAA Journal",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TZTRTOVhFMG03WVhGRVJGMmY5MFd1R1Y1b3QwRm5uZHExXzVuaWRWM0FxaDVOcVNPSVpQR1hmTVJIRDJKUHpGNEpJU1h3dllicjVCOUFSRGVFbmI5cEZJYVRuMEJ1bFZEejlwWmswbnc4S3BfNVBsUWJycUx0MVU?oc=5",
-        "published": "2026-11-27T15:50:06Z"
+        "title": "FIFA Data Breach: Social Engineering Exposes Brand Risk",
+        "outlet": "Cyber Magazine",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaG5qdTMteVVYeUgzdjRDRWJsN2F6eHZNVFVrNGU4SndMcjFpQ3lpQ3RlN2p6eV8tdW9wQ3cwcGhRUFBOYk1HNmwzUGUyTDZ3Q3lORzh3bmtwWmk2YmtMeXFZQUhYZ2JQSDk5MG04SmpCOUhMYXpaNnk3U1FZUTI0ZUxNM09EV2xpMFIyQVhn?oc=5",
+        "published": "2026-11-27T12:45:26Z"
       },
       {
-        "title": "1Password data breach included some customer info, internal source code",
-        "outlet": "CSO Online",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX2xmeVdiRGN6RnFMVFQwT3ZIWHduYnU0bWg1bWx2d3RzWi1jY2RqWm1TbktjWlo2alRrOWVkQ21LVVNpQWpUYzZpaHZGbGFpcG1IY1d1MXpNaW16ZHlicnNQazN2aGZpSy13ZHJGelQ2MC1MeUV0SGp0dGFUZVlBWkdmT2tlaFExakZvd3NZanVLX2JLT2NZZ2ZYajBaaWw2M29BNzNZWmNFaUdacWlDYnhMcVFVcjRI?oc=5",
-        "published": "2026-11-28T03:46:12Z"
+        "title": "CyberLeek Leaks GTA 6’s Executable File, and Modders Are Already Working on a Playable PC Version",
+        "outlet": "LevelUp",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR3NyY0pEVGt0VVhsZDVJOEJIMkZFalJrTHUzMWh6Ym9VeWFMMXJZS1B0UkRwN25SV1BaVElWUGlWbmEtQmV2eEFfV0FvakZYX2o0Z1NheEYwMVBxc2FOOFZMR0c1ZjFnNGxHX0ZXX2RIcnlIOHdCN1lDamhUZXlac2I2TXI0ZFc0U082UnRJUUdfRkVsSnIycFcyNVg2dURhU2xvUTlZbzROdnUxWm5ZNEhlZTRacEcxQkRXZDdhV0JoSXdLSnllUldn?oc=5",
+        "published": "2026-11-24T15:18:57Z"
+      },
+      {
+        "title": "Boston Scientific Notifies Customers About Personal Data Breach",
+        "outlet": "Infosecurity Magazine",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpb0FWNkRKYktUY24wbS1kMUpxUWVKUkxRMGdYMWc0VWNZY3h0Z19aQlZsNDBDdTJKbktabkdyb0pfTExfRFRkTGtTT1F6NVNxODFGbnd0VklqSXhlOXJNckxnZlpJV01VUFh2b3JuNTJtQ2NUcm1wSjM1OA?oc=5",
+        "published": "2026-11-30T10:00:00Z"
       }
     ]
   },
