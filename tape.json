@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05T02:37:39Z",
+  "as_of": "2026-12-05T11:07:07Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -95,10 +95,10 @@
         "published": "2026-11-29T13:42:12Z"
       },
       {
-        "title": "easyDNS Data Breach Impacts Customer Information",
+        "title": "Acquia Data Breach Puts Customer Credentials at Risk",
         "outlet": "SecurityWeek",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRm14MmhkNGx4VUYxaFVqRUxSYnBVN0RuMzZLUHZwS2xRc015V2Vjd1VadlF6MTVjNktmU0t4ZzlRc095NWs2RkVWVS1ucUZOS3N5Vm9lMUVGZ1ZsbzA1S3hIM0Q4RzcwUHU2cXl2N1JvNk9kQW5JU2k3UkNXLVFLRmE2ZWPSAYoBQVVfeXFMT0Q3T2ZkeDBRdVlrOWlMaXlyZkpsUS1wWXBpTlNlek1mbC0yOFBBV293YTY0djNSbUM2YV84NTBaOGphbTRLYk4ybmJzZHg4NjFlT2dxeG5wWWNiOFpnZ01VZ0hYYXNiLTRzUno3dzdqdDBPUGtXUWhpRy1XbUItMXk2X3I0MnplUXhB?oc=5",
-        "published": "2026-12-01T13:37:38Z"
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRkpEZTF3Z0h5WmwtbXk1NWxRajZ0ak9fV1FxR0JQbnM2LTVyVHhhMlZ0MGc2bThMbDlCZnZRaHVIQjJIRlZreFBiWXJoSjZlaXhYQlVmaVVzZXNHYWprVmk2dE5fNklJNVl6ZTY1TWtRRzBQU1VXTjJTX3B6RnF2c2Njc1V4N3dYUlHSAY8BQVVfeXFMTzZLNGhLT3BCMEJwWEd3SDBqenVKVVZXb2FkRWFla1VOU0N0aW1tYUwxemkxbEl4TmVMM0VuRkV5SGVwYjRTRHRSOTZheWxYWlZlRDJRSEhaU19faUJBbnhYVHNKbHN2eURUQVVFVWdPNl9zeGdhMnptUk5vNDYyUW5mT0taWHhwRG1YTHp6bTQ?oc=5",
+        "published": "2026-12-04T11:34:01Z"
       },
       {
         "title": "Data Breach Affects Millions of Osaic Customers",
@@ -107,16 +107,16 @@
         "published": "2026-12-01T20:48:30Z"
       },
       {
-        "title": "1Password data breach included some customer info, internal source code",
-        "outlet": "CSO Online",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX2xmeVdiRGN6RnFMVFQwT3ZIWHduYnU0bWg1bWx2d3RzWi1jY2RqWm1TbktjWlo2alRrOWVkQ21LVVNpQWpUYzZpaHZGbGFpcG1IY1d1MXpNaW16ZHlicnNQazN2aGZpSy13ZHJGelQ2MC1MeUV0SGp0dGFUZVlBWkdmT2tlaFExakZvd3NZanVLX2JLT2NZZ2ZYajBaaWw2M29BNzNZWmNFaUdacWlDYnhMcVFVcjRI?oc=5",
-        "published": "2026-11-28T03:46:12Z"
+        "title": "NRG Energy discloses data breach affecting customers",
+        "outlet": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeG1sMmxBQjNDNmxJWUV1TXp4Vm92cU16TlVfckh4MWJsRThEemJrTXpFOGRMOUZFbVJvdzNzTG5VUEtaUVhFNjh2QXdDbkJIRS03bGFOX1JZaVFuRkpDUUgyTVE1TkNheTNrSXpIdzd6VVBKNDQ2alU0akJ5Q3JQUTdBZ1dVTDE2cE5oM1BJWDlxVGJsRElsUzA3aVhQaHd1aW9lcHp2dDQ?oc=5",
+        "published": "2026-12-04T21:41:43Z"
       },
       {
-        "title": "DoorDash says customer information exposed in AI-assisted data breach",
-        "outlet": "ABC7 New York",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQnkyalVXaTZjbkxHTUNxMnVjMF9OM25RVVdia2pOUW9paUJLVS11Rlpka185blBhdnZoVDdQdXFfTFBPRlRfTUp2Mm9xRXVyTG1HUWRUMzhjeUk0aUROSmZYRGxhbG9mb0dpY0JkQ3lnby1CNUFvUUpyV1Z4T3BERzBUZ293RnE2Mzl1bXRuWjRhT1JkSmYxWHFoeV9pdU40Tlo4?oc=5",
-        "published": "2026-12-04T16:02:33Z"
+        "title": "Colorado digital ID app back up after data breach",
+        "outlet": "The Denver Post",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkT0JCQXdQMVhkYmRJNEVIa3BUMDBINEVUUGlxOV9nX3RtY2Z0ZTA0RGNSa2tWenZ2SHZtUTJQT0RQRGJmRzdJVUJJc1pFNHRhWVZlX1ZWVGY5YVQwUkcwM0RTYXVOYWNTZm1kc000akVvZlk?oc=5",
+        "published": "2026-12-03T20:54:31Z"
       },
       {
         "title": "Paramount Hit With Class Action Over Employee Data Breach",
@@ -125,10 +125,10 @@
         "published": "2026-12-04T19:20:17Z"
       },
       {
-        "title": "College Board Flags Possible AI-Enabled Data Breach",
-        "outlet": "GovTech",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ09HYXNmUzRoNXlIby1RU3lsOWlLc1ZKdlRJaS1vNi1GNV9kNUdtSUNJbThJOGZRNW1nYkN3Vl9jZGlub2pEbDJieXZrMEoweG9RNVppZ0JxSS1TSFhMdmR1Q3YxVlBxVUdDeG5ER3hTcllQVFpYZEZ3dkx2MUQzVnVjWFJUUU0zdDBXa2ZOQUhWcmEz?oc=5",
-        "published": "2026-12-01T00:02:16Z"
+        "title": "Saia Data Breach? Attorneys Investigate Hackers' Claims",
+        "outlet": "ClassAction.org",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04S08tQnNEX3p6Ri1OSWtRb3pJV3pzNVItNUdHamF5ZkktVXFtNDZMUVU5REF5TFZtNlU1TjhpMW1Ic3VMdTNEUGU1ZnZWbUZudnJ2c20wRGpnUjhXbl9ETmJ1VFZsbWZxblUwWC1PUEhIRkRJQmc?oc=5",
+        "published": "2026-12-03T17:28:50Z"
       }
     ]
   },
