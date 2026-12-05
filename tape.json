@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05T11:07:07Z",
+  "as_of": "2026-12-05T19:28:13Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -83,12 +83,6 @@
     "hits_7d": 100,
     "latest": [
       {
-        "title": "Access Dental Management reports data breach affecting more than 341,000 individuals",
-        "outlet": "Dental Economics",
-        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNV3pkTTZzVjZaVGtLV3NNTWdrUHRMeGpZb1JYMjlKZlAzVzNmV1ZLLS1jUVkzdjExQjJHVFFSQ05IWkpOdFNDOHJLaXI2QWlnT0JpT3dCS1E0MEtaSTNsS2p6cVNreWtvSndRenRNcHV6WWtNQlRkdXRuWkVmVVNlMTJOX3FQREtiTDVyRjZFdDUwcm43ZkUwSDNRclBlYTQ5UEFHRDMwVU9SX2xKZFZKa2xFV2FfV2lhV0FpaGZyV2hFSkdQQzBjU3JhR2VTMmlTVlRpQjhVV1I4cHpDWUc2MWFSbmJKekU2ZDRrVW1JQm5GZ3E4cFFMQnY5a2ZDWS1mS25IT2J3?oc=5",
-        "published": "2026-12-03T21:44:20Z"
-      },
-      {
         "title": "Data Breach Class Action Lawsuit Settlements Reached Record Levels in 2025",
         "outlet": "The D&O Diary",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUFNDSFFKdDN2cXBEc0dGZ19oOWFtYy1lcUFBQ0pCMUR4NTBIZy1INHFObE53NXpoaHMzWHkxMW5ZWXktS09uOG1PZ3hEbGtuRGh5aHUtX3ItdlFFSmlDLVRid0FlaGhhZVJfR2JzLWR0WUxLS2tZYWFWSXI1QThyY2lNd1JIYzJDUnRtLVRwTE1LM1plNy1YTVQ4OVBiNkVaa3c3TlIteHRGbjcyaWhQSS03eUJtUXZHNWZiY2x2LW9ybGlLZFFndnRiVENPVG9p?oc=5",
@@ -107,16 +101,16 @@
         "published": "2026-12-01T20:48:30Z"
       },
       {
-        "title": "NRG Energy discloses data breach affecting customers",
-        "outlet": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeG1sMmxBQjNDNmxJWUV1TXp4Vm92cU16TlVfckh4MWJsRThEemJrTXpFOGRMOUZFbVJvdzNzTG5VUEtaUVhFNjh2QXdDbkJIRS03bGFOX1JZaVFuRkpDUUgyTVE1TkNheTNrSXpIdzd6VVBKNDQ2alU0akJ5Q3JQUTdBZ1dVTDE2cE5oM1BJWDlxVGJsRElsUzA3aVhQaHd1aW9lcHp2dDQ?oc=5",
-        "published": "2026-12-04T21:41:43Z"
-      },
-      {
         "title": "Colorado digital ID app back up after data breach",
         "outlet": "The Denver Post",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkT0JCQXdQMVhkYmRJNEVIa3BUMDBINEVUUGlxOV9nX3RtY2Z0ZTA0RGNSa2tWenZ2SHZtUTJQT0RQRGJmRzdJVUJJc1pFNHRhWVZlX1ZWVGY5YVQwUkcwM0RTYXVOYWNTZm1kc000akVvZlk?oc=5",
         "published": "2026-12-03T20:54:31Z"
+      },
+      {
+        "title": "Telehealth platform LifeStance Health discloses data breach",
+        "outlet": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS054S2pZQ2M5YklGSnJCWGxWUjl5MUJRM2VGMWl4a0tvSm80cXBBS0xveFJ6QlllVXR6bnIzTmQwZ3ozYmkxSFdOMFpMODJjX0RGMFBEWWdFekZfSEdTa09pZE80Wk9FSFdXcnRscFhkemZ6SVZDc1VRbmJoVE5hdTZGOFRtTWkyVWFIV0lpUXZpeWQ1azNqZWlIc3RUYzFEdEVobDFoczZJY05KUlA0Q013?oc=5",
+        "published": "2026-12-02T22:39:23Z"
       },
       {
         "title": "Paramount Hit With Class Action Over Employee Data Breach",
@@ -125,10 +119,16 @@
         "published": "2026-12-04T19:20:17Z"
       },
       {
-        "title": "Saia Data Breach? Attorneys Investigate Hackers' Claims",
+        "title": "Infor Data Breach? Attorneys Investigate Hackers' Claims",
         "outlet": "ClassAction.org",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04S08tQnNEX3p6Ri1OSWtRb3pJV3pzNVItNUdHamF5ZkktVXFtNDZMUVU5REF5TFZtNlU1TjhpMW1Ic3VMdTNEUGU1ZnZWbUZudnJ2c20wRGpnUjhXbl9ETmJ1VFZsbWZxblUwWC1PUEhIRkRJQmc?oc=5",
-        "published": "2026-12-03T17:28:50Z"
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NVnQ2eVFkVkRtV2hCelI1NElCTmg4ZF8tNEFaU0pTWkwwdmpqVFpNZW1Md2RpMld5RGZGYldBaUNsSElPTERiR1RxNW1kcm1VY3FySHRpbmNsOHdnWWJreWpIdDQ0UWRNek92dll3MFpYTVhwaldj?oc=5",
+        "published": "2026-12-04T21:18:55Z"
+      },
+      {
+        "title": "Mid Michigan Medical Billing Service Settles Class Action Data Breach Lawsuit",
+        "outlet": "The HIPAA Journal",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcmgtbnJNVTZuSEU1UWUzVFdlVTNrZnN3QlMwNTZacmxad0xjZ1RiMW5MSzN3VmtHUkVVSVFuUXBaek9GaTluc0NOcTBSN1RqLThyaW9SU3lnV1BKWkw2QWpnT0t6WFc2aTRTbVdWM19PM1FNTWtnYkN6XzhnUzZObnJ2eXVaZVhtc0N1YUdhR05WaFk?oc=5",
+        "published": "2026-12-04T17:56:48Z"
       }
     ]
   },
