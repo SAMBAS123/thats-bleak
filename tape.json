@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-06T01:10:41Z",
+  "as_of": "2026-12-06T09:25:10Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -119,16 +119,16 @@
         "published": "2026-12-04T21:18:55Z"
       },
       {
-        "title": "Port of Rotterdam Authority investigates data breach",
-        "outlet": "SC Media",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX3V3SlppMFpxNVFuUkxPUFZXaXVtZElUdUxDbDRDdWUwLVpLV3Z5UEF6RnBwbDZ2SFd1bVV4ZXdMYldpLTBPT2xzMmpHVnQyamM0SFlXVVhUczB0Q29FbUVYeXllQm9ab1hTcjEyVEQ4bnRFYjdhZnJibHZRaGgyNEJmbnFhXzRZMUE?oc=5",
-        "published": "2026-12-04T01:06:35Z"
-      },
-      {
         "title": "DWP Cyberattack and FIFA Data Breach: Top Stories This Week",
         "outlet": "Cyber Magazine",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcmo4ZUYzdHVUc2dqM2ZYUE12anUtamFrZnc5WURXNkowQ3l1alVBT3RicW5uYVFDc0M3SWJfYS1sUWE3TEZFb3VzaS1KTTgxU3YydlVlQU5KVlk1MW1fbzcyOFRTcUNqeV93eVlJQlI0S2tfQU5QSGFINjNVTVY4OXdsLXNUQTNhandFbUM0RTBfcWc?oc=5",
         "published": "2026-12-05T08:30:00Z"
+      },
+      {
+        "title": "Mid Michigan Medical Billing Service Settles Class Action Data Breach Lawsuit",
+        "outlet": "The HIPAA Journal",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcmgtbnJNVTZuSEU1UWUzVFdlVTNrZnN3QlMwNTZacmxad0xjZ1RiMW5MSzN3VmtHUkVVSVFuUXBaek9GaTluc0NOcTBSN1RqLThyaW9SU3lnV1BKWkw2QWpnT0t6WFc2aTRTbVdWM19PM1FNTWtnYkN6XzhnUzZObnJ2eXVaZVhtc0N1YUdhR05WaFk?oc=5",
+        "published": "2026-12-04T17:56:48Z"
       }
     ]
   },
