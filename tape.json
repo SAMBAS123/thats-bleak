@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07T08:51:21Z",
+  "as_of": "2026-12-07T23:12:41Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -83,10 +83,22 @@
     "hits_7d": 100,
     "latest": [
       {
-        "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+        "title": "UN Refugee Agency says 660,000 impacted by data breach",
+        "outlet": "The Record from Recorded Future News",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oVWxOZWxxSlFCb2ZQSkRtNE5QcXhEU3ZWSzQ0dktZd1J2aVVUaDlieWtUeFZSbmxmREFELThESkpZajVxZ1o1SkZNYUxjVkJIS2hRdlJyeWNRNzQ5UkV0Y1RQVmoySkhjeTY4azZVWlk3aUlldjB0NWtLVQ?oc=5",
+        "published": "2026-12-07T16:33:10Z"
+      },
+      {
+        "title": "easyDNS Data Breach Impacts Customer Information",
         "outlet": "SecurityWeek",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRkpEZTF3Z0h5WmwtbXk1NWxRajZ0ak9fV1FxR0JQbnM2LTVyVHhhMlZ0MGc2bThMbDlCZnZRaHVIQjJIRlZreFBiWXJoSjZlaXhYQlVmaVVzZXNHYWprVmk2dE5fNklJNVl6ZTY1TWtRRzBQU1VXTjJTX3B6RnF2c2Njc1V4N3dYUlHSAY8BQVVfeXFMTzZLNGhLT3BCMEJwWEd3SDBqenVKVVZXb2FkRWFla1VOU0N0aW1tYUwxemkxbEl4TmVMM0VuRkV5SGVwYjRTRHRSOTZheWxYWlZlRDJRSEhaU19faUJBbnhYVHNKbHN2eURUQVVFVWdPNl9zeGdhMnptUk5vNDYyUW5mT0taWHhwRG1YTHp6bTQ?oc=5",
-        "published": "2026-12-04T11:34:01Z"
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRm14MmhkNGx4VUYxaFVqRUxSYnBVN0RuMzZLUHZwS2xRc015V2Vjd1VadlF6MTVjNktmU0t4ZzlRc095NWs2RkVWVS1ucUZOS3N5Vm9lMUVGZ1ZsbzA1S3hIM0Q4RzcwUHU2cXl2N1JvNk9kQW5JU2k3UkNXLVFLRmE2ZWPSAYoBQVVfeXFMT0Q3T2ZkeDBRdVlrOWlMaXlyZkpsUS1wWXBpTlNlek1mbC0yOFBBV293YTY0djNSbUM2YV84NTBaOGphbTRLYk4ybmJzZHg4NjFlT2dxeG5wWWNiOFpnZ01VZ0hYYXNiLTRzUno3dzdqdDBPUGtXUWhpRy1XbUItMXk2X3I0MnplUXhB?oc=5",
+        "published": "2026-12-01T13:37:38Z"
+      },
+      {
+        "title": "Local tax prep firm reports data breach affecting thousands of customers",
+        "outlet": "Boise Dev",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNc0dacXRGc3ZUeGZZTnY3OFRkSDNsVHFEYXh4THRZR1lJZTFHb1hoX0hhWnNrR3ZxMmdjX1lmRTlOVElwc29JZkRtZHdkaC15TGlLR1hYV2x5OGN1U1NmTmpDMDJLQUhGaTJnWjJxa0VzTE9NQ0tQZmJxdkwwZ1VOTWJOZkQ0NDRnYkJkOEl0eWFITkY3MXFKcUtra2lJdmJmejZCTnY4cWdtN0N5XzRYX2pB?oc=5",
+        "published": "2026-12-07T19:28:16Z"
       },
       {
         "title": "Infor Data Breach? Attorneys Investigate Hackers' Claims",
@@ -101,28 +113,16 @@
         "published": "2026-12-02T22:39:23Z"
       },
       {
-        "title": "Colorado digital ID app back up after data breach",
-        "outlet": "The Denver Post",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkT0JCQXdQMVhkYmRJNEVIa3BUMDBINEVUUGlxOV9nX3RtY2Z0ZTA0RGNSa2tWenZ2SHZtUTJQT0RQRGJmRzdJVUJJc1pFNHRhWVZlX1ZWVGY5YVQwUkcwM0RTYXVOYWNTZm1kc000akVvZlk?oc=5",
-        "published": "2026-12-03T20:54:31Z"
-      },
-      {
-        "title": "Mid Michigan Medical Billing Service Settles Class Action Data Breach Lawsuit",
-        "outlet": "The HIPAA Journal",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcmgtbnJNVTZuSEU1UWUzVFdlVTNrZnN3QlMwNTZacmxad0xjZ1RiMW5MSzN3VmtHUkVVSVFuUXBaek9GaTluc0NOcTBSN1RqLThyaW9SU3lnV1BKWkw2QWpnT0t6WFc2aTRTbVdWM19PM1FNTWtnYkN6XzhnUzZObnJ2eXVaZVhtc0N1YUdhR05WaFk?oc=5",
-        "published": "2026-12-04T17:56:48Z"
+        "title": "DoorDash data breach leaks over 273M users’ addresses",
+        "outlet": "TechCrunch",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV3RhNktILWJVZUJUdkVMMWFSWndMVXFPSjRPNVhkTjR1ZkJJa2pLcENIVHRpYkVMQzhzTFJEVGJ3QmEwV1NjVXhNWFRqWWFwNkR2azFqX2JxbjhYVFZUaXY0ajdxWU9abTlpNG84S0hVdmxVZEp3UHZlQlB3RENLWE1YMlhqLS0zSl85dy1Jelc?oc=5",
+        "published": "2026-12-07T14:33:53Z"
       },
       {
         "title": "DWP Cyberattack and FIFA Data Breach: Top Stories This Week",
         "outlet": "Cyber Magazine",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcmo4ZUYzdHVUc2dqM2ZYUE12anUtamFrZnc5WURXNkowQ3l1alVBT3RicW5uYVFDc0M3SWJfYS1sUWE3TEZFb3VzaS1KTTgxU3YydlVlQU5KVlk1MW1fbzcyOFRTcUNqeV93eVlJQlI0S2tfQU5QSGFINjNVTVY4OXdsLXNUQTNhandFbUM0RTBfcWc?oc=5",
         "published": "2026-12-05T08:30:00Z"
-      },
-      {
-        "title": "DoorDash Customers Face Another Data Breach, but This Time AI Is to Blame",
-        "outlet": "CNET",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NWVk0aWFFYngyQnVDRllhcWhrTHlfTlN5RlF0Y09feGs4RmprMU1oU3ZLOWJ4bzJYN25SOTZaNnI5TF9SaTN5c0xXUzNyanA4dTFQRGpQWTlBcmhvLWdzS1lUWklaZW9EbmlpOG8xcFR3YWU1OHdPWHFoYTE?oc=5",
-        "published": "2026-12-04T19:42:34Z"
       },
       {
         "title": "DoorDash Confirms User Data Was Lost In AI-Enabled Data Breach",
