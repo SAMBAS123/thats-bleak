@@ -1,16 +1,24 @@
 {
-  "as_of": "2026-12-07T00:34:05Z",
+  "as_of": "2026-12-07T08:51:21Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
     "api": "https://haveibeenpwned.com/api/v3/breaches",
-    "catalog_total": 1059,
-    "breaches_2026": 99,
-    "pwn_2026": 305184450,
-    "added_2026": 124,
-    "added_7d": 3,
-    "added_30d": 10,
+    "catalog_total": 1060,
+    "breaches_2026": 100,
+    "pwn_2026": 579089558,
+    "added_2026": 125,
+    "added_7d": 4,
+    "added_30d": 11,
     "latest": [
+      {
+        "name": "DoorDash2026",
+        "title": "DoorDash (2026)",
+        "added": "2026-12-07T06:46:10Z",
+        "breach_date": "2026-10-22",
+        "pwn_count": 273905108,
+        "url": "https://haveibeenpwned.com/PwnedWebsites#DoorDash2026"
+      },
       {
         "name": "LifeStance",
         "title": "LifeStance",
@@ -66,14 +74,6 @@
         "breach_date": "2026-11-14",
         "pwn_count": 3609421,
         "url": "https://haveibeenpwned.com/PwnedWebsites#Careers360"
-      },
-      {
-        "name": "CastleRAT",
-        "title": "CastleRAT",
-        "added": "2026-11-13T05:41:32Z",
-        "breach_date": "2026-11-12",
-        "pwn_count": 430557,
-        "url": "https://haveibeenpwned.com/PwnedWebsites#CastleRAT"
       }
     ]
   },
