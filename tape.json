@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-06T18:09:41Z",
+  "as_of": "2026-12-07T00:34:05Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -8,7 +8,7 @@
     "breaches_2026": 99,
     "pwn_2026": 305184450,
     "added_2026": 124,
-    "added_7d": 4,
+    "added_7d": 3,
     "added_30d": 10,
     "latest": [
       {
@@ -89,12 +89,6 @@
         "published": "2026-12-04T11:34:01Z"
       },
       {
-        "title": "Data Breach Affects Millions of Osaic Customers",
-        "outlet": "planadviser",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaGRSTURibkdPNlI3YlJCQ0w3SFI2bHdpLVlNSzcxS3M4U1Boa3BpZ1gxSkY1QWEwUV9HVHM4UkZ0TnJNY3NvV1hNQkt6blpUSkxGdmdJazJBMUl0ZFFOSl9ma0NldG1tLTNzMDFtYURObFhjT1JwNWE5ZHpzdWw4SHdiY2FxRnhQ?oc=5",
-        "published": "2026-12-01T20:48:30Z"
-      },
-      {
         "title": "Infor Data Breach? Attorneys Investigate Hackers' Claims",
         "outlet": "ClassAction.org",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NVnQ2eVFkVkRtV2hCelI1NElCTmg4ZF8tNEFaU0pTWkwwdmpqVFpNZW1Md2RpMld5RGZGYldBaUNsSElPTERiR1RxNW1kcm1VY3FySHRpbmNsOHdnWWJreWpIdDQ0UWRNek92dll3MFpYTVhwaldj?oc=5",
@@ -129,6 +123,12 @@
         "outlet": "CNET",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NWVk0aWFFYngyQnVDRllhcWhrTHlfTlN5RlF0Y09feGs4RmprMU1oU3ZLOWJ4bzJYN25SOTZaNnI5TF9SaTN5c0xXUzNyanA4dTFQRGpQWTlBcmhvLWdzS1lUWklaZW9EbmlpOG8xcFR3YWU1OHdPWHFoYTE?oc=5",
         "published": "2026-12-04T19:42:34Z"
+      },
+      {
+        "title": "DoorDash Confirms User Data Was Lost In AI-Enabled Data Breach",
+        "outlet": "Engadget",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWpzQ1J6QXpmWU1kRTd3b0FGM3FQYnZNVnJuazZoTWhwS1hMSlpPSW1mdmFkRzVJaGtISVhPU0FTSW9nN2c1ank2al9rZUFTVW5Ua0dFOUxhZVp4NU1jN3diTjc1LTRnMkk1MFNYT0otSnhLVGdfSy1WbXFoc2d6cXpHN0dzN2pvbS1TRVR6dFJlRFF3ampLdmFJOHU?oc=5",
+        "published": "2026-12-04T09:20:18Z"
       }
     ]
   },
