@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07T23:12:41Z",
+  "as_of": "2026-12-08T08:31:05Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -101,12 +101,6 @@
         "published": "2026-12-07T19:28:16Z"
       },
       {
-        "title": "Infor Data Breach? Attorneys Investigate Hackers' Claims",
-        "outlet": "ClassAction.org",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NVnQ2eVFkVkRtV2hCelI1NElCTmg4ZF8tNEFaU0pTWkwwdmpqVFpNZW1Md2RpMld5RGZGYldBaUNsSElPTERiR1RxNW1kcm1VY3FySHRpbmNsOHdnWWJreWpIdDQ0UWRNek92dll3MFpYTVhwaldj?oc=5",
-        "published": "2026-12-04T21:18:55Z"
-      },
-      {
         "title": "Telehealth platform LifeStance Health discloses data breach",
         "outlet": "Reuters",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS054S2pZQ2M5YklGSnJCWGxWUjl5MUJRM2VGMWl4a0tvSm80cXBBS0xveFJ6QlllVXR6bnIzTmQwZ3ozYmkxSFdOMFpMODJjX0RGMFBEWWdFekZfSEdTa09pZE80Wk9FSFdXcnRscFhkemZ6SVZDc1VRbmJoVE5hdTZGOFRtTWkyVWFIV0lpUXZpeWQ1azNqZWlIc3RUYzFEdEVobDFoczZJY05KUlA0Q013?oc=5",
@@ -119,10 +113,16 @@
         "published": "2026-12-07T14:33:53Z"
       },
       {
-        "title": "DWP Cyberattack and FIFA Data Breach: Top Stories This Week",
-        "outlet": "Cyber Magazine",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcmo4ZUYzdHVUc2dqM2ZYUE12anUtamFrZnc5WURXNkowQ3l1alVBT3RicW5uYVFDc0M3SWJfYS1sUWE3TEZFb3VzaS1KTTgxU3YydlVlQU5KVlk1MW1fbzcyOFRTcUNqeV93eVlJQlI0S2tfQU5QSGFINjNVTVY4OXdsLXNUQTNhandFbUM0RTBfcWc?oc=5",
-        "published": "2026-12-05T08:30:00Z"
+        "title": "NRG Energy discloses data breach involving customer information",
+        "outlet": "Intelligent CISO",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTjgycUw5ejhaWU9SZ0tkU1lhTUdZS3REaEltNVI5Y2xEZ1lhdWExUzBaaGxYZGRDV2dxUTB5Y25lU1A2MU00d1RxS2VEVG1qWDVmOGdCRTI4ZkRGd0wwZDNnYjdrMExhbUdYRUMzb09jNXh2R1dUcmhwY3VMdXRpdGNXeDhYbVhXMUxYVWpvTkdFTHVzTWxBb08zdzdDTWg2M0VkR2ZvQTNQdzQ?oc=5",
+        "published": "2026-12-07T16:44:38Z"
+      },
+      {
+        "title": "Spine Institute of Central Florida Data Breach? Attorneys Investigate",
+        "outlet": "ClassAction.org",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYndFbjhwLVd2eThJVy1qaFlidTN6dFk4SGtLTzhsZWxVLVJIVk9pMlRCbTRQa1d4NFBqUnctaURaVUxXLUdkck56eGVaVjhxZ1gzVzF0S09iaXR0akxoR1hHUWJmME4tdVB1RVJzblRWemgxSGktTTFVZzZ0STlpWUVrWmFlSndGN2ZPamNWWUltQy1pVTRfUmJOQXQ3Zw?oc=5",
+        "published": "2026-12-07T15:56:31Z"
       },
       {
         "title": "DoorDash Confirms User Data Was Lost In AI-Enabled Data Breach",
