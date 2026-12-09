@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08T20:47:47Z",
+  "as_of": "2026-12-09T06:03:48Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -8,7 +8,7 @@
     "breaches_2026": 100,
     "pwn_2026": 579089558,
     "added_2026": 125,
-    "added_7d": 4,
+    "added_7d": 3,
     "added_30d": 11,
     "latest": [
       {
@@ -83,16 +83,16 @@
     "hits_7d": 100,
     "latest": [
       {
+        "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+        "outlet": "SecurityWeek",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRkpEZTF3Z0h5WmwtbXk1NWxRajZ0ak9fV1FxR0JQbnM2LTVyVHhhMlZ0MGc2bThMbDlCZnZRaHVIQjJIRlZreFBiWXJoSjZlaXhYQlVmaVVzZXNHYWprVmk2dE5fNklJNVl6ZTY1TWtRRzBQU1VXTjJTX3B6RnF2c2Njc1V4N3dYUlHSAY8BQVVfeXFMTzZLNGhLT3BCMEJwWEd3SDBqenVKVVZXb2FkRWFla1VOU0N0aW1tYUwxemkxbEl4TmVMM0VuRkV5SGVwYjRTRHRSOTZheWxYWlZlRDJRSEhaU19faUJBbnhYVHNKbHN2eURUQVVFVWdPNl9zeGdhMnptUk5vNDYyUW5mT0taWHhwRG1YTHp6bTQ?oc=5",
+        "published": "2026-12-04T11:34:01Z"
+      },
+      {
         "title": "UN Refugee Agency says 660,000 impacted by data breach",
         "outlet": "The Record from Recorded Future News",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oVWxOZWxxSlFCb2ZQSkRtNE5QcXhEU3ZWSzQ0dktZd1J2aVVUaDlieWtUeFZSbmxmREFELThESkpZajVxZ1o1SkZNYUxjVkJIS2hRdlJyeWNRNzQ5UkV0Y1RQVmoySkhjeTY4azZVWlk3aUlldjB0NWtLVQ?oc=5",
         "published": "2026-12-07T16:33:10Z"
-      },
-      {
-        "title": "easyDNS Data Breach Impacts Customer Information",
-        "outlet": "SecurityWeek",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRm14MmhkNGx4VUYxaFVqRUxSYnBVN0RuMzZLUHZwS2xRc015V2Vjd1VadlF6MTVjNktmU0t4ZzlRc095NWs2RkVWVS1ucUZOS3N5Vm9lMUVGZ1ZsbzA1S3hIM0Q4RzcwUHU2cXl2N1JvNk9kQW5JU2k3UkNXLVFLRmE2ZWPSAYoBQVVfeXFMT0Q3T2ZkeDBRdVlrOWlMaXlyZkpsUS1wWXBpTlNlek1mbC0yOFBBV293YTY0djNSbUM2YV84NTBaOGphbTRLYk4ybmJzZHg4NjFlT2dxeG5wWWNiOFpnZ01VZ0hYYXNiLTRzUno3dzdqdDBPUGtXUWhpRy1XbUItMXk2X3I0MnplUXhB?oc=5",
-        "published": "2026-12-01T13:37:38Z"
       },
       {
         "title": "Local tax prep firm reports data breach affecting thousands of customers",
@@ -101,10 +101,16 @@
         "published": "2026-12-07T19:28:16Z"
       },
       {
-        "title": "Telehealth platform LifeStance Health discloses data breach",
+        "title": "JPMorgan investigating alleged data breach, finds no evidence of leak",
         "outlet": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS054S2pZQ2M5YklGSnJCWGxWUjl5MUJRM2VGMWl4a0tvSm80cXBBS0xveFJ6QlllVXR6bnIzTmQwZ3ozYmkxSFdOMFpMODJjX0RGMFBEWWdFekZfSEdTa09pZE80Wk9FSFdXcnRscFhkemZ6SVZDc1VRbmJoVE5hdTZGOFRtTWkyVWFIV0lpUXZpeWQ1azNqZWlIc3RUYzFEdEVobDFoczZJY05KUlA0Q013?oc=5",
-        "published": "2026-12-02T22:39:23Z"
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVlSOEdrNF9jTk8wQ0RleHU4RVRFVzB0LVBjbWtKb3FrSG95VVMtMWk4b01yMWJKRWJ2cjRjNUlxaE50N2p4RkRHVmxjN0ZlcU9iTmNUaDdwR3l5VFpFUzFFN3o2ejFiYkFXRlhqdXRqdXEwSkN2YlMtTVJBTGtQOTVwOWI0X0FoLUZ2U1YwdDRyeWliNE5TLXVJTUtSamsxOU5FNXBDRnBGS09GX3cxbFlrQjg4MUNVUVE?oc=5",
+        "published": "2026-12-08T19:55:38Z"
+      },
+      {
+        "title": "Oroville Hospital Data Breach Exposes Patient SSNs; Lawsuit Possible",
+        "outlet": "ClassAction.org",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ1ZuM01qNkdxa3Zfd0h5Z0lRRU44NWQtdnhXN2xIMUJsYVFLSUlyXzh6dDhwVzZSUFFILVhMa0pTSVRnTUVPTkRkSzZTaEZ6YkdrMVVfWmZYLXk4TjJkVkpCdV8yaDJ5cmxpQXBJZWpmR2p1dWhNaDdMbk9zY2xSeW12MWhQQWM?oc=5",
+        "published": "2026-12-08T16:32:03Z"
       },
       {
         "title": "DoorDash data breach leaks over 273M users’ addresses",
@@ -113,22 +119,16 @@
         "published": "2026-12-07T14:33:53Z"
       },
       {
-        "title": "NRG Energy discloses data breach involving customer information",
-        "outlet": "Intelligent CISO",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTjgycUw5ejhaWU9SZ0tkU1lhTUdZS3REaEltNVI5Y2xEZ1lhdWExUzBaaGxYZGRDV2dxUTB5Y25lU1A2MU00d1RxS2VEVG1qWDVmOGdCRTI4ZkRGd0wwZDNnYjdrMExhbUdYRUMzb09jNXh2R1dUcmhwY3VMdXRpdGNXeDhYbVhXMUxYVWpvTkdFTHVzTWxBb08zdzdDTWg2M0VkR2ZvQTNQdzQ?oc=5",
-        "published": "2026-12-07T16:44:38Z"
+        "title": "JPMorgan Says It Found No Evidence of Alleged Data Leak. Jamie Dimon Has Bigger Tech Worries.",
+        "outlet": "Barron's",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ2dCaDZhcGpYdzRNWm5CT05nT1IydEFKcW5lQUhPX2llNS1rWE9EX05rWU5ia19GLUp3cGRQWEs0OGstTGVmNlNGbFVKbzFBQjhnVk1NRmI1Yko0R3F2eFN1eFFIcmYwclZBMUVuRlB5SDhXeG1JQUo1MlYxZDNHMVlLdDZxM3Z3UFl3dXl3?oc=5",
+        "published": "2026-12-08T20:22:00Z"
       },
       {
-        "title": "Spine Institute of Central Florida Data Breach? Attorneys Investigate",
-        "outlet": "ClassAction.org",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYndFbjhwLVd2eThJVy1qaFlidTN6dFk4SGtLTzhsZWxVLVJIVk9pMlRCbTRQa1d4NFBqUnctaURaVUxXLUdkck56eGVaVjhxZ1gzVzF0S09iaXR0akxoR1hHUWJmME4tdVB1RVJzblRWemgxSGktTTFVZzZ0STlpWUVrWmFlSndGN2ZPamNWWUltQy1pVTRfUmJOQXQ3Zw?oc=5",
-        "published": "2026-12-07T15:56:31Z"
-      },
-      {
-        "title": "DoorDash Confirms User Data Was Lost In AI-Enabled Data Breach",
-        "outlet": "Engadget",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWpzQ1J6QXpmWU1kRTd3b0FGM3FQYnZNVnJuazZoTWhwS1hMSlpPSW1mdmFkRzVJaGtISVhPU0FTSW9nN2c1ank2al9rZUFTVW5Ua0dFOUxhZVp4NU1jN3diTjc1LTRnMkk1MFNYT0otSnhLVGdfSy1WbXFoc2d6cXpHN0dzN2pvbS1TRVR6dFJlRFF3ampLdmFJOHU?oc=5",
-        "published": "2026-12-04T09:20:18Z"
+        "title": "Hong Kong Probes Hospital Data Breach as Cyber Safeguards Expand",
+        "outlet": "Health Data Management",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeHFvZ3RNQUdTLUdwaEh4d2NpX0s2b3l1YUtLc3ZXMFM0cnlReklqbmg3dGNpRnF1SGcxcW9ZekZZb2dZVUxGbTV2R1hhcjdqdUNhRzJjcWVSdUFHVkFtTUxBOFdTLTlFYlpRck1hU2cxVzQyV1R1RFIxRDZLNTRmSTdHSXBQOXBCT19tRGpnZVFfSnFWZllBdWhpRXJkQzMwRHhaMDZjTkJHNktvQnRGaA?oc=5",
+        "published": "2026-12-08T14:02:33Z"
       }
     ]
   },
@@ -176,7 +176,5 @@
       "url": "https://cybernews.com/security/millions-login-records-allegedly-stolen-from-roblox/"
     }
   ],
-  "errors": [
-    "news: HTTP Error 503: Service Unavailable"
-  ]
+  "errors": []
 }
