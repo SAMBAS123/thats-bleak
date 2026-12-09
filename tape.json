@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09T06:03:48Z",
+  "as_of": "2026-12-09T21:36:17Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -8,7 +8,7 @@
     "breaches_2026": 100,
     "pwn_2026": 579089558,
     "added_2026": 125,
-    "added_7d": 3,
+    "added_7d": 1,
     "added_30d": 11,
     "latest": [
       {
@@ -83,10 +83,10 @@
     "hits_7d": 100,
     "latest": [
       {
-        "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+        "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
         "outlet": "SecurityWeek",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRkpEZTF3Z0h5WmwtbXk1NWxRajZ0ak9fV1FxR0JQbnM2LTVyVHhhMlZ0MGc2bThMbDlCZnZRaHVIQjJIRlZreFBiWXJoSjZlaXhYQlVmaVVzZXNHYWprVmk2dE5fNklJNVl6ZTY1TWtRRzBQU1VXTjJTX3B6RnF2c2Njc1V4N3dYUlHSAY8BQVVfeXFMTzZLNGhLT3BCMEJwWEd3SDBqenVKVVZXb2FkRWFla1VOU0N0aW1tYUwxemkxbEl4TmVMM0VuRkV5SGVwYjRTRHRSOTZheWxYWlZlRDJRSEhaU19faUJBbnhYVHNKbHN2eURUQVVFVWdPNl9zeGdhMnptUk5vNDYyUW5mT0taWHhwRG1YTHp6bTQ?oc=5",
-        "published": "2026-12-04T11:34:01Z"
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVRBdEdtNFlGenVMaGhyQm1FX3BTd0RBZXpQR2dfaTF5UE9zZ2dacEhBa2JQRDg3WHlRU0ZST0tLWGdZWEI4d0Z3cVN4cjFuNjBSS0I2cEdYaW5uV2tpeDUwajgxNDRNZHA5d0MxSm00cWRyWkM2VGhRaFlZMGhWdWtxQ3BDVGRPRmtTYTZHTFUxY3Zsbm5Td9IBngFBVV95cUxPZkZuZk5ud2g3cDlMTjRfWEdTZWo2ZEJuUzF6Qk4tWXpUVElKMjNHOEh2d0Y2YjN6eC1pYlR1QXZtT2Y4aklkSG5JeUc5NUQwQ2Q4NWktOWhSN1RrMEpmUkkxMGxEVUJlTGxPd2xTS3VYcENvQXU5RlJfMTVGeTZLVUhucm0zeFZxUEdlNjFBNGRKMkZ4VVZCb1RNTVRHZw?oc=5",
+        "published": "2026-12-08T08:57:35Z"
       },
       {
         "title": "UN Refugee Agency says 660,000 impacted by data breach",
@@ -101,10 +101,16 @@
         "published": "2026-12-07T19:28:16Z"
       },
       {
-        "title": "JPMorgan investigating alleged data breach, finds no evidence of leak",
+        "title": "Telehealth platform LifeStance Health discloses data breach",
         "outlet": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVlSOEdrNF9jTk8wQ0RleHU4RVRFVzB0LVBjbWtKb3FrSG95VVMtMWk4b01yMWJKRWJ2cjRjNUlxaE50N2p4RkRHVmxjN0ZlcU9iTmNUaDdwR3l5VFpFUzFFN3o2ejFiYkFXRlhqdXRqdXEwSkN2YlMtTVJBTGtQOTVwOWI0X0FoLUZ2U1YwdDRyeWliNE5TLXVJTUtSamsxOU5FNXBDRnBGS09GX3cxbFlrQjg4MUNVUVE?oc=5",
-        "published": "2026-12-08T19:55:38Z"
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS054S2pZQ2M5YklGSnJCWGxWUjl5MUJRM2VGMWl4a0tvSm80cXBBS0xveFJ6QlllVXR6bnIzTmQwZ3ozYmkxSFdOMFpMODJjX0RGMFBEWWdFekZfSEdTa09pZE80Wk9FSFdXcnRscFhkemZ6SVZDc1VRbmJoVE5hdTZGOFRtTWkyVWFIV0lpUXZpeWQ1azNqZWlIc3RUYzFEdEVobDFoczZJY05KUlA0Q013?oc=5",
+        "published": "2026-12-02T22:39:23Z"
+      },
+      {
+        "title": "5M Exposed by Australia Post Data Breach",
+        "outlet": "Security Magazine",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdFBYa1FxSjRqeF8weHMtc2lTRkhSYm5USnR0dnhkeHoyMDlyaTl1TFgtTlF2dmxqenJIaHpzVFlfUFBYbjFkQzVzMTlHakxjWDZwTUVDOXZPSXpOYlNHaXYtSUxoQTBvQnVfUFJ2MjF4UmtWbDhrOUhESkF5OHRmRVBQWFh0Nm5lUVVsUHNFN0F0cE0?oc=5",
+        "published": "2026-12-08T15:55:00Z"
       },
       {
         "title": "Oroville Hospital Data Breach Exposes Patient SSNs; Lawsuit Possible",
@@ -113,22 +119,16 @@
         "published": "2026-12-08T16:32:03Z"
       },
       {
-        "title": "DoorDash data breach leaks over 273M users’ addresses",
-        "outlet": "TechCrunch",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV3RhNktILWJVZUJUdkVMMWFSWndMVXFPSjRPNVhkTjR1ZkJJa2pLcENIVHRpYkVMQzhzTFJEVGJ3QmEwV1NjVXhNWFRqWWFwNkR2azFqX2JxbjhYVFZUaXY0ajdxWU9abTlpNG84S0hVdmxVZEp3UHZlQlB3RENLWE1YMlhqLS0zSl85dy1Jelc?oc=5",
-        "published": "2026-12-07T14:33:53Z"
+        "title": "Kansas attorney general settles data breach lawsuit with Baker University for $50,000",
+        "outlet": "Kansas Reflector",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTnJqLXdKV3Y5SnkyampBOUZoUFc3S2dZbjBSZUtBQkYyWUdkSDA1YnpQdHJRRHRwSkxxcmp6d1ZMVGhEeU1CSmNfOHRIRS01ZUlNcTRFbzk1cjZLaTBHRGhKazg3WTRDdzNTLXFyUllrVnA3dHNvR2RiWmR4WnlpNXBrQUVWbmhYTkFfRU54QjJOQVFrX0FGS2ZJWTNIblpFOTZ4X1R1OEQyVVd1dkRrWmtRajZiX0hMZHQ3YjRVd08?oc=5",
+        "published": "2026-12-09T17:53:45Z"
       },
       {
-        "title": "JPMorgan Says It Found No Evidence of Alleged Data Leak. Jamie Dimon Has Bigger Tech Worries.",
-        "outlet": "Barron's",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ2dCaDZhcGpYdzRNWm5CT05nT1IydEFKcW5lQUhPX2llNS1rWE9EX05rWU5ia19GLUp3cGRQWEs0OGstTGVmNlNGbFVKbzFBQjhnVk1NRmI1Yko0R3F2eFN1eFFIcmYwclZBMUVuRlB5SDhXeG1JQUo1MlYxZDNHMVlLdDZxM3Z3UFl3dXl3?oc=5",
-        "published": "2026-12-08T20:22:00Z"
-      },
-      {
-        "title": "Hong Kong Probes Hospital Data Breach as Cyber Safeguards Expand",
-        "outlet": "Health Data Management",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeHFvZ3RNQUdTLUdwaEh4d2NpX0s2b3l1YUtLc3ZXMFM0cnlReklqbmg3dGNpRnF1SGcxcW9ZekZZb2dZVUxGbTV2R1hhcjdqdUNhRzJjcWVSdUFHVkFtTUxBOFdTLTlFYlpRck1hU2cxVzQyV1R1RFIxRDZLNTRmSTdHSXBQOXBCT19tRGpnZVFfSnFWZllBdWhpRXJkQzMwRHhaMDZjTkJHNktvQnRGaA?oc=5",
-        "published": "2026-12-08T14:02:33Z"
+        "title": "What was the extent of the DoorDash data breach?",
+        "outlet": "KTAR News 92.3 FM",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRWFxMmszVnlkNWt1UUpycjk3QWpfR0ROS00tbkx5RENfYkpHeVBFMVJhQ0ZBdnNrZFFIaFJwZnZUQnFaYVc0ak1oWWdMLXhFWEwwdVc2V2pQSm1Vc2lkOUFicTd5VGtONkd3dG5ZYzZIalZ2QTV4NXlQVlhKWTZkcy1kTmU5ZFFteU9fdmdlOEpZZU5WU2hGazk0ZDNvWXl5TFFBWUZialVvamc?oc=5",
+        "published": "2026-12-08T22:09:35Z"
       }
     ]
   },
