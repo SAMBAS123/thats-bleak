@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09T21:36:17Z",
+  "as_of": "2026-12-10T09:55:28Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -89,22 +89,28 @@
         "published": "2026-12-08T08:57:35Z"
       },
       {
+        "title": "Kansas attorney general settles data breach lawsuit with Baker University for $50,000",
+        "outlet": "Kansas Reflector",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTnJqLXdKV3Y5SnkyampBOUZoUFc3S2dZbjBSZUtBQkYyWUdkSDA1YnpQdHJRRHRwSkxxcmp6d1ZMVGhEeU1CSmNfOHRIRS01ZUlNcTRFbzk1cjZLaTBHRGhKazg3WTRDdzNTLXFyUllrVnA3dHNvR2RiWmR4WnlpNXBrQUVWbmhYTkFfRU54QjJOQVFrX0FGS2ZJWTNIblpFOTZ4X1R1OEQyVVd1dkRrWmtRajZiX0hMZHQ3YjRVd08?oc=5",
+        "published": "2026-12-09T17:53:45Z"
+      },
+      {
         "title": "UN Refugee Agency says 660,000 impacted by data breach",
         "outlet": "The Record from Recorded Future News",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oVWxOZWxxSlFCb2ZQSkRtNE5QcXhEU3ZWSzQ0dktZd1J2aVVUaDlieWtUeFZSbmxmREFELThESkpZajVxZ1o1SkZNYUxjVkJIS2hRdlJyeWNRNzQ5UkV0Y1RQVmoySkhjeTY4azZVWlk3aUlldjB0NWtLVQ?oc=5",
         "published": "2026-12-07T16:33:10Z"
       },
       {
-        "title": "Local tax prep firm reports data breach affecting thousands of customers",
-        "outlet": "Boise Dev",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNc0dacXRGc3ZUeGZZTnY3OFRkSDNsVHFEYXh4THRZR1lJZTFHb1hoX0hhWnNrR3ZxMmdjX1lmRTlOVElwc29JZkRtZHdkaC15TGlLR1hYV2x5OGN1U1NmTmpDMDJLQUhGaTJnWjJxa0VzTE9NQ0tQZmJxdkwwZ1VOTWJOZkQ0NDRnYkJkOEl0eWFITkY3MXFKcUtra2lJdmJmejZCTnY4cWdtN0N5XzRYX2pB?oc=5",
-        "published": "2026-12-07T19:28:16Z"
+        "title": "Medstreaming Settles Class Action Data Breach Lawsuit",
+        "outlet": "The HIPAA Journal",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lVzBDWkVRelRLYW10Qk9VTUFGUzhiMXYwN2VLdE81Q1Q4VDNoWS1oeUdFemRTSXdfdkNHZld3TVYyaHEwRm54NlFja18wMU5sVU5ibms0dmtub2J2NndISF8xU0l2dzZRczVENG8tb2cwMGc?oc=5",
+        "published": "2026-12-09T16:06:09Z"
       },
       {
-        "title": "Telehealth platform LifeStance Health discloses data breach",
-        "outlet": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS054S2pZQ2M5YklGSnJCWGxWUjl5MUJRM2VGMWl4a0tvSm80cXBBS0xveFJ6QlllVXR6bnIzTmQwZ3ozYmkxSFdOMFpMODJjX0RGMFBEWWdFekZfSEdTa09pZE80Wk9FSFdXcnRscFhkemZ6SVZDc1VRbmJoVE5hdTZGOFRtTWkyVWFIV0lpUXZpeWQ1azNqZWlIc3RUYzFEdEVobDFoczZJY05KUlA0Q013?oc=5",
-        "published": "2026-12-02T22:39:23Z"
+        "title": "Woolworths suspends online shopping after data breach",
+        "outlet": "Business Insurance",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT0lOX1BkZDBzcS1aaUppU0V4M09SX3V6QTZtaXdRNmZ6Umk1WXg1UndzVTY5dWlSUWpIMGpQQUJvbnA2emM0cUc2d0RZQUNMU2pxY2RJM3ZicDNyd1N1QVRMYlNYRmZaTXFXaGpwV0hWcEZ5ODBvMHpaeHJtS2tpZnhqUElmdS1icjRSMkoxS2otUQ?oc=5",
+        "published": "2026-12-09T14:25:20Z"
       },
       {
         "title": "5M Exposed by Australia Post Data Breach",
@@ -113,22 +119,16 @@
         "published": "2026-12-08T15:55:00Z"
       },
       {
-        "title": "Oroville Hospital Data Breach Exposes Patient SSNs; Lawsuit Possible",
-        "outlet": "ClassAction.org",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ1ZuM01qNkdxa3Zfd0h5Z0lRRU44NWQtdnhXN2xIMUJsYVFLSUlyXzh6dDhwVzZSUFFILVhMa0pTSVRnTUVPTkRkSzZTaEZ6YkdrMVVfWmZYLXk4TjJkVkpCdV8yaDJ5cmxpQXBJZWpmR2p1dWhNaDdMbk9zY2xSeW12MWhQQWM?oc=5",
-        "published": "2026-12-08T16:32:03Z"
+        "title": "JPMorgan investigating alleged data breach, finds no evidence of leak",
+        "outlet": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVlSOEdrNF9jTk8wQ0RleHU4RVRFVzB0LVBjbWtKb3FrSG95VVMtMWk4b01yMWJKRWJ2cjRjNUlxaE50N2p4RkRHVmxjN0ZlcU9iTmNUaDdwR3l5VFpFUzFFN3o2ejFiYkFXRlhqdXRqdXEwSkN2YlMtTVJBTGtQOTVwOWI0X0FoLUZ2U1YwdDRyeWliNE5TLXVJTUtSamsxOU5FNXBDRnBGS09GX3cxbFlrQjg4MUNVUVE?oc=5",
+        "published": "2026-12-08T19:55:38Z"
       },
       {
-        "title": "Kansas attorney general settles data breach lawsuit with Baker University for $50,000",
-        "outlet": "Kansas Reflector",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTnJqLXdKV3Y5SnkyampBOUZoUFc3S2dZbjBSZUtBQkYyWUdkSDA1YnpQdHJRRHRwSkxxcmp6d1ZMVGhEeU1CSmNfOHRIRS01ZUlNcTRFbzk1cjZLaTBHRGhKazg3WTRDdzNTLXFyUllrVnA3dHNvR2RiWmR4WnlpNXBrQUVWbmhYTkFfRU54QjJOQVFrX0FGS2ZJWTNIblpFOTZ4X1R1OEQyVVd1dkRrWmtRajZiX0hMZHQ3YjRVd08?oc=5",
-        "published": "2026-12-09T17:53:45Z"
-      },
-      {
-        "title": "What was the extent of the DoorDash data breach?",
-        "outlet": "KTAR News 92.3 FM",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRWFxMmszVnlkNWt1UUpycjk3QWpfR0ROS00tbkx5RENfYkpHeVBFMVJhQ0ZBdnNrZFFIaFJwZnZUQnFaYVc0ak1oWWdMLXhFWEwwdVc2V2pQSm1Vc2lkOUFicTd5VGtONkd3dG5ZYzZIalZ2QTV4NXlQVlhKWTZkcy1kTmU5ZFFteU9fdmdlOEpZZU5WU2hGazk0ZDNvWXl5TFFBWUZialVvamc?oc=5",
-        "published": "2026-12-08T22:09:35Z"
+        "title": "DoorDash data breach leaks over 273M users’ addresses",
+        "outlet": "TechCrunch",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV3RhNktILWJVZUJUdkVMMWFSWndMVXFPSjRPNVhkTjR1ZkJJa2pLcENIVHRpYkVMQzhzTFJEVGJ3QmEwV1NjVXhNWFRqWWFwNkR2azFqX2JxbjhYVFZUaXY0ajdxWU9abTlpNG84S0hVdmxVZEp3UHZlQlB3RENLWE1YMlhqLS0zSl85dy1Jelc?oc=5",
+        "published": "2026-12-07T14:33:53Z"
       }
     ]
   },
