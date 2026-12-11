@@ -1,16 +1,24 @@
 {
-  "as_of": "2026-12-10T09:55:28Z",
+  "as_of": "2026-12-11T03:46:58Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
     "api": "https://haveibeenpwned.com/api/v3/breaches",
-    "catalog_total": 1060,
-    "breaches_2026": 100,
-    "pwn_2026": 579089558,
-    "added_2026": 125,
-    "added_7d": 1,
+    "catalog_total": 1061,
+    "breaches_2026": 101,
+    "pwn_2026": 579419986,
+    "added_2026": 126,
+    "added_7d": 2,
     "added_30d": 11,
     "latest": [
+      {
+        "name": "BreachForumsBreachedSt",
+        "title": "BreachForums (breached.st)",
+        "added": "2026-12-10T22:12:44Z",
+        "breach_date": "2026-12-03",
+        "pwn_count": 330428,
+        "url": "https://haveibeenpwned.com/PwnedWebsites#BreachForumsBreachedSt"
+      },
       {
         "name": "DoorDash2026",
         "title": "DoorDash (2026)",
@@ -66,14 +74,6 @@
         "breach_date": "2026-11-02",
         "pwn_count": 724323,
         "url": "https://haveibeenpwned.com/PwnedWebsites#TooLost"
-      },
-      {
-        "name": "Careers360",
-        "title": "Careers360",
-        "added": "2026-11-20T03:44:54Z",
-        "breach_date": "2026-11-14",
-        "pwn_count": 3609421,
-        "url": "https://haveibeenpwned.com/PwnedWebsites#Careers360"
       }
     ]
   },
@@ -83,10 +83,10 @@
     "hits_7d": 100,
     "latest": [
       {
-        "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
-        "outlet": "SecurityWeek",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVRBdEdtNFlGenVMaGhyQm1FX3BTd0RBZXpQR2dfaTF5UE9zZ2dacEhBa2JQRDg3WHlRU0ZST0tLWGdZWEI4d0Z3cVN4cjFuNjBSS0I2cEdYaW5uV2tpeDUwajgxNDRNZHA5d0MxSm00cWRyWkM2VGhRaFlZMGhWdWtxQ3BDVGRPRmtTYTZHTFUxY3Zsbm5Td9IBngFBVV95cUxPZkZuZk5ud2g3cDlMTjRfWEdTZWo2ZEJuUzF6Qk4tWXpUVElKMjNHOEh2d0Y2YjN6eC1pYlR1QXZtT2Y4aklkSG5JeUc5NUQwQ2Q4NWktOWhSN1RrMEpmUkkxMGxEVUJlTGxPd2xTS3VYcENvQXU5RlJfMTVGeTZLVUhucm0zeFZxUEdlNjFBNGRKMkZ4VVZCb1RNTVRHZw?oc=5",
-        "published": "2026-12-08T08:57:35Z"
+        "title": "Grand Theft Torrent: First Days of the GTA 6 Leak",
+        "outlet": "Bitsight",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hVjhGUE5zYm5GM1B4WHZvd3lLMFhKTE5fcGphVF9ISU5keFkxRk5HcTBXUHV5ZTctd2hjbHphc3JFbnNORVZ4RzlYQnhla2dNWURpN3ZFR2Q0cmVyenNSbUg5OXhfM01URmlldg?oc=5",
+        "published": "2026-12-10T14:20:58Z"
       },
       {
         "title": "Kansas attorney general settles data breach lawsuit with Baker University for $50,000",
@@ -95,40 +95,40 @@
         "published": "2026-12-09T17:53:45Z"
       },
       {
+        "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+        "outlet": "SecurityWeek",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVRBdEdtNFlGenVMaGhyQm1FX3BTd0RBZXpQR2dfaTF5UE9zZ2dacEhBa2JQRDg3WHlRU0ZST0tLWGdZWEI4d0Z3cVN4cjFuNjBSS0I2cEdYaW5uV2tpeDUwajgxNDRNZHA5d0MxSm00cWRyWkM2VGhRaFlZMGhWdWtxQ3BDVGRPRmtTYTZHTFUxY3Zsbm5Td9IBngFBVV95cUxPZkZuZk5ud2g3cDlMTjRfWEdTZWo2ZEJuUzF6Qk4tWXpUVElKMjNHOEh2d0Y2YjN6eC1pYlR1QXZtT2Y4aklkSG5JeUc5NUQwQ2Q4NWktOWhSN1RrMEpmUkkxMGxEVUJlTGxPd2xTS3VYcENvQXU5RlJfMTVGeTZLVUhucm0zeFZxUEdlNjFBNGRKMkZ4VVZCb1RNTVRHZw?oc=5",
+        "published": "2026-12-08T08:57:35Z"
+      },
+      {
+        "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+        "outlet": "TechCrunch",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX3ExVEVCei1uSnRIUGhOMEt0ZnBMNzVGdFJ1Zk9kektXbkpITWRfbldUXzc2RlgyTHRHejBmSEd0dkV6U21KY1l4RHpVblF5UE9JSURIdENmbjVCX2Z5SHhJU3RkNWktRDVXYzlPUjNuTFRlOUViQWlkQ1Z5bTNYN1JWZHpFMWVkaGJHQnI4bFhTTTF5RkNXcHExVkptbjF6Zjk2cGdUcUdiVHFzengw?oc=5",
+        "published": "2026-12-10T21:09:39Z"
+      },
+      {
         "title": "UN Refugee Agency says 660,000 impacted by data breach",
         "outlet": "The Record from Recorded Future News",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oVWxOZWxxSlFCb2ZQSkRtNE5QcXhEU3ZWSzQ0dktZd1J2aVVUaDlieWtUeFZSbmxmREFELThESkpZajVxZ1o1SkZNYUxjVkJIS2hRdlJyeWNRNzQ5UkV0Y1RQVmoySkhjeTY4azZVWlk3aUlldjB0NWtLVQ?oc=5",
         "published": "2026-12-07T16:33:10Z"
       },
       {
-        "title": "Medstreaming Settles Class Action Data Breach Lawsuit",
-        "outlet": "The HIPAA Journal",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lVzBDWkVRelRLYW10Qk9VTUFGUzhiMXYwN2VLdE81Q1Q4VDNoWS1oeUdFemRTSXdfdkNHZld3TVYyaHEwRm54NlFja18wMU5sVU5ibms0dmtub2J2NndISF8xU0l2dzZRczVENG8tb2cwMGc?oc=5",
-        "published": "2026-12-09T16:06:09Z"
+        "title": "South Korea's Hyundai Card says data breach affects about 800,000 merchants",
+        "outlet": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZmVYVEtCdlBXMndtZThLN1Z0WmthLTBneTQ4WWI5VzF4YXVDNmJlRTZWWTZyYlNlNnVZOWp2Umx5cnpYQkZ4TXRQb3FQcWVzZWhUdmdrVE9jVzJ5d09TVGt4NjEwZDFwQW8yOTJyeGhkNTRpMUduZWpTNDhoSFdtWmhWd0x1Tk9sSGhZWGN3aDZfWHN4WU1uUkFDMDFETFhDQ1dQR1JQVk0zZGR2LUNIN3F0UXo0bnVoZ2duZkVjM1pDcTFBbjZv?oc=5",
+        "published": "2026-12-08T10:39:18Z"
+      },
+      {
+        "title": "Australia Post discloses data breach affecting millions",
+        "outlet": "MSSP Alert",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObVhTb3lMd2dtVi16cUh2bTZ4S2QzUHA1eEpDck4yRmVZcUxoRmxGWVNTUDFhUkdSTTN4NkZzSVRGM3puYVp6RXNfRzZKdUlUTzgtb3ZNSExIYXdUWEtVNFJsMVVmLUZxWE1qd0swZVp1SzIwdmpWZ3V2SlJpc0pQU1VBTkwzZUpjRFZqektaNmg?oc=5",
+        "published": "2026-12-09T14:46:06Z"
       },
       {
         "title": "Woolworths suspends online shopping after data breach",
         "outlet": "Business Insurance",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT0lOX1BkZDBzcS1aaUppU0V4M09SX3V6QTZtaXdRNmZ6Umk1WXg1UndzVTY5dWlSUWpIMGpQQUJvbnA2emM0cUc2d0RZQUNMU2pxY2RJM3ZicDNyd1N1QVRMYlNYRmZaTXFXaGpwV0hWcEZ5ODBvMHpaeHJtS2tpZnhqUElmdS1icjRSMkoxS2otUQ?oc=5",
         "published": "2026-12-09T14:25:20Z"
-      },
-      {
-        "title": "5M Exposed by Australia Post Data Breach",
-        "outlet": "Security Magazine",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdFBYa1FxSjRqeF8weHMtc2lTRkhSYm5USnR0dnhkeHoyMDlyaTl1TFgtTlF2dmxqenJIaHpzVFlfUFBYbjFkQzVzMTlHakxjWDZwTUVDOXZPSXpOYlNHaXYtSUxoQTBvQnVfUFJ2MjF4UmtWbDhrOUhESkF5OHRmRVBQWFh0Nm5lUVVsUHNFN0F0cE0?oc=5",
-        "published": "2026-12-08T15:55:00Z"
-      },
-      {
-        "title": "JPMorgan investigating alleged data breach, finds no evidence of leak",
-        "outlet": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVlSOEdrNF9jTk8wQ0RleHU4RVRFVzB0LVBjbWtKb3FrSG95VVMtMWk4b01yMWJKRWJ2cjRjNUlxaE50N2p4RkRHVmxjN0ZlcU9iTmNUaDdwR3l5VFpFUzFFN3o2ejFiYkFXRlhqdXRqdXEwSkN2YlMtTVJBTGtQOTVwOWI0X0FoLUZ2U1YwdDRyeWliNE5TLXVJTUtSamsxOU5FNXBDRnBGS09GX3cxbFlrQjg4MUNVUVE?oc=5",
-        "published": "2026-12-08T19:55:38Z"
-      },
-      {
-        "title": "DoorDash data breach leaks over 273M users’ addresses",
-        "outlet": "TechCrunch",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV3RhNktILWJVZUJUdkVMMWFSWndMVXFPSjRPNVhkTjR1ZkJJa2pLcENIVHRpYkVMQzhzTFJEVGJ3QmEwV1NjVXhNWFRqWWFwNkR2azFqX2JxbjhYVFZUaXY0ajdxWU9abTlpNG84S0hVdmxVZEp3UHZlQlB3RENLWE1YMlhqLS0zSl85dy1Jelc?oc=5",
-        "published": "2026-12-07T14:33:53Z"
       }
     ]
   },
