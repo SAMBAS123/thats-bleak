@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11T03:46:58Z",
+  "as_of": "2026-12-11T21:19:01Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -9,7 +9,7 @@
     "pwn_2026": 579419986,
     "added_2026": 126,
     "added_7d": 2,
-    "added_30d": 11,
+    "added_30d": 10,
     "latest": [
       {
         "name": "BreachForumsBreachedSt",
@@ -101,34 +101,34 @@
         "published": "2026-12-08T08:57:35Z"
       },
       {
-        "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
-        "outlet": "TechCrunch",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX3ExVEVCei1uSnRIUGhOMEt0ZnBMNzVGdFJ1Zk9kektXbkpITWRfbldUXzc2RlgyTHRHejBmSEd0dkV6U21KY1l4RHpVblF5UE9JSURIdENmbjVCX2Z5SHhJU3RkNWktRDVXYzlPUjNuTFRlOUViQWlkQ1Z5bTNYN1JWZHpFMWVkaGJHQnI4bFhTTTF5RkNXcHExVkptbjF6Zjk2cGdUcUdiVHFzengw?oc=5",
-        "published": "2026-12-10T21:09:39Z"
-      },
-      {
-        "title": "UN Refugee Agency says 660,000 impacted by data breach",
-        "outlet": "The Record from Recorded Future News",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oVWxOZWxxSlFCb2ZQSkRtNE5QcXhEU3ZWSzQ0dktZd1J2aVVUaDlieWtUeFZSbmxmREFELThESkpZajVxZ1o1SkZNYUxjVkJIS2hRdlJyeWNRNzQ5UkV0Y1RQVmoySkhjeTY4azZVWlk3aUlldjB0NWtLVQ?oc=5",
-        "published": "2026-12-07T16:33:10Z"
-      },
-      {
         "title": "South Korea's Hyundai Card says data breach affects about 800,000 merchants",
         "outlet": "Reuters",
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZmVYVEtCdlBXMndtZThLN1Z0WmthLTBneTQ4WWI5VzF4YXVDNmJlRTZWWTZyYlNlNnVZOWp2Umx5cnpYQkZ4TXRQb3FQcWVzZWhUdmdrVE9jVzJ5d09TVGt4NjEwZDFwQW8yOTJyeGhkNTRpMUduZWpTNDhoSFdtWmhWd0x1Tk9sSGhZWGN3aDZfWHN4WU1uUkFDMDFETFhDQ1dQR1JQVk0zZGR2LUNIN3F0UXo0bnVoZ2duZkVjM1pDcTFBbjZv?oc=5",
         "published": "2026-12-08T10:39:18Z"
       },
       {
-        "title": "Australia Post discloses data breach affecting millions",
-        "outlet": "MSSP Alert",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObVhTb3lMd2dtVi16cUh2bTZ4S2QzUHA1eEpDck4yRmVZcUxoRmxGWVNTUDFhUkdSTTN4NkZzSVRGM3puYVp6RXNfRzZKdUlUTzgtb3ZNSExIYXdUWEtVNFJsMVVmLUZxWE1qd0swZVp1SzIwdmpWZ3V2SlJpc0pQU1VBTkwzZUpjRFZqektaNmg?oc=5",
-        "published": "2026-12-09T14:46:06Z"
+        "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+        "outlet": "TechCrunch",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX3ExVEVCei1uSnRIUGhOMEt0ZnBMNzVGdFJ1Zk9kektXbkpITWRfbldUXzc2RlgyTHRHejBmSEd0dkV6U21KY1l4RHpVblF5UE9JSURIdENmbjVCX2Z5SHhJU3RkNWktRDVXYzlPUjNuTFRlOUViQWlkQ1Z5bTNYN1JWZHpFMWVkaGJHQnI4bFhTTTF5RkNXcHExVkptbjF6Zjk2cGdUcUdiVHFzengw?oc=5",
+        "published": "2026-12-10T21:09:39Z"
       },
       {
-        "title": "Woolworths suspends online shopping after data breach",
-        "outlet": "Business Insurance",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT0lOX1BkZDBzcS1aaUppU0V4M09SX3V6QTZtaXdRNmZ6Umk1WXg1UndzVTY5dWlSUWpIMGpQQUJvbnA2emM0cUc2d0RZQUNMU2pxY2RJM3ZicDNyd1N1QVRMYlNYRmZaTXFXaGpwV0hWcEZ5ODBvMHpaeHJtS2tpZnhqUElmdS1icjRSMkoxS2otUQ?oc=5",
-        "published": "2026-12-09T14:25:20Z"
+        "title": "Nigerian authorities confirm large-scale data breach of world leaders' travel documents - ABC News",
+        "outlet": "Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUdvQ1BsNVJNX1ZGRUpnYjMwa3JIQWt3bExvSWJ4RTktRXVnRG5nQVZ5b0E3eFc4bGg5ZkNnR0x4eUEtZktQZnhLM2g5ekxKcnE0UlI5MVdsdmhSUW9lRDRWaGRPN3NYSmUza0V3anRSMVd6TjhhZVhkaEZCc1dSaEhyWkpVODZNcEprdF9TUmMxT2RsbC00X1VxMHhhOWVOd0FiY1NFZG5reV9JVmFEX3Jn0gG3AUFVX3lxTE1aWnJXUUpPQ1V5S08yVFVnZFhCekVXUVFseGdqWmZ2ZWpLbTdCTnJiWWl3Mjc5VzMzRm0zNTdxcmxIdFVKM2E1VEEwdnVlTmVKLXFOTmxBUFlxaE0yU0FTN0JYcDBCR2dray1xSThGVi1LQ3hoclJrZm5FVC1yYzVZbFBudFg0N2Vfbkd3Wm9ENC1XSTNDYmF0NTU3d3RlVHl2NGdVWXU1QjJFbU0zMjNBWWlxdnM1cw?oc=5",
+        "published": "2026-12-11T10:19:33Z"
+      },
+      {
+        "title": "NMCV Business Data Breach? Attorneys Investigate Hackers' Claims",
+        "outlet": "ClassAction.org",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXZqQ05qbl82VWw3RVB1MS1xUC1uNXctMzk3bWIzNEZLTTZTTjRwMW92U0V4M1lBNlBHSkxtSWR0b2Zodk9nUTRyM0pNRlpVdHV5QjZPSDd4RDgtMnlOUEVUWWQxMm1iaHZZVTd0MkF4Zy1BaE9CUXFMbUFjTzdWakR3?oc=5",
+        "published": "2026-12-11T15:43:37Z"
+      },
+      {
+        "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
+        "outlet": "The Record from Recorded Future News",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Gek5SWjQ4dXdRSWNSNmp4aklvT0RoVHB5RE4wYXhidTY0WmlZQ1VFM1pLSlpaR3kzY1plQjk1VVRHR21NX0VfUFNsOTg5LXNicXc3SWZfWlQ1NDlpbmtGZkptV2F2VGZiYlpGbUxZRzNvdw?oc=5",
+        "published": "2026-12-10T14:34:34Z"
       }
     ]
   },
