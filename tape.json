@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11T21:19:01Z",
+  "as_of": "2026-12-12T11:26:46Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -95,10 +95,10 @@
         "published": "2026-12-09T17:53:45Z"
       },
       {
-        "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
-        "outlet": "SecurityWeek",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVRBdEdtNFlGenVMaGhyQm1FX3BTd0RBZXpQR2dfaTF5UE9zZ2dacEhBa2JQRDg3WHlRU0ZST0tLWGdZWEI4d0Z3cVN4cjFuNjBSS0I2cEdYaW5uV2tpeDUwajgxNDRNZHA5d0MxSm00cWRyWkM2VGhRaFlZMGhWdWtxQ3BDVGRPRmtTYTZHTFUxY3Zsbm5Td9IBngFBVV95cUxPZkZuZk5ud2g3cDlMTjRfWEdTZWo2ZEJuUzF6Qk4tWXpUVElKMjNHOEh2d0Y2YjN6eC1pYlR1QXZtT2Y4aklkSG5JeUc5NUQwQ2Q4NWktOWhSN1RrMEpmUkkxMGxEVUJlTGxPd2xTS3VYcENvQXU5RlJfMTVGeTZLVUhucm0zeFZxUEdlNjFBNGRKMkZ4VVZCb1RNTVRHZw?oc=5",
-        "published": "2026-12-08T08:57:35Z"
+        "title": "Data breach may have involved health info for 17K Metrocare patients",
+        "outlet": "KERA News Breakthroughs",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZG9DMkstVXQzNEFtU1lQWC1JbmJRUTh3NFhkbGVfT2JtRndBeXpLS1VxNmNJekVoTTltckZtWnQtWV8wc0xlQTBkamkyS2hNZ3ZoUDNOMlg0aFQ3UDFMc2F1aERvb0RQN2piamlsZXhBLTVmVDFtMjUwU2dHTGpxMU85TEVLR0R0WF8yTXJJU2FfWEpGSmp6d0tFelQ5eC1JTjg4eWJCbHFsZ3ZMNU5UOENIdzJBRlF2NDdhekREelRNbFZrRjVIdjBBMk54dkNzd2FXdHRPMG1ySE5xOFE?oc=5",
+        "published": "2026-12-11T21:25:43Z"
       },
       {
         "title": "South Korea's Hyundai Card says data breach affects about 800,000 merchants",
@@ -107,28 +107,28 @@
         "published": "2026-12-08T10:39:18Z"
       },
       {
+        "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+        "outlet": "SecurityWeek",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVRBdEdtNFlGenVMaGhyQm1FX3BTd0RBZXpQR2dfaTF5UE9zZ2dacEhBa2JQRDg3WHlRU0ZST0tLWGdZWEI4d0Z3cVN4cjFuNjBSS0I2cEdYaW5uV2tpeDUwajgxNDRNZHA5d0MxSm00cWRyWkM2VGhRaFlZMGhWdWtxQ3BDVGRPRmtTYTZHTFUxY3Zsbm5Td9IBngFBVV95cUxPZkZuZk5ud2g3cDlMTjRfWEdTZWo2ZEJuUzF6Qk4tWXpUVElKMjNHOEh2d0Y2YjN6eC1pYlR1QXZtT2Y4aklkSG5JeUc5NUQwQ2Q4NWktOWhSN1RrMEpmUkkxMGxEVUJlTGxPd2xTS3VYcENvQXU5RlJfMTVGeTZLVUhucm0zeFZxUEdlNjFBNGRKMkZ4VVZCb1RNTVRHZw?oc=5",
+        "published": "2026-12-08T08:57:35Z"
+      },
+      {
+        "title": "Accumedic Data Breach Affects Multiple New York Mental Health Providers",
+        "outlet": "The HIPAA Journal",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01c3dnbFJydC1uRXFPakg5TE5uT1NyMkhCN0JpYzZJeVdpNkFHaENZSjh2QnlyU2djWUVLUWNLR0RVaHRjQnJ1Rjk4X3NoalpycExiNE1abnRLNlFZWHpKZm9VSlVDd29HX1pVbFoxQlV2NUdtS2Nv?oc=5",
+        "published": "2026-12-11T17:44:14Z"
+      },
+      {
         "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
         "outlet": "TechCrunch",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX3ExVEVCei1uSnRIUGhOMEt0ZnBMNzVGdFJ1Zk9kektXbkpITWRfbldUXzc2RlgyTHRHejBmSEd0dkV6U21KY1l4RHpVblF5UE9JSURIdENmbjVCX2Z5SHhJU3RkNWktRDVXYzlPUjNuTFRlOUViQWlkQ1Z5bTNYN1JWZHpFMWVkaGJHQnI4bFhTTTF5RkNXcHExVkptbjF6Zjk2cGdUcUdiVHFzengw?oc=5",
         "published": "2026-12-10T21:09:39Z"
       },
       {
-        "title": "Nigerian authorities confirm large-scale data breach of world leaders' travel documents - ABC News",
-        "outlet": "Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUdvQ1BsNVJNX1ZGRUpnYjMwa3JIQWt3bExvSWJ4RTktRXVnRG5nQVZ5b0E3eFc4bGg5ZkNnR0x4eUEtZktQZnhLM2g5ekxKcnE0UlI5MVdsdmhSUW9lRDRWaGRPN3NYSmUza0V3anRSMVd6TjhhZVhkaEZCc1dSaEhyWkpVODZNcEprdF9TUmMxT2RsbC00X1VxMHhhOWVOd0FiY1NFZG5reV9JVmFEX3Jn0gG3AUFVX3lxTE1aWnJXUUpPQ1V5S08yVFVnZFhCekVXUVFseGdqWmZ2ZWpLbTdCTnJiWWl3Mjc5VzMzRm0zNTdxcmxIdFVKM2E1VEEwdnVlTmVKLXFOTmxBUFlxaE0yU0FTN0JYcDBCR2dray1xSThGVi1LQ3hoclJrZm5FVC1yYzVZbFBudFg0N2Vfbkd3Wm9ENC1XSTNDYmF0NTU3d3RlVHl2NGdVWXU1QjJFbU0zMjNBWWlxdnM1cw?oc=5",
-        "published": "2026-12-11T10:19:33Z"
-      },
-      {
         "title": "NMCV Business Data Breach? Attorneys Investigate Hackers' Claims",
         "outlet": "ClassAction.org",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXZqQ05qbl82VWw3RVB1MS1xUC1uNXctMzk3bWIzNEZLTTZTTjRwMW92U0V4M1lBNlBHSkxtSWR0b2Zodk9nUTRyM0pNRlpVdHV5QjZPSDd4RDgtMnlOUEVUWWQxMm1iaHZZVTd0MkF4Zy1BaE9CUXFMbUFjTzdWakR3?oc=5",
         "published": "2026-12-11T15:43:37Z"
-      },
-      {
-        "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
-        "outlet": "The Record from Recorded Future News",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Gek5SWjQ4dXdRSWNSNmp4aklvT0RoVHB5RE4wYXhidTY0WmlZQ1VFM1pLSlpaR3kzY1plQjk1VVRHR21NX0VfUFNsOTg5LXNicXc3SWZfWlQ1NDlpbmtGZkptV2F2VGZiYlpGbUxZRzNvdw?oc=5",
-        "published": "2026-12-10T14:34:34Z"
       }
     ]
   },
