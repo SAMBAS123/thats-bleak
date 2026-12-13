@@ -1,16 +1,24 @@
 {
-  "as_of": "2026-12-12T11:26:46Z",
+  "as_of": "2026-12-13T03:13:47Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
     "api": "https://haveibeenpwned.com/api/v3/breaches",
-    "catalog_total": 1061,
-    "breaches_2026": 101,
-    "pwn_2026": 579419986,
-    "added_2026": 126,
-    "added_7d": 2,
-    "added_30d": 10,
+    "catalog_total": 1062,
+    "breaches_2026": 102,
+    "pwn_2026": 579689713,
+    "added_2026": 127,
+    "added_7d": 3,
+    "added_30d": 11,
     "latest": [
+      {
+        "name": "Fnatic",
+        "title": "Fnatic",
+        "added": "2026-12-12T15:59:56Z",
+        "breach_date": "2026-12-11",
+        "pwn_count": 269727,
+        "url": "https://haveibeenpwned.com/PwnedWebsites#Fnatic"
+      },
       {
         "name": "BreachForumsBreachedSt",
         "title": "BreachForums (breached.st)",
@@ -66,14 +74,6 @@
         "breach_date": "2026-09-06",
         "pwn_count": 355051,
         "url": "https://haveibeenpwned.com/PwnedWebsites#Bromcom"
-      },
-      {
-        "name": "TooLost",
-        "title": "Too Lost",
-        "added": "2026-11-20T19:17:16Z",
-        "breach_date": "2026-11-02",
-        "pwn_count": 724323,
-        "url": "https://haveibeenpwned.com/PwnedWebsites#TooLost"
       }
     ]
   },
@@ -95,28 +95,16 @@
         "published": "2026-12-09T17:53:45Z"
       },
       {
-        "title": "Data breach may have involved health info for 17K Metrocare patients",
-        "outlet": "KERA News Breakthroughs",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZG9DMkstVXQzNEFtU1lQWC1JbmJRUTh3NFhkbGVfT2JtRndBeXpLS1VxNmNJekVoTTltckZtWnQtWV8wc0xlQTBkamkyS2hNZ3ZoUDNOMlg0aFQ3UDFMc2F1aERvb0RQN2piamlsZXhBLTVmVDFtMjUwU2dHTGpxMU85TEVLR0R0WF8yTXJJU2FfWEpGSmp6d0tFelQ5eC1JTjg4eWJCbHFsZ3ZMNU5UOENIdzJBRlF2NDdhekREelRNbFZrRjVIdjBBMk54dkNzd2FXdHRPMG1ySE5xOFE?oc=5",
-        "published": "2026-12-11T21:25:43Z"
-      },
-      {
-        "title": "South Korea's Hyundai Card says data breach affects about 800,000 merchants",
-        "outlet": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZmVYVEtCdlBXMndtZThLN1Z0WmthLTBneTQ4WWI5VzF4YXVDNmJlRTZWWTZyYlNlNnVZOWp2Umx5cnpYQkZ4TXRQb3FQcWVzZWhUdmdrVE9jVzJ5d09TVGt4NjEwZDFwQW8yOTJyeGhkNTRpMUduZWpTNDhoSFdtWmhWd0x1Tk9sSGhZWGN3aDZfWHN4WU1uUkFDMDFETFhDQ1dQR1JQVk0zZGR2LUNIN3F0UXo0bnVoZ2duZkVjM1pDcTFBbjZv?oc=5",
-        "published": "2026-12-08T10:39:18Z"
-      },
-      {
         "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
         "outlet": "SecurityWeek",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVRBdEdtNFlGenVMaGhyQm1FX3BTd0RBZXpQR2dfaTF5UE9zZ2dacEhBa2JQRDg3WHlRU0ZST0tLWGdZWEI4d0Z3cVN4cjFuNjBSS0I2cEdYaW5uV2tpeDUwajgxNDRNZHA5d0MxSm00cWRyWkM2VGhRaFlZMGhWdWtxQ3BDVGRPRmtTYTZHTFUxY3Zsbm5Td9IBngFBVV95cUxPZkZuZk5ud2g3cDlMTjRfWEdTZWo2ZEJuUzF6Qk4tWXpUVElKMjNHOEh2d0Y2YjN6eC1pYlR1QXZtT2Y4aklkSG5JeUc5NUQwQ2Q4NWktOWhSN1RrMEpmUkkxMGxEVUJlTGxPd2xTS3VYcENvQXU5RlJfMTVGeTZLVUhucm0zeFZxUEdlNjFBNGRKMkZ4VVZCb1RNTVRHZw?oc=5",
         "published": "2026-12-08T08:57:35Z"
       },
       {
-        "title": "Accumedic Data Breach Affects Multiple New York Mental Health Providers",
-        "outlet": "The HIPAA Journal",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01c3dnbFJydC1uRXFPakg5TE5uT1NyMkhCN0JpYzZJeVdpNkFHaENZSjh2QnlyU2djWUVLUWNLR0RVaHRjQnJ1Rjk4X3NoalpycExiNE1abnRLNlFZWHpKZm9VSlVDd29HX1pVbFoxQlV2NUdtS2Nv?oc=5",
-        "published": "2026-12-11T17:44:14Z"
+        "title": "Data breach may have involved health info for 17K Metrocare patients",
+        "outlet": "KERA News Breakthroughs",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZG9DMkstVXQzNEFtU1lQWC1JbmJRUTh3NFhkbGVfT2JtRndBeXpLS1VxNmNJekVoTTltckZtWnQtWV8wc0xlQTBkamkyS2hNZ3ZoUDNOMlg0aFQ3UDFMc2F1aERvb0RQN2piamlsZXhBLTVmVDFtMjUwU2dHTGpxMU85TEVLR0R0WF8yTXJJU2FfWEpGSmp6d0tFelQ5eC1JTjg4eWJCbHFsZ3ZMNU5UOENIdzJBRlF2NDdhekREelRNbFZrRjVIdjBBMk54dkNzd2FXdHRPMG1ySE5xOFE?oc=5",
+        "published": "2026-12-11T21:25:43Z"
       },
       {
         "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
@@ -125,10 +113,22 @@
         "published": "2026-12-10T21:09:39Z"
       },
       {
-        "title": "NMCV Business Data Breach? Attorneys Investigate Hackers' Claims",
-        "outlet": "ClassAction.org",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXZqQ05qbl82VWw3RVB1MS1xUC1uNXctMzk3bWIzNEZLTTZTTjRwMW92U0V4M1lBNlBHSkxtSWR0b2Zodk9nUTRyM0pNRlpVdHV5QjZPSDd4RDgtMnlOUEVUWWQxMm1iaHZZVTd0MkF4Zy1BaE9CUXFMbUFjTzdWakR3?oc=5",
-        "published": "2026-12-11T15:43:37Z"
+        "title": "JPMorgan investigating alleged data breach, finds no evidence of leak",
+        "outlet": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVlSOEdrNF9jTk8wQ0RleHU4RVRFVzB0LVBjbWtKb3FrSG95VVMtMWk4b01yMWJKRWJ2cjRjNUlxaE50N2p4RkRHVmxjN0ZlcU9iTmNUaDdwR3l5VFpFUzFFN3o2ejFiYkFXRlhqdXRqdXEwSkN2YlMtTVJBTGtQOTVwOWI0X0FoLUZ2U1YwdDRyeWliNE5TLXVJTUtSamsxOU5FNXBDRnBGS09GX3cxbFlrQjg4MUNVUVE?oc=5",
+        "published": "2026-12-08T19:55:38Z"
+      },
+      {
+        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+        "outlet": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12alhjY3diVmpNRUZQOWRhdUlaTkdXTEsxaDk1XzNDd19kZmZublBtLW1GMWxjbTB0cXUwWUJZbEhpRzFyYzdvSFE2QmNHbFN4Z2tHZDhQUzFNZGs?oc=5",
+        "published": "2026-12-12T11:14:55Z"
+      },
+      {
+        "title": "Data breach hits European airlines including Ryanair, Wizz Air",
+        "outlet": "South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY0xzakhOZnpoTDJDMTR5M0tpQmVmdnM3SEdZalhtNTZWZUpBa0xBQVhBcllIX3JyQnhoRkNERm9fOERHM1NjeDZRRU5LaTNrVl9Sd1piOHdGaTJIeWZRU0ZqTkowUkw2ZkUyRzZJM3UtWUk1M2dJbnZlWlFOSFRKTXVmWHZ3QTdzemlQY2ZnSTdERGE4WWlGVldEbEU3X1VEMVpuSjItWF8wRzVBcWEwa000X0t4OEnSAbcBQVVfeXFMTl9RRVBKVWR1bEtNek5aYkFwWkt2RFpqYmF6WUp0Q1ZWN2FfZWlGZmhkYjZvRUg3Q0ZzWmhaN2lpeVhfSktfeXlRTmQ0ejhyV0w3R3hTYjNUd3B1SjZnTTY3QTZRQXRXYlpvZ2QwRTFDR3NvMUt0NGEwdEtoUnlVVVhRZ2VtMktGR1FkTThMWWhFdjBwcWRBN2s3MEdCbEkwMVZteFJwYXpuNTJMWXhUbXdWTS1IbWNr?oc=5",
+        "published": "2026-12-12T11:58:08Z"
       }
     ]
   },
