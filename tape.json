@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13T03:13:47Z",
+  "as_of": "2026-12-13T18:20:21Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -9,7 +9,7 @@
     "pwn_2026": 579689713,
     "added_2026": 127,
     "added_7d": 3,
-    "added_30d": 11,
+    "added_30d": 10,
     "latest": [
       {
         "name": "Fnatic",
@@ -113,22 +113,22 @@
         "published": "2026-12-10T21:09:39Z"
       },
       {
-        "title": "JPMorgan investigating alleged data breach, finds no evidence of leak",
-        "outlet": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVlSOEdrNF9jTk8wQ0RleHU4RVRFVzB0LVBjbWtKb3FrSG95VVMtMWk4b01yMWJKRWJ2cjRjNUlxaE50N2p4RkRHVmxjN0ZlcU9iTmNUaDdwR3l5VFpFUzFFN3o2ejFiYkFXRlhqdXRqdXEwSkN2YlMtTVJBTGtQOTVwOWI0X0FoLUZ2U1YwdDRyeWliNE5TLXVJTUtSamsxOU5FNXBDRnBGS09GX3cxbFlrQjg4MUNVUVE?oc=5",
-        "published": "2026-12-08T19:55:38Z"
+        "title": "Ryanair data breach exposes personal details of 500,000 passengers",
+        "outlet": "DW.com",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM1FzZXFveGVhYTE1RlF4R3RGZFp0SVdqZWs3MmltSE16YVFCUUVOU09VcEN3SEM2TWFpbVdHcXp6eDkzc1dZZVNxZnJyQ0ZDV1lYWmZLbnNVdTgyYnZGQTk1a3FMTVhOVWN2MlA1a0NYdkI2R3p1QXpFeWlCWS1qVGIwTlJpcFYzQWp3eWN1bGp1bmlZUThBM0FYY2ozUWvSAZ8BQVVfeXFMTnNJWlNhVVBmcUctZ1c1RnpiSnZDU1VTWDhyYkZZUm5IVU5TeEd4aFYxS1FQNFpWX3NMQkZVQ0xZR205b0Flb2VGMWt3YWE5a19XNGJWRVRLSEdWRXF2cDVZVk9lamlrekJkY3dOQWRrUjh3bjV0dHZSVU5DWGt3Q0JodlA5a2RWb3ZHVGdwa1UtZDk3ZjhnbXk2TDNmRF9Z?oc=5",
+        "published": "2026-12-12T10:39:29Z"
+      },
+      {
+        "title": "Accumedic Data Breach Affects Multiple New York Mental Health Providers",
+        "outlet": "The HIPAA Journal",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01c3dnbFJydC1uRXFPakg5TE5uT1NyMkhCN0JpYzZJeVdpNkFHaENZSjh2QnlyU2djWUVLUWNLR0RVaHRjQnJ1Rjk4X3NoalpycExiNE1abnRLNlFZWHpKZm9VSlVDd29HX1pVbFoxQlV2NUdtS2Nv?oc=5",
+        "published": "2026-12-11T17:44:14Z"
       },
       {
         "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
         "outlet": "BBC",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12alhjY3diVmpNRUZQOWRhdUlaTkdXTEsxaDk1XzNDd19kZmZublBtLW1GMWxjbTB0cXUwWUJZbEhpRzFyYzdvSFE2QmNHbFN4Z2tHZDhQUzFNZGs?oc=5",
         "published": "2026-12-12T11:14:55Z"
-      },
-      {
-        "title": "Data breach hits European airlines including Ryanair, Wizz Air",
-        "outlet": "South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY0xzakhOZnpoTDJDMTR5M0tpQmVmdnM3SEdZalhtNTZWZUpBa0xBQVhBcllIX3JyQnhoRkNERm9fOERHM1NjeDZRRU5LaTNrVl9Sd1piOHdGaTJIeWZRU0ZqTkowUkw2ZkUyRzZJM3UtWUk1M2dJbnZlWlFOSFRKTXVmWHZ3QTdzemlQY2ZnSTdERGE4WWlGVldEbEU3X1VEMVpuSjItWF8wRzVBcWEwa000X0t4OEnSAbcBQVVfeXFMTl9RRVBKVWR1bEtNek5aYkFwWkt2RFpqYmF6WUp0Q1ZWN2FfZWlGZmhkYjZvRUg3Q0ZzWmhaN2lpeVhfSktfeXlRTmQ0ejhyV0w3R3hTYjNUd3B1SjZnTTY3QTZRQXRXYlpvZ2QwRTFDR3NvMUt0NGEwdEtoUnlVVVhRZ2VtMktGR1FkTThMWWhFdjBwcWRBN2s3MEdCbEkwMVZteFJwYXpuNTJMWXhUbXdWTS1IbWNr?oc=5",
-        "published": "2026-12-12T11:58:08Z"
       }
     ]
   },
