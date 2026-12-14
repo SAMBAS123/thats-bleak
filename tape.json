@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13T18:20:21Z",
+  "as_of": "2026-12-14T08:12:22Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -8,7 +8,7 @@
     "breaches_2026": 102,
     "pwn_2026": 579689713,
     "added_2026": 127,
-    "added_7d": 3,
+    "added_7d": 2,
     "added_30d": 10,
     "latest": [
       {
@@ -89,6 +89,12 @@
         "published": "2026-12-10T14:20:58Z"
       },
       {
+        "title": "MDOT investigates data breach after cyberattack",
+        "outlet": "WREG.com",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVEpqT2hHY1VNN1JJSXBEYXo0ZGwzdmJkeVU1OThTbzFvVTNDSDlXam5sMXlrTUdBVjN0S2t6UWFleTlHUlNLdTlBaTNjMEZXT3lSdTc2cnhqX0ZYVm55anoycFJQalR1Tmxqa0Z0ZHpQeHZ3Rm42UkMtaFZVN3M1TEZHMnZBVlNaTEZhN05MMFrSAZYBQVVfeXFMT3BqbnhxNmJJNVc0SFVQSlhQQ1hFSzBoSm5JUXBFSGdZMmstM2xzem5lZVM0d2p0YjZJczdoT3dmSFlZTkJKZ0NoTGlaeW56WGxIdU42V1N6U21YOE0zY0FLTEZGQ21hRWRFalFMOHRqM0hfMmkzUjVSejY2LVFqQ1RvbTJNVXFRSXFBemt1VTc1RmFPZld3?oc=5",
+        "published": "2026-12-13T21:32:47Z"
+      },
+      {
         "title": "Kansas attorney general settles data breach lawsuit with Baker University for $50,000",
         "outlet": "Kansas Reflector",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTnJqLXdKV3Y5SnkyampBOUZoUFc3S2dZbjBSZUtBQkYyWUdkSDA1YnpQdHJRRHRwSkxxcmp6d1ZMVGhEeU1CSmNfOHRIRS01ZUlNcTRFbzk1cjZLaTBHRGhKazg3WTRDdzNTLXFyUllrVnA3dHNvR2RiWmR4WnlpNXBrQUVWbmhYTkFfRU54QjJOQVFrX0FGS2ZJWTNIblpFOTZ4X1R1OEQyVVd1dkRrWmtRajZiX0hMZHQ3YjRVd08?oc=5",
@@ -101,12 +107,6 @@
         "published": "2026-12-08T08:57:35Z"
       },
       {
-        "title": "Data breach may have involved health info for 17K Metrocare patients",
-        "outlet": "KERA News Breakthroughs",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZG9DMkstVXQzNEFtU1lQWC1JbmJRUTh3NFhkbGVfT2JtRndBeXpLS1VxNmNJekVoTTltckZtWnQtWV8wc0xlQTBkamkyS2hNZ3ZoUDNOMlg0aFQ3UDFMc2F1aERvb0RQN2piamlsZXhBLTVmVDFtMjUwU2dHTGpxMU85TEVLR0R0WF8yTXJJU2FfWEpGSmp6d0tFelQ5eC1JTjg4eWJCbHFsZ3ZMNU5UOENIdzJBRlF2NDdhekREelRNbFZrRjVIdjBBMk54dkNzd2FXdHRPMG1ySE5xOFE?oc=5",
-        "published": "2026-12-11T21:25:43Z"
-      },
-      {
         "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
         "outlet": "TechCrunch",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX3ExVEVCei1uSnRIUGhOMEt0ZnBMNzVGdFJ1Zk9kektXbkpITWRfbldUXzc2RlgyTHRHejBmSEd0dkV6U21KY1l4RHpVblF5UE9JSURIdENmbjVCX2Z5SHhJU3RkNWktRDVXYzlPUjNuTFRlOUViQWlkQ1Z5bTNYN1JWZHpFMWVkaGJHQnI4bFhTTTF5RkNXcHExVkptbjF6Zjk2cGdUcUdiVHFzengw?oc=5",
@@ -116,19 +116,19 @@
         "title": "Ryanair data breach exposes personal details of 500,000 passengers",
         "outlet": "DW.com",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM1FzZXFveGVhYTE1RlF4R3RGZFp0SVdqZWs3MmltSE16YVFCUUVOU09VcEN3SEM2TWFpbVdHcXp6eDkzc1dZZVNxZnJyQ0ZDV1lYWmZLbnNVdTgyYnZGQTk1a3FMTVhOVWN2MlA1a0NYdkI2R3p1QXpFeWlCWS1qVGIwTlJpcFYzQWp3eWN1bGp1bmlZUThBM0FYY2ozUWvSAZ8BQVVfeXFMTnNJWlNhVVBmcUctZ1c1RnpiSnZDU1VTWDhyYkZZUm5IVU5TeEd4aFYxS1FQNFpWX3NMQkZVQ0xZR205b0Flb2VGMWt3YWE5a19XNGJWRVRLSEdWRXF2cDVZVk9lamlrekJkY3dOQWRrUjh3bjV0dHZSVU5DWGt3Q0JodlA5a2RWb3ZHVGdwa1UtZDk3ZjhnbXk2TDNmRF9Z?oc=5",
-        "published": "2026-12-12T10:39:29Z"
+        "published": "2026-12-12T03:47:38Z"
       },
       {
-        "title": "Accumedic Data Breach Affects Multiple New York Mental Health Providers",
-        "outlet": "The HIPAA Journal",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01c3dnbFJydC1uRXFPakg5TE5uT1NyMkhCN0JpYzZJeVdpNkFHaENZSjh2QnlyU2djWUVLUWNLR0RVaHRjQnJ1Rjk4X3NoalpycExiNE1abnRLNlFZWHpKZm9VSlVDd29HX1pVbFoxQlV2NUdtS2Nv?oc=5",
-        "published": "2026-12-11T17:44:14Z"
+        "title": "Rakuten Securities to pay 2.7 million customers $12 each over data breach",
+        "outlet": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQkZMVUEydnZIeDBmaDlBeVpJcHd3NG9aLVdFNVI2Ym5IV2F6M2c3VUM3ZzBaTzYwZW12ZDZwUEtzeGdBWng3eVdSemR0QTJSU3dhcW95OTFfREJZM2ZEMlBVVmZwT01WUl9pc3lveEpDQUVlZklISU5yUzNUcGxoQjRmeXczemNkYU1mM2RhdnlNbnJabThqWkxUSWJfeVR4YV9Kc2FQek5QUFNxMTNCRmtFRndrOFpIUjhRQXJpVG44MUhRT3VIeg?oc=5",
+        "published": "2026-12-11T08:48:52Z"
       },
       {
-        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-        "outlet": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12alhjY3diVmpNRUZQOWRhdUlaTkdXTEsxaDk1XzNDd19kZmZublBtLW1GMWxjbTB0cXUwWUJZbEhpRzFyYzdvSFE2QmNHbFN4Z2tHZDhQUzFNZGs?oc=5",
-        "published": "2026-12-12T11:14:55Z"
+        "title": "MDOT assessing cybersecurity incident with potential data breach",
+        "outlet": "WDAM-TV",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQXpTVml2TU5pOVllRUowVlEzTWM0SDc4MzZ3XzFKNVY1dXlQZDRYWlRHdk5kaFlzUXJ1dkhjTEIxQmlGTUpCVURlS2J2ZVloMlV3WFd1X250YjdyTUhRYzgwUzRuMkx6Zm1CUFBIREtmVE1tUk1HUGVMLWd5SkxneXZVR0s1eFN4eFdfd29KUGNmamQ2WXU1b21RYWdtZw?oc=5",
+        "published": "2026-12-13T20:39:00Z"
       }
     ]
   },
