@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14T08:12:22Z",
+  "as_of": "2026-12-15T05:35:07Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -89,9 +89,15 @@
         "published": "2026-12-10T14:20:58Z"
       },
       {
+        "title": "MedCom Solutions Data Breach Affects 500,000 People",
+        "outlet": "SecurityWeek",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQenI4cm1UY0tWN1h1U0N1NEhMUzZaQ3lvRGFiaktQT0hOaHU0RUd3NENwcTBvRklzX1A0LXdabWdmZ214TGp4UWRhcUtLSm11dUdjdmc5OHJoaGlZcUdaakZHOWlQQkY4OEV3M3lRbWxGejJmcHhPSXBsbklvTGU0TnktekNqRDDSAYwBQVVfeXFMTnNJRERiMmZONzAza2lFdFVud3VfZUhBSF8xc0NEYXhFMGRBaWJLYUQ4Zk1qSDNWQXRncEZNRktmZ0R6ZEROeHI4bV9icWcwS01sWmNJY2lmVHc4MmNDb09IRER2cmdraVRiYzR3OFFEUUtvSjdyN2VvT0hlR0VfeElCVmM4ak1KVlZqbkU?oc=5",
+        "published": "2026-12-14T12:19:01Z"
+      },
+      {
         "title": "MDOT investigates data breach after cyberattack",
         "outlet": "WREG.com",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVEpqT2hHY1VNN1JJSXBEYXo0ZGwzdmJkeVU1OThTbzFvVTNDSDlXam5sMXlrTUdBVjN0S2t6UWFleTlHUlNLdTlBaTNjMEZXT3lSdTc2cnhqX0ZYVm55anoycFJQalR1Tmxqa0Z0ZHpQeHZ3Rm42UkMtaFZVN3M1TEZHMnZBVlNaTEZhN05MMFrSAZYBQVVfeXFMT3BqbnhxNmJJNVc0SFVQSlhQQ1hFSzBoSm5JUXBFSGdZMmstM2xzem5lZVM0d2p0YjZJczdoT3dmSFlZTkJKZ0NoTGlaeW56WGxIdU42V1N6U21YOE0zY0FLTEZGQ21hRWRFalFMOHRqM0hfMmkzUjVSejY2LVFqQ1RvbTJNVXFRSXFBemt1VTc1RmFPZld3?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOExlcFNELThOOGZiRmFVNl9aY2x1ZXpJZFZxMlFsTXB2QWFVOENSaTcxblNVMVJuaHdoUXl3M19YR2pRZkxuVTZMT1ppRFg4RGF2ODB2dGZjSm51QU96VGtHZTk5OFlFR1VyUjlyRlo0MWRmeGNvMGYxSTRxcV9NU0Z5NTZmdFRLcmU4STl3OTM2dVZheDh1X2pFTTllQdIBowFBVV95cUxQckNnbUVoZlMyaTlZNFE5aHRDd2tJSWJ5REtjdk1DSEM3Q19yZ3NzdlEzS0dGV21DZkRMLUpDMmZyb0JnZTZQMFQ2dXFWeUQwOGhmOTJvRXpOWmZiY3E2dUpaNlk3N3pCaGRhbDJLbHhvWWx3U0tJaUZJWkFZMEFHU2VyRWtYNjJoNE12V1Y2bHAyQS1JaE1rcWdfNDF2NDFwbXIw?oc=5",
         "published": "2026-12-13T21:32:47Z"
       },
       {
@@ -101,34 +107,28 @@
         "published": "2026-12-09T17:53:45Z"
       },
       {
-        "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
-        "outlet": "SecurityWeek",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVRBdEdtNFlGenVMaGhyQm1FX3BTd0RBZXpQR2dfaTF5UE9zZ2dacEhBa2JQRDg3WHlRU0ZST0tLWGdZWEI4d0Z3cVN4cjFuNjBSS0I2cEdYaW5uV2tpeDUwajgxNDRNZHA5d0MxSm00cWRyWkM2VGhRaFlZMGhWdWtxQ3BDVGRPRmtTYTZHTFUxY3Zsbm5Td9IBngFBVV95cUxPZkZuZk5ud2g3cDlMTjRfWEdTZWo2ZEJuUzF6Qk4tWXpUVElKMjNHOEh2d0Y2YjN6eC1pYlR1QXZtT2Y4aklkSG5JeUc5NUQwQ2Q4NWktOWhSN1RrMEpmUkkxMGxEVUJlTGxPd2xTS3VYcENvQXU5RlJfMTVGeTZLVUhucm0zeFZxUEdlNjFBNGRKMkZ4VVZCb1RNTVRHZw?oc=5",
-        "published": "2026-12-08T08:57:35Z"
+        "title": "Accumedic Data Breach Affects Multiple New York Mental Health Providers",
+        "outlet": "The HIPAA Journal",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01c3dnbFJydC1uRXFPakg5TE5uT1NyMkhCN0JpYzZJeVdpNkFHaENZSjh2QnlyU2djWUVLUWNLR0RVaHRjQnJ1Rjk4X3NoalpycExiNE1abnRLNlFZWHpKZm9VSlVDd29HX1pVbFoxQlV2NUdtS2Nv?oc=5",
+        "published": "2026-12-11T17:44:14Z"
       },
       {
-        "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
-        "outlet": "TechCrunch",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX3ExVEVCei1uSnRIUGhOMEt0ZnBMNzVGdFJ1Zk9kektXbkpITWRfbldUXzc2RlgyTHRHejBmSEd0dkV6U21KY1l4RHpVblF5UE9JSURIdENmbjVCX2Z5SHhJU3RkNWktRDVXYzlPUjNuTFRlOUViQWlkQ1Z5bTNYN1JWZHpFMWVkaGJHQnI4bFhTTTF5RkNXcHExVkptbjF6Zjk2cGdUcUdiVHFzengw?oc=5",
-        "published": "2026-12-10T21:09:39Z"
-      },
-      {
-        "title": "Ryanair data breach exposes personal details of 500,000 passengers",
-        "outlet": "DW.com",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM1FzZXFveGVhYTE1RlF4R3RGZFp0SVdqZWs3MmltSE16YVFCUUVOU09VcEN3SEM2TWFpbVdHcXp6eDkzc1dZZVNxZnJyQ0ZDV1lYWmZLbnNVdTgyYnZGQTk1a3FMTVhOVWN2MlA1a0NYdkI2R3p1QXpFeWlCWS1qVGIwTlJpcFYzQWp3eWN1bGp1bmlZUThBM0FYY2ozUWvSAZ8BQVVfeXFMTnNJWlNhVVBmcUctZ1c1RnpiSnZDU1VTWDhyYkZZUm5IVU5TeEd4aFYxS1FQNFpWX3NMQkZVQ0xZR205b0Flb2VGMWt3YWE5a19XNGJWRVRLSEdWRXF2cDVZVk9lamlrekJkY3dOQWRrUjh3bjV0dHZSVU5DWGt3Q0JodlA5a2RWb3ZHVGdwa1UtZDk3ZjhnbXk2TDNmRF9Z?oc=5",
-        "published": "2026-12-12T03:47:38Z"
-      },
-      {
-        "title": "Rakuten Securities to pay 2.7 million customers $12 each over data breach",
+        "title": "JPMorgan investigating alleged data breach, finds no evidence of leak",
         "outlet": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQkZMVUEydnZIeDBmaDlBeVpJcHd3NG9aLVdFNVI2Ym5IV2F6M2c3VUM3ZzBaTzYwZW12ZDZwUEtzeGdBWng3eVdSemR0QTJSU3dhcW95OTFfREJZM2ZEMlBVVmZwT01WUl9pc3lveEpDQUVlZklISU5yUzNUcGxoQjRmeXczemNkYU1mM2RhdnlNbnJabThqWkxUSWJfeVR4YV9Kc2FQek5QUFNxMTNCRmtFRndrOFpIUjhRQXJpVG44MUhRT3VIeg?oc=5",
-        "published": "2026-12-11T08:48:52Z"
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVlSOEdrNF9jTk8wQ0RleHU4RVRFVzB0LVBjbWtKb3FrSG95VVMtMWk4b01yMWJKRWJ2cjRjNUlxaE50N2p4RkRHVmxjN0ZlcU9iTmNUaDdwR3l5VFpFUzFFN3o2ejFiYkFXRlhqdXRqdXEwSkN2YlMtTVJBTGtQOTVwOWI0X0FoLUZ2U1YwdDRyeWliNE5TLXVJTUtSamsxOU5FNXBDRnBGS09GX3cxbFlrQjg4MUNVUVE?oc=5",
+        "published": "2026-12-08T19:55:38Z"
       },
       {
         "title": "MDOT assessing cybersecurity incident with potential data breach",
         "outlet": "WDAM-TV",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQXpTVml2TU5pOVllRUowVlEzTWM0SDc4MzZ3XzFKNVY1dXlQZDRYWlRHdk5kaFlzUXJ1dkhjTEIxQmlGTUpCVURlS2J2ZVloMlV3WFd1X250YjdyTUhRYzgwUzRuMkx6Zm1CUFBIREtmVE1tUk1HUGVMLWd5SkxneXZVR0s1eFN4eFdfd29KUGNmamQ2WXU1b21RYWdtZw?oc=5",
         "published": "2026-12-13T20:39:00Z"
+      },
+      {
+        "title": "McMinnville data breach exposes growing reach of cybercrime in Oregon",
+        "outlet": "KPTV",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU3dmQUFZemVEZGNZcGQzakxiNW5iMGczRlBxOGVHdUk4RGpZNVhBM2JuLUZaOUYyTWRFTjI5MHlfN0hHTnZxRXJ5Wk56Z0V2cG1KZEdBcWhPOU5qOVhXN05yc2F1UHp1cGlGanZmUFFuNmhSU1RURVZqQTZDdDRTS3NyeDJtTXRRYW1yTkMxVmdLME9RWGVrSV9JYnLSAbABQVVfeXFMUGhadzcyMHd1SmVCYW1oYU8zVThFOFlCWWlyUmJjSjREQi1ieEZzYXNTbkR4SHhVRUxLcUM0VGk3VVBrRTJOLTU4WnJVeGIwbGxWdU1HNlVWYkx3RE9WaVJKSnBpRUJIX0RwU2MtUFpIV3ZQeVR0WWYwUG02TTZEZm1oZ3BWMWh2d3V6c1VVdEx2V0w1RzBLM2lzOWhhc1VKNF9mZ0VFbTBMdUwtWHduRGY?oc=5",
+        "published": "2026-12-12T02:44:00Z"
       }
     ]
   },
