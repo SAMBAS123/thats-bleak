@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15T05:35:07Z",
+  "as_of": "2026-12-16T01:29:00Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -95,16 +95,16 @@
         "published": "2026-12-14T12:19:01Z"
       },
       {
+        "title": "Introducing Pwned Rewind: Your Data Breach History in Review",
+        "outlet": "Troy Hunt",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa1hGMjhwSVNEMTJFbk9CQlJtTXZKa2RRekN1MThFNFNwaHFJdm03SjRPdzlaYlBKdkNRMk9xX3dmQ0hfcnFMOEN4MU56RjJTa2dLVGo3MXV4S2pDa0pvek1SQ2lzVjdWdUZUemljRkdEQnVTOUw0enBlRFpxM3JjZFpLTzQ1LUNFYU91bDB3?oc=5",
+        "published": "2026-12-15T16:07:23Z"
+      },
+      {
         "title": "MDOT investigates data breach after cyberattack",
         "outlet": "WREG.com",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOExlcFNELThOOGZiRmFVNl9aY2x1ZXpJZFZxMlFsTXB2QWFVOENSaTcxblNVMVJuaHdoUXl3M19YR2pRZkxuVTZMT1ppRFg4RGF2ODB2dGZjSm51QU96VGtHZTk5OFlFR1VyUjlyRlo0MWRmeGNvMGYxSTRxcV9NU0Z5NTZmdFRLcmU4STl3OTM2dVZheDh1X2pFTTllQdIBowFBVV95cUxQckNnbUVoZlMyaTlZNFE5aHRDd2tJSWJ5REtjdk1DSEM3Q19yZ3NzdlEzS0dGV21DZkRMLUpDMmZyb0JnZTZQMFQ2dXFWeUQwOGhmOTJvRXpOWmZiY3E2dUpaNlk3N3pCaGRhbDJLbHhvWWx3U0tJaUZJWkFZMEFHU2VyRWtYNjJoNE12V1Y2bHAyQS1JaE1rcWdfNDF2NDFwbXIw?oc=5",
         "published": "2026-12-13T21:32:47Z"
-      },
-      {
-        "title": "Kansas attorney general settles data breach lawsuit with Baker University for $50,000",
-        "outlet": "Kansas Reflector",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTnJqLXdKV3Y5SnkyampBOUZoUFc3S2dZbjBSZUtBQkYyWUdkSDA1YnpQdHJRRHRwSkxxcmp6d1ZMVGhEeU1CSmNfOHRIRS01ZUlNcTRFbzk1cjZLaTBHRGhKazg3WTRDdzNTLXFyUllrVnA3dHNvR2RiWmR4WnlpNXBrQUVWbmhYTkFfRU54QjJOQVFrX0FGS2ZJWTNIblpFOTZ4X1R1OEQyVVd1dkRrWmtRajZiX0hMZHQ3YjRVd08?oc=5",
-        "published": "2026-12-09T17:53:45Z"
       },
       {
         "title": "Accumedic Data Breach Affects Multiple New York Mental Health Providers",
@@ -113,22 +113,22 @@
         "published": "2026-12-11T17:44:14Z"
       },
       {
-        "title": "JPMorgan investigating alleged data breach, finds no evidence of leak",
-        "outlet": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVlSOEdrNF9jTk8wQ0RleHU4RVRFVzB0LVBjbWtKb3FrSG95VVMtMWk4b01yMWJKRWJ2cjRjNUlxaE50N2p4RkRHVmxjN0ZlcU9iTmNUaDdwR3l5VFpFUzFFN3o2ejFiYkFXRlhqdXRqdXEwSkN2YlMtTVJBTGtQOTVwOWI0X0FoLUZ2U1YwdDRyeWliNE5TLXVJTUtSamsxOU5FNXBDRnBGS09GX3cxbFlrQjg4MUNVUVE?oc=5",
-        "published": "2026-12-08T19:55:38Z"
+        "title": "Evolve to pay NY AG $1.1M over data breach",
+        "outlet": "Banking Dive",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NYkFxVExwX0tEa3FnVDdWRzdmRV9jSU1JTUJvX0lYZXhQZE5xWlpIOEhuU3Z5c1ZKbUdzOWdtSlAzNUtpTWtCQ215ZzZfWWdWZW8zWi1MSEVzWjNmTDRTdE5WTHRVeTRkUEtmenRKZzM4VWo0Z2NtRi13dW5TU0k?oc=5",
+        "published": "2026-12-15T19:56:30Z"
       },
       {
-        "title": "MDOT assessing cybersecurity incident with potential data breach",
-        "outlet": "WDAM-TV",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQXpTVml2TU5pOVllRUowVlEzTWM0SDc4MzZ3XzFKNVY1dXlQZDRYWlRHdk5kaFlzUXJ1dkhjTEIxQmlGTUpCVURlS2J2ZVloMlV3WFd1X250YjdyTUhRYzgwUzRuMkx6Zm1CUFBIREtmVE1tUk1HUGVMLWd5SkxneXZVR0s1eFN4eFdfd29KUGNmamQ2WXU1b21RYWdtZw?oc=5",
-        "published": "2026-12-13T20:39:00Z"
+        "title": "AJ Bell Data Breach: Cyber Lessons for Investment Firms",
+        "outlet": "Cyber Magazine",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeEFOYV9TNng5VVlJU0RxczNxdnEzckR0d0tZMm1leldVUVNUN0cyMmNwTEdWbThLcy1VV0FJdllhRXFMdVQ3US1rdWYxU2NGSXZaeGZUUHMxUWk4TDU4eWRsQXJzWk44UXRZRHA4aGI3R1FwTmVZM0VIbEpINVFHcFlMODN4MVVxdFYzNGpYalNBSGs5QjdERWxB?oc=5",
+        "published": "2026-12-15T12:54:28Z"
       },
       {
-        "title": "McMinnville data breach exposes growing reach of cybercrime in Oregon",
-        "outlet": "KPTV",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU3dmQUFZemVEZGNZcGQzakxiNW5iMGczRlBxOGVHdUk4RGpZNVhBM2JuLUZaOUYyTWRFTjI5MHlfN0hHTnZxRXJ5Wk56Z0V2cG1KZEdBcWhPOU5qOVhXN05yc2F1UHp1cGlGanZmUFFuNmhSU1RURVZqQTZDdDRTS3NyeDJtTXRRYW1yTkMxVmdLME9RWGVrSV9JYnLSAbABQVVfeXFMUGhadzcyMHd1SmVCYW1oYU8zVThFOFlCWWlyUmJjSjREQi1ieEZzYXNTbkR4SHhVRUxLcUM0VGk3VVBrRTJOLTU4WnJVeGIwbGxWdU1HNlVWYkx3RE9WaVJKSnBpRUJIX0RwU2MtUFpIV3ZQeVR0WWYwUG02TTZEZm1oZ3BWMWh2d3V6c1VVdEx2V0w1RzBLM2lzOWhhc1VKNF9mZ0VFbTBMdUwtWHduRGY?oc=5",
-        "published": "2026-12-12T02:44:00Z"
+        "title": "Data breach compromises information of about 42,500 current, former Henrico students",
+        "outlet": "WWBT",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3dmOUNvS2hzYUFBTG0yeU5rUVdEY1g3UGlOVldXaFMxR0JiTVBIVFB5Sjg0ZjZvWl9odWhmZjV5ZDEta0ROdUNnOHY4X1locFdDQnJ5cXVGWTU5bkxDbmxxbmJBaWJyVHh3YzB4YzA2MGtFSmFfNWgzVERoYjIzNkRyZVgwTEtvTlQ3aktWa3ltUVlCRkV0bWVkTjdOS0lfbWZ0dUh5ZnUzZE5sWEV1d9IBxAFBVV95cUxQUmhxYVlCaGJ6MzNIdXNmNzlPYUlOYXF5WTRPbFJ4N3A4Q21SWDBEMjNiampWNGVBWXZna1JXT2Z3WFZEUUdpTXU2RTNIanlBV3k0V3RPZ01vMXFwbUJsOFVxY19telV5Q2NCM0ZsY3NsTWlWYUxDc1RreDhpY21Ma21TcDFpNmw5dmRlUUliV1UxOFlBNzRfRUQ5T0lDbUNORnNGVGZCR1J2VEhXQUR5Z0pOR0tBcjVVWmR6LU5ETkxIMU85?oc=5",
+        "published": "2026-12-14T20:23:00Z"
       }
     ]
   },
