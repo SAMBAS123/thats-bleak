@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T01:29:00Z",
+  "as_of": "2026-12-16T12:51:14Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -89,16 +89,16 @@
         "published": "2026-12-10T14:20:58Z"
       },
       {
-        "title": "MedCom Solutions Data Breach Affects 500,000 People",
-        "outlet": "SecurityWeek",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQenI4cm1UY0tWN1h1U0N1NEhMUzZaQ3lvRGFiaktQT0hOaHU0RUd3NENwcTBvRklzX1A0LXdabWdmZ214TGp4UWRhcUtLSm11dUdjdmc5OHJoaGlZcUdaakZHOWlQQkY4OEV3M3lRbWxGejJmcHhPSXBsbklvTGU0TnktekNqRDDSAYwBQVVfeXFMTnNJRERiMmZONzAza2lFdFVud3VfZUhBSF8xc0NEYXhFMGRBaWJLYUQ4Zk1qSDNWQXRncEZNRktmZ0R6ZEROeHI4bV9icWcwS01sWmNJY2lmVHc4MmNDb09IRER2cmdraVRiYzR3OFFEUUtvSjdyN2VvT0hlR0VfeElCVmM4ak1KVlZqbkU?oc=5",
-        "published": "2026-12-14T12:19:01Z"
-      },
-      {
         "title": "Introducing Pwned Rewind: Your Data Breach History in Review",
         "outlet": "Troy Hunt",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa1hGMjhwSVNEMTJFbk9CQlJtTXZKa2RRekN1MThFNFNwaHFJdm03SjRPdzlaYlBKdkNRMk9xX3dmQ0hfcnFMOEN4MU56RjJTa2dLVGo3MXV4S2pDa0pvek1SQ2lzVjdWdUZUemljRkdEQnVTOUw0enBlRFpxM3JjZFpLTzQ1LUNFYU91bDB3?oc=5",
         "published": "2026-12-15T16:07:23Z"
+      },
+      {
+        "title": "MedCom Solutions Data Breach Affects 500,000 People",
+        "outlet": "SecurityWeek",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQenI4cm1UY0tWN1h1U0N1NEhMUzZaQ3lvRGFiaktQT0hOaHU0RUd3NENwcTBvRklzX1A0LXdabWdmZ214TGp4UWRhcUtLSm11dUdjdmc5OHJoaGlZcUdaakZHOWlQQkY4OEV3M3lRbWxGejJmcHhPSXBsbklvTGU0TnktekNqRDDSAYwBQVVfeXFMTnNJRERiMmZONzAza2lFdFVud3VfZUhBSF8xc0NEYXhFMGRBaWJLYUQ4Zk1qSDNWQXRncEZNRktmZ0R6ZEROeHI4bV9icWcwS01sWmNJY2lmVHc4MmNDb09IRER2cmdraVRiYzR3OFFEUUtvSjdyN2VvT0hlR0VfeElCVmM4ak1KVlZqbkU?oc=5",
+        "published": "2026-12-14T12:19:01Z"
       },
       {
         "title": "MDOT investigates data breach after cyberattack",
