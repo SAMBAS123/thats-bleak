@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17T10:27:32Z",
+  "as_of": "2026-12-17T16:52:56Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -83,12 +83,6 @@
     "hits_7d": 100,
     "latest": [
       {
-        "title": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-        "outlet": "Bitsight",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hVjhGUE5zYm5GM1B4WHZvd3lLMFhKTE5fcGphVF9ISU5keFkxRk5HcTBXUHV5ZTctd2hjbHphc3JFbnNORVZ4RzlYQnhla2dNWURpN3ZFR2Q0cmVyenNSbUg5OXhfM01URmlldg?oc=5",
-        "published": "2026-12-10T14:20:58Z"
-      },
-      {
         "title": "Ryanair confirms data breach affecting 500,000 customers",
         "outlet": "Al Jazeera",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVW94MWJvSGZBUzRFdVprZnRQTFJvUy14OXZtN21RLXN1dDlHOGtCR3EtdlNFM1BDN0ltdDAwdHU0dEpMaG1VTGd0eUpPMVplSURZdnM0VnJyeVFpSDQtVW01djF2R2JWeV9vOVcweFJQamdrRnU0b2laQnY4Sjd5cjV3VzJZY002MEZIM3Fha1FRX2Nxc1RnVGlxT3hSQdIBowFBVV95cUxQS3ZWQnBENXlJbm1fblpxU09Ea0lZWThuVzNPODNsa1hVUnVLTmFqWW5jWVBZdWc3U0RGUFVWaU54QlVCSUw3VFBESV81MTRZU1ZFdDVCZEl6cFVTVGlhV2FMd3FmTkhHZlZ5U0E1U3BHUDJqTG5qWjRFc0RtR1pFZUVsaklFWG9QS1ZJV25sZzdRbjNpRVdCZ09GUkpPNFAyUUdz?oc=5",
@@ -123,6 +117,12 @@
         "outlet": "WREG.com",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOExlcFNELThOOGZiRmFVNl9aY2x1ZXpJZFZxMlFsTXB2QWFVOENSaTcxblNVMVJuaHdoUXl3M19YR2pRZkxuVTZMT1ppRFg4RGF2ODB2dGZjSm51QU96VGtHZTk5OFlFR1VyUjlyRlo0MWRmeGNvMGYxSTRxcV9NU0Z5NTZmdFRLcmU4STl3OTM2dVZheDh1X2pFTTllQdIBowFBVV95cUxQckNnbUVoZlMyaTlZNFE5aHRDd2tJSWJ5REtjdk1DSEM3Q19yZ3NzdlEzS0dGV21DZkRMLUpDMmZyb0JnZTZQMFQ2dXFWeUQwOGhmOTJvRXpOWmZiY3E2dUpaNlk3N3pCaGRhbDJLbHhvWWx3U0tJaUZJWkFZMEFHU2VyRWtYNjJoNE12V1Y2bHAyQS1JaE1rcWdfNDF2NDFwbXIw?oc=5",
         "published": "2026-12-13T21:32:47Z"
+      },
+      {
+        "title": "Data breach compromises information of about 42,500 current, former Henrico students",
+        "outlet": "WWBT",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3dmOUNvS2hzYUFBTG0yeU5rUVdEY1g3UGlOVldXaFMxR0JiTVBIVFB5Sjg0ZjZvWl9odWhmZjV5ZDEta0ROdUNnOHY4X1locFdDQnJ5cXVGWTU5bkxDbmxxbmJBaWJyVHh3YzB4YzA2MGtFSmFfNWgzVERoYjIzNkRyZVgwTEtvTlQ3aktWa3ltUVlCRkV0bWVkTjdOS0lfbWZ0dUh5ZnUzZE5sWEV1d9IBxAFBVV95cUxQUmhxYVlCaGJ6MzNIdXNmNzlPYUlOYXF5WTRPbFJ4N3A4Q21SWDBEMjNiampWNGVBWXZna1JXT2Z3WFZEUUdpTXU2RTNIanlBV3k0V3RPZ01vMXFwbUJsOFVxY19telV5Q2NCM0ZsY3NsTWlWYUxDc1RreDhpY21Ma21TcDFpNmw5dmRlUUliV1UxOFlBNzRfRUQ5T0lDbUNORnNGVGZCR1J2VEhXQUR5Z0pOR0tBcjVVWmR6LU5ETkxIMU85?oc=5",
+        "published": "2026-12-14T20:23:00Z"
       },
       {
         "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
