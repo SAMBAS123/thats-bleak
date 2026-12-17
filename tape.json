@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17T02:44:32Z",
+  "as_of": "2026-12-17T10:27:32Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -107,28 +107,28 @@
         "published": "2026-12-14T12:19:01Z"
       },
       {
+        "title": "Data breach may have involved health info for 17K Metrocare patients",
+        "outlet": "KERA News Breakthroughs",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZG9DMkstVXQzNEFtU1lQWC1JbmJRUTh3NFhkbGVfT2JtRndBeXpLS1VxNmNJekVoTTltckZtWnQtWV8wc0xlQTBkamkyS2hNZ3ZoUDNOMlg0aFQ3UDFMc2F1aERvb0RQN2piamlsZXhBLTVmVDFtMjUwU2dHTGpxMU85TEVLR0R0WF8yTXJJU2FfWEpGSmp6d0tFelQ5eC1JTjg4eWJCbHFsZ3ZMNU5UOENIdzJBRlF2NDdhekREelRNbFZrRjVIdjBBMk54dkNzd2FXdHRPMG1ySE5xOFE?oc=5",
+        "published": "2026-12-11T21:25:43Z"
+      },
+      {
         "title": "Accumedic Data Breach Affects Multiple New York Mental Health Providers",
         "outlet": "The HIPAA Journal",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01c3dnbFJydC1uRXFPakg5TE5uT1NyMkhCN0JpYzZJeVdpNkFHaENZSjh2QnlyU2djWUVLUWNLR0RVaHRjQnJ1Rjk4X3NoalpycExiNE1abnRLNlFZWHpKZm9VSlVDd29HX1pVbFoxQlV2NUdtS2Nv?oc=5",
         "published": "2026-12-11T17:44:14Z"
       },
       {
-        "title": "Evolve to pay NY AG $1.1M over data breach",
-        "outlet": "Banking Dive",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NYkFxVExwX0tEa3FnVDdWRzdmRV9jSU1JTUJvX0lYZXhQZE5xWlpIOEhuU3Z5c1ZKbUdzOWdtSlAzNUtpTWtCQ215ZzZfWWdWZW8zWi1MSEVzWjNmTDRTdE5WTHRVeTRkUEtmenRKZzM4VWo0Z2NtRi13dW5TU0k?oc=5",
-        "published": "2026-12-15T19:56:30Z"
-      },
-      {
-        "title": "Empower Data Breach: Discloses No Customer Funds Taken",
-        "outlet": "401k Specialist",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtd0NIXzlKNUpNRUdEczJQNjFtTEhwT0JkaFdNYkRiRUU0S0xrdjNLY0N5SnZWRTdOa254UnU4dlkxVzl5b3RQMHM1QklEcVhETS00UllhN0RKa3ZhbGdz?oc=5",
-        "published": "2026-12-16T19:16:08Z"
-      },
-      {
         "title": "MDOT investigates data breach after cyberattack",
         "outlet": "WREG.com",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOExlcFNELThOOGZiRmFVNl9aY2x1ZXpJZFZxMlFsTXB2QWFVOENSaTcxblNVMVJuaHdoUXl3M19YR2pRZkxuVTZMT1ppRFg4RGF2ODB2dGZjSm51QU96VGtHZTk5OFlFR1VyUjlyRlo0MWRmeGNvMGYxSTRxcV9NU0Z5NTZmdFRLcmU4STl3OTM2dVZheDh1X2pFTTllQdIBowFBVV95cUxQckNnbUVoZlMyaTlZNFE5aHRDd2tJSWJ5REtjdk1DSEM3Q19yZ3NzdlEzS0dGV21DZkRMLUpDMmZyb0JnZTZQMFQ2dXFWeUQwOGhmOTJvRXpOWmZiY3E2dUpaNlk3N3pCaGRhbDJLbHhvWWx3U0tJaUZJWkFZMEFHU2VyRWtYNjJoNE12V1Y2bHAyQS1JaE1rcWdfNDF2NDFwbXIw?oc=5",
         "published": "2026-12-13T21:32:47Z"
+      },
+      {
+        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+        "outlet": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12alhjY3diVmpNRUZQOWRhdUlaTkdXTEsxaDk1XzNDd19kZmZublBtLW1GMWxjbTB0cXUwWUJZbEhpRzFyYzdvSFE2QmNHbFN4Z2tHZDhQUzFNZGs?oc=5",
+        "published": "2026-12-12T11:14:55Z"
       }
     ]
   },
