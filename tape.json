@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T21:54:05Z",
+  "as_of": "2026-12-17T02:44:32Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -89,6 +89,12 @@
         "published": "2026-12-10T14:20:58Z"
       },
       {
+        "title": "Ryanair confirms data breach affecting 500,000 customers",
+        "outlet": "Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVW94MWJvSGZBUzRFdVprZnRQTFJvUy14OXZtN21RLXN1dDlHOGtCR3EtdlNFM1BDN0ltdDAwdHU0dEpMaG1VTGd0eUpPMVplSURZdnM0VnJyeVFpSDQtVW01djF2R2JWeV9vOVcweFJQamdrRnU0b2laQnY4Sjd5cjV3VzJZY002MEZIM3Fha1FRX2Nxc1RnVGlxT3hSQdIBowFBVV95cUxQS3ZWQnBENXlJbm1fblpxU09Ea0lZWThuVzNPODNsa1hVUnVLTmFqWW5jWVBZdWc3U0RGUFVWaU54QlVCSUw3VFBESV81MTRZU1ZFdDVCZEl6cFVTVGlhV2FMd3FmTkhHZlZ5U0E1U3BHUDJqTG5qWjRFc0RtR1pFZUVsaklFWG9QS1ZJV25sZzdRbjNpRVdCZ09GUkpPNFAyUUdz?oc=5",
+        "published": "2026-12-12T02:20:51Z"
+      },
+      {
         "title": "Introducing Pwned Rewind: Your Data Breach History in Review",
         "outlet": "Troy Hunt",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa1hGMjhwSVNEMTJFbk9CQlJtTXZKa2RRekN1MThFNFNwaHFJdm03SjRPdzlaYlBKdkNRMk9xX3dmQ0hfcnFMOEN4MU56RjJTa2dLVGo3MXV4S2pDa0pvek1SQ2lzVjdWdUZUemljRkdEQnVTOUw0enBlRFpxM3JjZFpLTzQ1LUNFYU91bDB3?oc=5",
@@ -101,22 +107,16 @@
         "published": "2026-12-14T12:19:01Z"
       },
       {
-        "title": "Evolve to pay NY AG $1.1M over data breach",
-        "outlet": "Banking Dive",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NYkFxVExwX0tEa3FnVDdWRzdmRV9jSU1JTUJvX0lYZXhQZE5xWlpIOEhuU3Z5c1ZKbUdzOWdtSlAzNUtpTWtCQ215ZzZfWWdWZW8zWi1MSEVzWjNmTDRTdE5WTHRVeTRkUEtmenRKZzM4VWo0Z2NtRi13dW5TU0k?oc=5",
-        "published": "2026-12-15T19:56:30Z"
-      },
-      {
         "title": "Accumedic Data Breach Affects Multiple New York Mental Health Providers",
         "outlet": "The HIPAA Journal",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01c3dnbFJydC1uRXFPakg5TE5uT1NyMkhCN0JpYzZJeVdpNkFHaENZSjh2QnlyU2djWUVLUWNLR0RVaHRjQnJ1Rjk4X3NoalpycExiNE1abnRLNlFZWHpKZm9VSlVDd29HX1pVbFoxQlV2NUdtS2Nv?oc=5",
         "published": "2026-12-11T17:44:14Z"
       },
       {
-        "title": "MDOT investigates data breach after cyberattack",
-        "outlet": "WREG.com",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOExlcFNELThOOGZiRmFVNl9aY2x1ZXpJZFZxMlFsTXB2QWFVOENSaTcxblNVMVJuaHdoUXl3M19YR2pRZkxuVTZMT1ppRFg4RGF2ODB2dGZjSm51QU96VGtHZTk5OFlFR1VyUjlyRlo0MWRmeGNvMGYxSTRxcV9NU0Z5NTZmdFRLcmU4STl3OTM2dVZheDh1X2pFTTllQdIBowFBVV95cUxQckNnbUVoZlMyaTlZNFE5aHRDd2tJSWJ5REtjdk1DSEM3Q19yZ3NzdlEzS0dGV21DZkRMLUpDMmZyb0JnZTZQMFQ2dXFWeUQwOGhmOTJvRXpOWmZiY3E2dUpaNlk3N3pCaGRhbDJLbHhvWWx3U0tJaUZJWkFZMEFHU2VyRWtYNjJoNE12V1Y2bHAyQS1JaE1rcWdfNDF2NDFwbXIw?oc=5",
-        "published": "2026-12-13T21:32:47Z"
+        "title": "Evolve to pay NY AG $1.1M over data breach",
+        "outlet": "Banking Dive",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NYkFxVExwX0tEa3FnVDdWRzdmRV9jSU1JTUJvX0lYZXhQZE5xWlpIOEhuU3Z5c1ZKbUdzOWdtSlAzNUtpTWtCQ215ZzZfWWdWZW8zWi1MSEVzWjNmTDRTdE5WTHRVeTRkUEtmenRKZzM4VWo0Z2NtRi13dW5TU0k?oc=5",
+        "published": "2026-12-15T19:56:30Z"
       },
       {
         "title": "Empower Data Breach: Discloses No Customer Funds Taken",
@@ -125,10 +125,10 @@
         "published": "2026-12-16T19:16:08Z"
       },
       {
-        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-        "outlet": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12alhjY3diVmpNRUZQOWRhdUlaTkdXTEsxaDk1XzNDd19kZmZublBtLW1GMWxjbTB0cXUwWUJZbEhpRzFyYzdvSFE2QmNHbFN4Z2tHZDhQUzFNZGs?oc=5",
-        "published": "2026-12-12T11:14:55Z"
+        "title": "MDOT investigates data breach after cyberattack",
+        "outlet": "WREG.com",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOExlcFNELThOOGZiRmFVNl9aY2x1ZXpJZFZxMlFsTXB2QWFVOENSaTcxblNVMVJuaHdoUXl3M19YR2pRZkxuVTZMT1ppRFg4RGF2ODB2dGZjSm51QU96VGtHZTk5OFlFR1VyUjlyRlo0MWRmeGNvMGYxSTRxcV9NU0Z5NTZmdFRLcmU4STl3OTM2dVZheDh1X2pFTTllQdIBowFBVV95cUxQckNnbUVoZlMyaTlZNFE5aHRDd2tJSWJ5REtjdk1DSEM3Q19yZ3NzdlEzS0dGV21DZkRMLUpDMmZyb0JnZTZQMFQ2dXFWeUQwOGhmOTJvRXpOWmZiY3E2dUpaNlk3N3pCaGRhbDJLbHhvWWx3U0tJaUZJWkFZMEFHU2VyRWtYNjJoNE12V1Y2bHAyQS1JaE1rcWdfNDF2NDFwbXIw?oc=5",
+        "published": "2026-12-13T21:32:47Z"
       }
     ]
   },
