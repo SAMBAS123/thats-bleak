@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18T00:57:34Z",
+  "as_of": "2026-12-18T07:07:09Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -101,16 +101,10 @@
         "published": "2026-12-14T12:19:01Z"
       },
       {
-        "title": "Accumedic Data Breach Affects Multiple New York Mental Health Providers",
-        "outlet": "The HIPAA Journal",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01c3dnbFJydC1uRXFPakg5TE5uT1NyMkhCN0JpYzZJeVdpNkFHaENZSjh2QnlyU2djWUVLUWNLR0RVaHRjQnJ1Rjk4X3NoalpycExiNE1abnRLNlFZWHpKZm9VSlVDd29HX1pVbFoxQlV2NUdtS2Nv?oc=5",
-        "published": "2026-12-11T17:44:14Z"
-      },
-      {
-        "title": "Data breach compromises information of about 42,500 current, former Henrico students",
-        "outlet": "WWBT",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3dmOUNvS2hzYUFBTG0yeU5rUVdEY1g3UGlOVldXaFMxR0JiTVBIVFB5Sjg0ZjZvWl9odWhmZjV5ZDEta0ROdUNnOHY4X1locFdDQnJ5cXVGWTU5bkxDbmxxbmJBaWJyVHh3YzB4YzA2MGtFSmFfNWgzVERoYjIzNkRyZVgwTEtvTlQ3aktWa3ltUVlCRkV0bWVkTjdOS0lfbWZ0dUh5ZnUzZE5sWEV1d9IBxAFBVV95cUxQUmhxYVlCaGJ6MzNIdXNmNzlPYUlOYXF5WTRPbFJ4N3A4Q21SWDBEMjNiampWNGVBWXZna1JXT2Z3WFZEUUdpTXU2RTNIanlBV3k0V3RPZ01vMXFwbUJsOFVxY19telV5Q2NCM0ZsY3NsTWlWYUxDc1RreDhpY21Ma21TcDFpNmw5dmRlUUliV1UxOFlBNzRfRUQ5T0lDbUNORnNGVGZCR1J2VEhXQUR5Z0pOR0tBcjVVWmR6LU5ETkxIMU85?oc=5",
-        "published": "2026-12-14T20:23:00Z"
+        "title": "Data breach may have involved health info for 17K Metrocare patients",
+        "outlet": "KERA News Breakthroughs",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZG9DMkstVXQzNEFtU1lQWC1JbmJRUTh3NFhkbGVfT2JtRndBeXpLS1VxNmNJekVoTTltckZtWnQtWV8wc0xlQTBkamkyS2hNZ3ZoUDNOMlg0aFQ3UDFMc2F1aERvb0RQN2piamlsZXhBLTVmVDFtMjUwU2dHTGpxMU85TEVLR0R0WF8yTXJJU2FfWEpGSmp6d0tFelQ5eC1JTjg4eWJCbHFsZ3ZMNU5UOENIdzJBRlF2NDdhekREelRNbFZrRjVIdjBBMk54dkNzd2FXdHRPMG1ySE5xOFE?oc=5",
+        "published": "2026-12-11T21:25:43Z"
       },
       {
         "title": "MDOT investigates data breach after cyberattack",
@@ -119,16 +113,22 @@
         "published": "2026-12-13T21:32:47Z"
       },
       {
-        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-        "outlet": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12alhjY3diVmpNRUZQOWRhdUlaTkdXTEsxaDk1XzNDd19kZmZublBtLW1GMWxjbTB0cXUwWUJZbEhpRzFyYzdvSFE2QmNHbFN4Z2tHZDhQUzFNZGs?oc=5",
-        "published": "2026-12-12T11:14:55Z"
+        "title": "Accumedic Data Breach Affects Multiple New York Mental Health Providers",
+        "outlet": "The HIPAA Journal",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01c3dnbFJydC1uRXFPakg5TE5uT1NyMkhCN0JpYzZJeVdpNkFHaENZSjh2QnlyU2djWUVLUWNLR0RVaHRjQnJ1Rjk4X3NoalpycExiNE1abnRLNlFZWHpKZm9VSlVDd29HX1pVbFoxQlV2NUdtS2Nv?oc=5",
+        "published": "2026-12-11T17:44:14Z"
       },
       {
-        "title": "MetLife confirms data breach after November cyberattack",
-        "outlet": "TechCrunch",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR01KTFExLVEzRklwMVVFbFl2S1hPOHFFSzFpZUwxSGVGdG5YUUF4bk1JdVhqT3lGVjBSOHY3T1ZHZ0x5endZMjdSQWpBYkk5ZnExdFJIazlUa2FUTi1xeTBDc1htajZvem5ZQmV3WnJac2EzUnI2aDNoNEt6Qmd6WnBDcU4yR1ZWN0lGaExiUXM2TXR3?oc=5",
-        "published": "2026-12-15T14:28:43Z"
+        "title": "Nevada Health Link says data breach affected about 41,000 consumers",
+        "outlet": "FOX5 Vegas",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNl9oWl9SWHk1ZUZEc2hRWHF5bzlpR1ZyQzdzcDM1UnVGd2NjWWVsOFJ1b0RvOW9mOG9aUnUwWU4ydjVNcm9tTUVrSTk1ZXBpem1wSG5xdUVwdW9CTVpYX21DT3A3WXlkVjRpdFBwV2VqRXBGRmxPbmRLbzNPZkdKbTZZdEdLczZFeDEtOHRQV0FnN0VTVTNESG43elVHemI4Q21MdmYyVQ?oc=5",
+        "published": "2026-12-18T01:56:00Z"
+      },
+      {
+        "title": "Data breach compromises information of about 42,500 current, former Henrico students",
+        "outlet": "WWBT",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3dmOUNvS2hzYUFBTG0yeU5rUVdEY1g3UGlOVldXaFMxR0JiTVBIVFB5Sjg0ZjZvWl9odWhmZjV5ZDEta0ROdUNnOHY4X1locFdDQnJ5cXVGWTU5bkxDbmxxbmJBaWJyVHh3YzB4YzA2MGtFSmFfNWgzVERoYjIzNkRyZVgwTEtvTlQ3aktWa3ltUVlCRkV0bWVkTjdOS0lfbWZ0dUh5ZnUzZE5sWEV1d9IBxAFBVV95cUxQUmhxYVlCaGJ6MzNIdXNmNzlPYUlOYXF5WTRPbFJ4N3A4Q21SWDBEMjNiampWNGVBWXZna1JXT2Z3WFZEUUdpTXU2RTNIanlBV3k0V3RPZ01vMXFwbUJsOFVxY19telV5Q2NCM0ZsY3NsTWlWYUxDc1RreDhpY21Ma21TcDFpNmw5dmRlUUliV1UxOFlBNzRfRUQ5T0lDbUNORnNGVGZCR1J2VEhXQUR5Z0pOR0tBcjVVWmR6LU5ETkxIMU85?oc=5",
+        "published": "2026-12-14T20:23:00Z"
       }
     ]
   },
