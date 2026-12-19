@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18T23:01:15Z",
+  "as_of": "2026-12-19T02:33:40Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -83,12 +83,6 @@
     "hits_7d": 100,
     "latest": [
       {
-        "title": "Ryanair confirms data breach affecting 500,000 customers",
-        "outlet": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVW94MWJvSGZBUzRFdVprZnRQTFJvUy14OXZtN21RLXN1dDlHOGtCR3EtdlNFM1BDN0ltdDAwdHU0dEpMaG1VTGd0eUpPMVplSURZdnM0VnJyeVFpSDQtVW01djF2R2JWeV9vOVcweFJQamdrRnU0b2laQnY4Sjd5cjV3VzJZY002MEZIM3Fha1FRX2Nxc1RnVGlxT3hSQdIBowFBVV95cUxQS3ZWQnBENXlJbm1fblpxU09Ea0lZWThuVzNPODNsa1hVUnVLTmFqWW5jWVBZdWc3U0RGUFVWaU54QlVCSUw3VFBESV81MTRZU1ZFdDVCZEl6cFVTVGlhV2FMd3FmTkhHZlZ5U0E1U3BHUDJqTG5qWjRFc0RtR1pFZUVsaklFWG9QS1ZJV25sZzdRbjNpRVdCZ09GUkpPNFAyUUdz?oc=5",
-        "published": "2026-12-12T02:20:51Z"
-      },
-      {
         "title": "Introducing Pwned Rewind: Your Data Breach History in Review",
         "outlet": "Troy Hunt",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa1hGMjhwSVNEMTJFbk9CQlJtTXZKa2RRekN1MThFNFNwaHFJdm03SjRPdzlaYlBKdkNRMk9xX3dmQ0hfcnFMOEN4MU56RjJTa2dLVGo3MXV4S2pDa0pvek1SQ2lzVjdWdUZUemljRkdEQnVTOUw0enBlRFpxM3JjZFpLTzQ1LUNFYU91bDB3?oc=5",
@@ -129,6 +123,12 @@
         "outlet": "WREG.com",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVEpqT2hHY1VNN1JJSXBEYXo0ZGwzdmJkeVU1OThTbzFvVTNDSDlXam5sMXlrTUdBVjN0S2t6UWFleTlHUlNLdTlBaTNjMEZXT3lSdTc2cnhqX0ZYVm55anoycFJQalR1Tmxqa0Z0ZHpQeHZ3Rm42UkMtaFZVN3M1TEZHMnZBVlNaTEZhN05MMFrSAaMBQVVfeXFMUHJDZ21FaGZTMmk5WTRROWh0Q3drSUlieURLY3ZNQ0hDN0Nfcmdzc3ZRM0tHRldtQ2ZETC1KQzJmcm9CZ2U2UDBUNnVxVnlEMDhoZjkyb0V6TlpmYmNxNnVKWjZZNzd6QmhkYWwyS2x4b1lsd1NLSWlGSVpBWTBBR1NlckVrWDYyaDRNdldWNmxwMkEtSWhNa3FnXzQxdjQxcG1yMA?oc=5",
         "published": "2026-12-13T21:32:47Z"
+      },
+      {
+        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+        "outlet": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12alhjY3diVmpNRUZQOWRhdUlaTkdXTEsxaDk1XzNDd19kZmZublBtLW1GMWxjbTB0cXUwWUJZbEhpRzFyYzdvSFE2QmNHbFN4Z2tHZDhQUzFNZGs?oc=5",
+        "published": "2026-12-12T11:14:55Z"
       }
     ]
   },
