@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19T02:33:40Z",
+  "as_of": "2026-12-19T08:29:01Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -101,28 +101,28 @@
         "published": "2026-12-15T19:56:30Z"
       },
       {
-        "title": "Nevada Health Link says data breach affected about 41,000 consumers",
-        "outlet": "FOX5 Vegas",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNl9oWl9SWHk1ZUZEc2hRWHF5bzlpR1ZyQzdzcDM1UnVGd2NjWWVsOFJ1b0RvOW9mOG9aUnUwWU4ydjVNcm9tTUVrSTk1ZXBpem1wSG5xdUVwdW9CTVpYX21DT3A3WXlkVjRpdFBwV2VqRXBGRmxPbmRLbzNPZkdKbTZZdEdLczZFeDEtOHRQV0FnN0VTVTNESG43elVHemI4Q21MdmYyVdIBuwFBVV95cUxQZjRkRDlQWEZUc0xsZkM1VXUtVE5lME9MMXdoaTNfb1BSaTFVQTZQaXhTQ29HQjVPWGJDVGRmX2V5WHFOSHhqUmxQeTFVN2VXZFVlNm1hQjBrd19WMlBsNnp3Zmo1QVRrVWhweGVNbzUzamIyNHZiRHJ6anhUd3JlOTRBTWdZU1pxUUNBdHVrQngwMmY5c2dFQzdJa29tV2kzWE1qek80Nm9ERjBQMGhQdXRiS1dWaWFtQUw0?oc=5",
-        "published": "2026-12-18T01:56:00Z"
-      },
-      {
         "title": "October 2026 Healthcare Data Breach Report",
         "outlet": "The HIPAA Journal",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDeE1fU3lySFNGc2JJWG02aVhsVDRJOUV2NzZEWDNFWDZCZEdERjJmZk9fcXJwN0dVcnVDRVJTNlBSOW4xQlpkREV2eUtLS0RGU1ZTQm5lTElTWElOamRfS05sYkU2VnNIZVluVUJyQXNYMUtyZ1NXR1h6eVo?oc=5",
         "published": "2026-12-18T16:01:57Z"
       },
       {
+        "title": "MDOT investigates data breach after cyberattack",
+        "outlet": "WREG.com",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOExlcFNELThOOGZiRmFVNl9aY2x1ZXpJZFZxMlFsTXB2QWFVOENSaTcxblNVMVJuaHdoUXl3M19YR2pRZkxuVTZMT1ppRFg4RGF2ODB2dGZjSm51QU96VGtHZTk5OFlFR1VyUjlyRlo0MWRmeGNvMGYxSTRxcV9NU0Z5NTZmdFRLcmU4STl3OTM2dVZheDh1X2pFTTllQdIBowFBVV95cUxQckNnbUVoZlMyaTlZNFE5aHRDd2tJSWJ5REtjdk1DSEM3Q19yZ3NzdlEzS0dGV21DZkRMLUpDMmZyb0JnZTZQMFQ2dXFWeUQwOGhmOTJvRXpOWmZiY3E2dUpaNlk3N3pCaGRhbDJLbHhvWWx3U0tJaUZJWkFZMEFHU2VyRWtYNjJoNE12V1Y2bHAyQS1JaE1rcWdfNDF2NDFwbXIw?oc=5",
+        "published": "2026-12-13T21:32:47Z"
+      },
+      {
+        "title": "Nevada Health Link says data breach affected about 41,000 consumers",
+        "outlet": "FOX5 Vegas",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNl9oWl9SWHk1ZUZEc2hRWHF5bzlpR1ZyQzdzcDM1UnVGd2NjWWVsOFJ1b0RvOW9mOG9aUnUwWU4ydjVNcm9tTUVrSTk1ZXBpem1wSG5xdUVwdW9CTVpYX21DT3A3WXlkVjRpdFBwV2VqRXBGRmxPbmRLbzNPZkdKbTZZdEdLczZFeDEtOHRQV0FnN0VTVTNESG43elVHemI4Q21MdmYyVdIBuwFBVV95cUxQZjRkRDlQWEZUc0xsZkM1VXUtVE5lME9MMXdoaTNfb1BSaTFVQTZQaXhTQ29HQjVPWGJDVGRmX2V5WHFOSHhqUmxQeTFVN2VXZFVlNm1hQjBrd19WMlBsNnp3Zmo1QVRrVWhweGVNbzUzamIyNHZiRHJ6anhUd3JlOTRBTWdZU1pxUUNBdHVrQngwMmY5c2dFQzdJa29tV2kzWE1qek80Nm9ERjBQMGhQdXRiS1dWaWFtQUw0?oc=5",
+        "published": "2026-12-18T01:56:00Z"
+      },
+      {
         "title": "Data breach compromises information of about 42,500 current, former Henrico students",
         "outlet": "WWBT",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3dmOUNvS2hzYUFBTG0yeU5rUVdEY1g3UGlOVldXaFMxR0JiTVBIVFB5Sjg0ZjZvWl9odWhmZjV5ZDEta0ROdUNnOHY4X1locFdDQnJ5cXVGWTU5bkxDbmxxbmJBaWJyVHh3YzB4YzA2MGtFSmFfNWgzVERoYjIzNkRyZVgwTEtvTlQ3aktWa3ltUVlCRkV0bWVkTjdOS0lfbWZ0dUh5ZnUzZE5sWEV1d9IBxAFBVV95cUxQUmhxYVlCaGJ6MzNIdXNmNzlPYUlOYXF5WTRPbFJ4N3A4Q21SWDBEMjNiampWNGVBWXZna1JXT2Z3WFZEUUdpTXU2RTNIanlBV3k0V3RPZ01vMXFwbUJsOFVxY19telV5Q2NCM0ZsY3NsTWlWYUxDc1RreDhpY21Ma21TcDFpNmw5dmRlUUliV1UxOFlBNzRfRUQ5T0lDbUNORnNGVGZCR1J2VEhXQUR5Z0pOR0tBcjVVWmR6LU5ETkxIMU85?oc=5",
         "published": "2026-12-14T20:23:00Z"
-      },
-      {
-        "title": "MDOT investigates data breach after cyberattack",
-        "outlet": "WREG.com",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVEpqT2hHY1VNN1JJSXBEYXo0ZGwzdmJkeVU1OThTbzFvVTNDSDlXam5sMXlrTUdBVjN0S2t6UWFleTlHUlNLdTlBaTNjMEZXT3lSdTc2cnhqX0ZYVm55anoycFJQalR1Tmxqa0Z0ZHpQeHZ3Rm42UkMtaFZVN3M1TEZHMnZBVlNaTEZhN05MMFrSAaMBQVVfeXFMUHJDZ21FaGZTMmk5WTRROWh0Q3drSUlieURLY3ZNQ0hDN0Nfcmdzc3ZRM0tHRldtQ2ZETC1KQzJmcm9CZ2U2UDBUNnVxVnlEMDhoZjkyb0V6TlpmYmNxNnVKWjZZNzd6QmhkYWwyS2x4b1lsd1NLSWlGSVpBWTBBR1NlckVrWDYyaDRNdldWNmxwMkEtSWhNa3FnXzQxdjQxcG1yMA?oc=5",
-        "published": "2026-12-13T21:32:47Z"
       },
       {
         "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
