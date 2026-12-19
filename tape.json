@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19T08:29:01Z",
+  "as_of": "2026-12-19T14:34:10Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -101,16 +101,16 @@
         "published": "2026-12-15T19:56:30Z"
       },
       {
-        "title": "October 2026 Healthcare Data Breach Report",
-        "outlet": "The HIPAA Journal",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDeE1fU3lySFNGc2JJWG02aVhsVDRJOUV2NzZEWDNFWDZCZEdERjJmZk9fcXJwN0dVcnVDRVJTNlBSOW4xQlpkREV2eUtLS0RGU1ZTQm5lTElTWElOamRfS05sYkU2VnNIZVluVUJyQXNYMUtyZ1NXR1h6eVo?oc=5",
-        "published": "2026-12-18T16:01:57Z"
-      },
-      {
         "title": "MDOT investigates data breach after cyberattack",
         "outlet": "WREG.com",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOExlcFNELThOOGZiRmFVNl9aY2x1ZXpJZFZxMlFsTXB2QWFVOENSaTcxblNVMVJuaHdoUXl3M19YR2pRZkxuVTZMT1ppRFg4RGF2ODB2dGZjSm51QU96VGtHZTk5OFlFR1VyUjlyRlo0MWRmeGNvMGYxSTRxcV9NU0Z5NTZmdFRLcmU4STl3OTM2dVZheDh1X2pFTTllQdIBowFBVV95cUxQckNnbUVoZlMyaTlZNFE5aHRDd2tJSWJ5REtjdk1DSEM3Q19yZ3NzdlEzS0dGV21DZkRMLUpDMmZyb0JnZTZQMFQ2dXFWeUQwOGhmOTJvRXpOWmZiY3E2dUpaNlk3N3pCaGRhbDJLbHhvWWx3U0tJaUZJWkFZMEFHU2VyRWtYNjJoNE12V1Y2bHAyQS1JaE1rcWdfNDF2NDFwbXIw?oc=5",
         "published": "2026-12-13T21:32:47Z"
+      },
+      {
+        "title": "October 2026 Healthcare Data Breach Report",
+        "outlet": "The HIPAA Journal",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDeE1fU3lySFNGc2JJWG02aVhsVDRJOUV2NzZEWDNFWDZCZEdERjJmZk9fcXJwN0dVcnVDRVJTNlBSOW4xQlpkREV2eUtLS0RGU1ZTQm5lTElTWElOamRfS05sYkU2VnNIZVluVUJyQXNYMUtyZ1NXR1h6eVo?oc=5",
+        "published": "2026-12-18T16:01:57Z"
       },
       {
         "title": "Nevada Health Link says data breach affected about 41,000 consumers",
@@ -125,10 +125,10 @@
         "published": "2026-12-14T20:23:00Z"
       },
       {
-        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-        "outlet": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12alhjY3diVmpNRUZQOWRhdUlaTkdXTEsxaDk1XzNDd19kZmZublBtLW1GMWxjbTB0cXUwWUJZbEhpRzFyYzdvSFE2QmNHbFN4Z2tHZDhQUzFNZGs?oc=5",
-        "published": "2026-12-12T11:14:55Z"
+        "title": "41,000 Nevadans affected by Nevada Health Link data breach",
+        "outlet": "The Nevada Independent",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS1JxX3ZJVGZNUGwtN3pFZzR5MVNEcHpEci1Ma05uREZqSnpLSklzcDBlbnJuTExmS3haeFdodFZ5YUV6ajJubkN4VE1zVGw2a0Y2enZiZnJiQ0hsNlNZbTNzVy04Vml3U3EwbEVCM1Vvejh6akVvZzJMdWJwODQyVDBhemJBa1ZzbGVNTXlqYVE1WFJ4OW5XRko3bGdyaHc?oc=5",
+        "published": "2026-12-18T17:29:55Z"
       }
     ]
   },
