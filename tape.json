@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-20T01:23:17Z",
+  "as_of": "2026-12-20T07:01:03Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -9,7 +9,7 @@
     "pwn_2026": 579689713,
     "added_2026": 127,
     "added_7d": 0,
-    "added_30d": 10,
+    "added_30d": 9,
     "latest": [
       {
         "name": "Fnatic",
