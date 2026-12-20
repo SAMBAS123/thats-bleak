@@ -1,16 +1,24 @@
 {
-  "as_of": "2026-12-20T07:01:03Z",
+  "as_of": "2026-12-20T13:43:07Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
     "api": "https://haveibeenpwned.com/api/v3/breaches",
-    "catalog_total": 1062,
-    "breaches_2026": 102,
-    "pwn_2026": 579689713,
-    "added_2026": 127,
-    "added_7d": 0,
-    "added_30d": 9,
+    "catalog_total": 1063,
+    "breaches_2026": 103,
+    "pwn_2026": 580738000,
+    "added_2026": 128,
+    "added_7d": 1,
+    "added_30d": 10,
     "latest": [
+      {
+        "name": "Nestle",
+        "title": "Nestlé",
+        "added": "2026-12-20T07:18:08Z",
+        "breach_date": "2026-12-07",
+        "pwn_count": 1048287,
+        "url": "https://haveibeenpwned.com/PwnedWebsites#Nestle"
+      },
       {
         "name": "Fnatic",
         "title": "Fnatic",
@@ -66,14 +74,6 @@
         "breach_date": "2026-11-22",
         "pwn_count": 137535,
         "url": "https://haveibeenpwned.com/PwnedWebsites#Decathlon"
-      },
-      {
-        "name": "Bromcom",
-        "title": "Bromcom",
-        "added": "2026-11-23T06:36:04Z",
-        "breach_date": "2026-09-06",
-        "pwn_count": 355051,
-        "url": "https://haveibeenpwned.com/PwnedWebsites#Bromcom"
       }
     ]
   },
