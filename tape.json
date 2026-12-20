@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-20T18:46:15Z",
+  "as_of": "2026-12-20T22:44:45Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -9,7 +9,7 @@
     "pwn_2026": 580738000,
     "added_2026": 128,
     "added_7d": 1,
-    "added_30d": 10,
+    "added_30d": 9,
     "latest": [
       {
         "name": "Nestle",
@@ -176,5 +176,7 @@
       "url": "https://cybernews.com/security/millions-login-records-allegedly-stolen-from-roblox/"
     }
   ],
-  "errors": []
+  "errors": [
+    "news: HTTP Error 503: Service Unavailable"
+  ]
 }
