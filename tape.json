@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22T01:48:44Z",
+  "as_of": "2026-12-22T09:28:42Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -95,22 +95,16 @@
         "published": "2026-12-21T13:45:35Z"
       },
       {
-        "title": "Native Instruments discloses customer data breach caused by an unrevoked credential",
-        "outlet": "Help Net Security",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaaVhFallfVU4xWm5maTdtdjgtQ2VuZWdxOTN6OHVfcmpIemVxcG1kenk5dzl3czVmbW9QbDZ1YnhrUGlHVUFqdkdOcHVqekJVb0JzZkRUYmZCaWF0S2w0RFNqVGJsVmFMVm5aX0N5MXZHd1hwMmZkaWxVcEl6T28?oc=5",
-        "published": "2026-12-21T08:28:26Z"
-      },
-      {
-        "title": "OhioHealth says data breach exposed personal information of millions dating back to July",
-        "outlet": "WOSU Public Media",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcl9nM2tMQ2RHMnZSR0s0dTVid1p5d28wUVBHZjRvVWFFSnhlN1FweTNDQzRsbmhVRzBjcjBoalhjVjRBVE95QXBnanVQei1rR3RrQldHZzBldzBXZXBvUHVRa1Q1eC1BVzYzUFR2cS1sTkFXWlZJcjExY19Oc1N5dTBrc05JVzJpVWR0eUp1WWtFQ1lUeXotT0NjM2dvdFFrUFNnd1U4LUpsbXJSaUZEaDRHbW5qMExsVlR2eg?oc=5",
-        "published": "2026-12-18T16:29:00Z"
-      },
-      {
         "title": "Evolve to pay NY AG $1.1M over data breach",
         "outlet": "Banking Dive",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NYkFxVExwX0tEa3FnVDdWRzdmRV9jSU1JTUJvX0lYZXhQZE5xWlpIOEhuU3Z5c1ZKbUdzOWdtSlAzNUtpTWtCQ215ZzZfWWdWZW8zWi1MSEVzWjNmTDRTdE5WTHRVeTRkUEtmenRKZzM4VWo0Z2NtRi13dW5TU0k?oc=5",
         "published": "2026-12-15T19:56:30Z"
+      },
+      {
+        "title": "Konami data breach may have exposed up to 2.24 million accounts dating back to 2003",
+        "outlet": "Help Net Security",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdzV5SDc1LUhFSkhEXzBTOGdnaEhzSXFxbHoyOUxKSDhCdi16Y1dXcl91MmZmWXNNMXI4WjV3SG83WTZmT0s0ZzNVVWFGT19oR19uVGhLRU5vaUZJMUJQcGJFcDJacEZSSzN0NXhzQnFQT2NpY3YwUWhKelRWVmZmQW00RDJrU0RnbWtqcw?oc=5",
+        "published": "2026-12-21T10:38:11Z"
       },
       {
         "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
@@ -119,16 +113,22 @@
         "published": "2026-12-21T13:21:17Z"
       },
       {
+        "title": "What now? Trends and tips in data breach class actions",
+        "outlet": "Nixon Peabody",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR3ZJVUxyb0VibDJ0ZmhiZEk4NFRSYjJOUTc4QzAxQ2dQMnlwVnZOZ21wcm4yamJSUW5HQmJVSVdjOG5DdkJIRlZITmd6UW1neXFpS3Z0MXVfUWpzUFJTeWZIQjBlV2FPb0dKQlkxTXFKdkdQSjZPMFh6OVNySzF2RjVTTjhrUmt5TlM3b05MRUkyQXVVakt4RXpSSDN5R3A3bGc?oc=5",
+        "published": "2026-12-22T01:24:39Z"
+      },
+      {
         "title": "41,000 Nevadans affected by Nevada Health Link data breach",
         "outlet": "The Nevada Independent",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS1JxX3ZJVGZNUGwtN3pFZzR5MVNEcHpEci1Ma05uREZqSnpLSklzcDBlbnJuTExmS3haeFdodFZ5YUV6ajJubkN4VE1zVGw2a0Y2enZiZnJiQ0hsNlNZbTNzVy04Vml3U3EwbEVCM1Vvejh6akVvZzJMdWJwODQyVDBhemJBa1ZzbGVNTXlqYVE1WFJ4OW5XRko3bGdyaHc?oc=5",
         "published": "2026-12-18T17:29:55Z"
       },
       {
-        "title": "AT&T to Spend $75 Million on Cybersecurity After FCC Probe Into Data Breach",
-        "outlet": "WSJ",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc3ZqNVBja0FrUjdqWlk1MXY3VFcyOHo3S0JuVmpRSWhrRF9RLTlaYU9YYUhFMEdvYm0talYzUEstazB5ZG5FUTVuT2RpQUxCbW5QZW5ZcS1DSTRTSndES2V2YUlkU2tGQjVOUTVXT0Y3bC1KekZhY0RONTJkdGF2WlB0MmhYeTl5MVhHWjYwVDNyTFh4akFHYktYNzM3Q0NtbnpHUGViWWtkNVl3SXN5S2d4UnRIa2JBMFIzdw?oc=5",
-        "published": "2026-12-21T19:27:00Z"
+        "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+        "outlet": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MRkw0dkpOWmdFXzZOUENYVEdUcjh5Zl9ZR0dyeFBwanc4bFFpWjdHRGd0X2c0ZVJSRXZ0eFFZRWwzZTR1ZlBWd1NDa1RjbGRVLVA4emV1M1lfejg?oc=5",
+        "published": "2026-12-15T13:07:23Z"
       }
     ]
   },
