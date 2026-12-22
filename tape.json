@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22T09:28:42Z",
+  "as_of": "2026-12-22T17:09:46Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -83,12 +83,6 @@
     "hits_7d": 100,
     "latest": [
       {
-        "title": "Introducing Pwned Rewind: Your Data Breach History in Review",
-        "outlet": "Troy Hunt",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa1hGMjhwSVNEMTJFbk9CQlJtTXZKa2RRekN1MThFNFNwaHFJdm03SjRPdzlaYlBKdkNRMk9xX3dmQ0hfcnFMOEN4MU56RjJTa2dLVGo3MXV4S2pDa0pvek1SQ2lzVjdWdUZUemljRkdEQnVTOUw0enBlRFpxM3JjZFpLTzQ1LUNFYU91bDB3?oc=5",
-        "published": "2026-12-15T16:07:23Z"
-      },
-      {
         "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
         "outlet": "SecurityWeek",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWtTdG9adS1qeDNaeURhZWRXUldpLWx3eVpyeENyM1djQTFOUVVVQU9MZ1M4NVNYR3Byb196bHpvdGR5emNhb0w4MU9ZZ2RiZXh4MS1EN2hWMFhJWVFWbzdYUGpMa0J3TmNsYm5nbnRXLU5NREtianV4b1FKcW9WZ1FYbm9vcTEyUHRvbTlManHSAZYBQVVfeXFMT3NPazl6OGZuU013STB5WnJaeHI0bWVmYnIyczRWLWVrRkh1T21QOUJQOHJERE9Bang0WF9jcWU3T2E4WjlLNW5XVThNV3RHZUtpREdESDFROURtbmNNNUk1UUVKMm1XcUtpYlBlNzhFRVpMbm9YVXlBQTlTUlBEV0hkNzBVSTRYa1lhMlZwYmw3UlhXNjVB?oc=5",
@@ -101,22 +95,16 @@
         "published": "2026-12-15T19:56:30Z"
       },
       {
-        "title": "Konami data breach may have exposed up to 2.24 million accounts dating back to 2003",
-        "outlet": "Help Net Security",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdzV5SDc1LUhFSkhEXzBTOGdnaEhzSXFxbHoyOUxKSDhCdi16Y1dXcl91MmZmWXNNMXI4WjV3SG83WTZmT0s0ZzNVVWFGT19oR19uVGhLRU5vaUZJMUJQcGJFcDJacEZSSzN0NXhzQnFQT2NpY3YwUWhKelRWVmZmQW00RDJrU0RnbWtqcw?oc=5",
-        "published": "2026-12-21T10:38:11Z"
-      },
-      {
-        "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
-        "outlet": "The Record from Recorded Future News",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nTEZSQWlZOVBfTnd6WmI2REJVcjVmNHpfS0hxcjlVVUJIU3lOekFSMzh2QWdsQWRCdHhOb3BabkJOS2ZTMlU0X0haOTNMMk5IdkUtVmNrdUVPVjd5TG9YaGlpbkdXeWNMRWc?oc=5",
-        "published": "2026-12-21T13:21:17Z"
-      },
-      {
         "title": "What now? Trends and tips in data breach class actions",
         "outlet": "Nixon Peabody",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR3ZJVUxyb0VibDJ0ZmhiZEk4NFRSYjJOUTc4QzAxQ2dQMnlwVnZOZ21wcm4yamJSUW5HQmJVSVdjOG5DdkJIRlZITmd6UW1neXFpS3Z0MXVfUWpzUFJTeWZIQjBlV2FPb0dKQlkxTXFKdkdQSjZPMFh6OVNySzF2RjVTTjhrUmt5TlM3b05MRUkyQXVVakt4RXpSSDN5R3A3bGc?oc=5",
         "published": "2026-12-22T01:24:39Z"
+      },
+      {
+        "title": "Nevada Health Link says data breach affected about 41,000 consumers",
+        "outlet": "FOX5 Vegas",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNl9oWl9SWHk1ZUZEc2hRWHF5bzlpR1ZyQzdzcDM1UnVGd2NjWWVsOFJ1b0RvOW9mOG9aUnUwWU4ydjVNcm9tTUVrSTk1ZXBpem1wSG5xdUVwdW9CTVpYX21DT3A3WXlkVjRpdFBwV2VqRXBGRmxPbmRLbzNPZkdKbTZZdEdLczZFeDEtOHRQV0FnN0VTVTNESG43elVHemI4Q21MdmYyVdIBuwFBVV95cUxQZjRkRDlQWEZUc0xsZkM1VXUtVE5lME9MMXdoaTNfb1BSaTFVQTZQaXhTQ29HQjVPWGJDVGRmX2V5WHFOSHhqUmxQeTFVN2VXZFVlNm1hQjBrd19WMlBsNnp3Zmo1QVRrVWhweGVNbzUzamIyNHZiRHJ6anhUd3JlOTRBTWdZU1pxUUNBdHVrQngwMmY5c2dFQzdJa29tV2kzWE1qek80Nm9ERjBQMGhQdXRiS1dWaWFtQUw0?oc=5",
+        "published": "2026-12-18T01:56:00Z"
       },
       {
         "title": "41,000 Nevadans affected by Nevada Health Link data breach",
@@ -125,10 +113,22 @@
         "published": "2026-12-18T17:29:55Z"
       },
       {
-        "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-        "outlet": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MRkw0dkpOWmdFXzZOUENYVEdUcjh5Zl9ZR0dyeFBwanc4bFFpWjdHRGd0X2c0ZVJSRXZ0eFFZRWwzZTR1ZlBWd1NDa1RjbGRVLVA4emV1M1lfejg?oc=5",
-        "published": "2026-12-15T13:07:23Z"
+        "title": "AT&T to Spend $75 Million on Cybersecurity After FCC Probe Into Data Breach",
+        "outlet": "WSJ",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc3ZqNVBja0FrUjdqWlk1MXY3VFcyOHo3S0JuVmpRSWhrRF9RLTlaYU9YYUhFMEdvYm0talYzUEstazB5ZG5FUTVuT2RpQUxCbW5QZW5ZcS1DSTRTSndES2V2YUlkU2tGQjVOUTVXT0Y3bC1KekZhY0RONTJkdGF2WlB0MmhYeTl5MVhHWjYwVDNyTFh4akFHYktYNzM3Q0NtbnpHUGViWWtkNVl3SXN5S2d4UnRIa2JBMFIzdw?oc=5",
+        "published": "2026-12-21T19:27:00Z"
+      },
+      {
+        "title": "AT&T to pay Oklahoma nearly $1M in data breach settlement",
+        "outlet": "The Journal Record",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qSVVWNVV1eTZXcjNWQnl5M2NBbkdOam84MThlakQ2Rm04M1BiR1dIWGV6VG1UMnh5UDBySzIwWXN2d0JRS01vS1FGa2Z3MGt5QzlaRlotYlBpSnhoV2VzVVdMOFdjWGZ2NFJ6UTZrckJSd3lQRFFTLVhuRmJIZw?oc=5",
+        "published": "2026-12-21T17:51:56Z"
+      },
+      {
+        "title": "State Department takes systems offline over potential data breach: Report",
+        "outlet": "The Hill",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc1h0ZVE1RGJDcTBzS3VXczNLTHd5MldSRFlRMHRCVzJMMDhCUFVQTTdOYnVCa3NpOUhEcW9sc19IQ3pVRnExcjVJWU8zaVdHOHdXc1otRlRPYVB5THE2WU1GV1BHTHI4SHZiRGp2cEczVjJVX0FLM0JyTWpQbzhlTFVvMWdnMjZnX1FjSnBIT25WQm1PWlNOeDN3YVLSAaIBQVVfeXFMT3haZGVBQ0JPb3l6dWNrTHFFcXMwVzMxVUFIVmh3enZ0UklvcjJzZG5TN05SdUZvS19xTi1GYWt0a2duVEhjQmZhLUwwNTlfTGMzSW9yWWtkV0pGSDJHby1IWnNuYlpSVjhsMVpabjd0Uks0NVRBNE1Hd2dGQlBmcFpIbEwyYW96dnFzN2gtb2E1YXdXNzMyTUdvYTMtNnRSTE9R?oc=5",
+        "published": "2026-12-18T00:01:00Z"
       }
     ]
   },
