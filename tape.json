@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21T19:23:07Z",
+  "as_of": "2026-12-22T01:48:44Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -89,10 +89,10 @@
         "published": "2026-12-15T16:07:23Z"
       },
       {
-        "title": "Evolve to pay NY AG $1.1M over data breach",
-        "outlet": "Banking Dive",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NYkFxVExwX0tEa3FnVDdWRzdmRV9jSU1JTUJvX0lYZXhQZE5xWlpIOEhuU3Z5c1ZKbUdzOWdtSlAzNUtpTWtCQ215ZzZfWWdWZW8zWi1MSEVzWjNmTDRTdE5WTHRVeTRkUEtmenRKZzM4VWo0Z2NtRi13dW5TU0k?oc=5",
-        "published": "2026-12-15T19:56:30Z"
+        "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+        "outlet": "SecurityWeek",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWtTdG9adS1qeDNaeURhZWRXUldpLWx3eVpyeENyM1djQTFOUVVVQU9MZ1M4NVNYR3Byb196bHpvdGR5emNhb0w4MU9ZZ2RiZXh4MS1EN2hWMFhJWVFWbzdYUGpMa0J3TmNsYm5nbnRXLU5NREtianV4b1FKcW9WZ1FYbm9vcTEyUHRvbTlManHSAZYBQVVfeXFMT3NPazl6OGZuU013STB5WnJaeHI0bWVmYnIyczRWLWVrRkh1T21QOUJQOHJERE9Bang0WF9jcWU3T2E4WjlLNW5XVThNV3RHZUtpREdESDFROURtbmNNNUk1UUVKMm1XcUtpYlBlNzhFRVpMbm9YVXlBQTlTUlBEV0hkNzBVSTRYa1lhMlZwYmw3UlhXNjVB?oc=5",
+        "published": "2026-12-21T13:45:35Z"
       },
       {
         "title": "Native Instruments discloses customer data breach caused by an unrevoked credential",
@@ -107,16 +107,10 @@
         "published": "2026-12-18T16:29:00Z"
       },
       {
-        "title": "41,000 Nevadans affected by Nevada Health Link data breach",
-        "outlet": "The Nevada Independent",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS1JxX3ZJVGZNUGwtN3pFZzR5MVNEcHpEci1Ma05uREZqSnpLSklzcDBlbnJuTExmS3haeFdodFZ5YUV6ajJubkN4VE1zVGw2a0Y2enZiZnJiQ0hsNlNZbTNzVy04Vml3U3EwbEVCM1Vvejh6akVvZzJMdWJwODQyVDBhemJBa1ZzbGVNTXlqYVE1WFJ4OW5XRko3bGdyaHc?oc=5",
-        "published": "2026-12-18T17:29:55Z"
-      },
-      {
-        "title": "Fake Job Interview Led to 1Password Data Breach",
-        "outlet": "SecurityWeek",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeUQwbVVIV2cyaHZRcC1tcnJfU3F4ajMzSmlfS1ByMUlUMEc4SEtVUi1meng1bzVjZGdkV1VLUUJ5U1hYb2I5Q3EzcmpFb1h5U0lwOWE2VV9jeGR3NXpVc0UwMFk0TmdHMktjLW5YbWd6WEkya3pkRnNDX2FKRFpya1BVNNIBiAFBVV95cUxOLUkxenB3QW9xd0RoNUpDTmVmeGxhVGVlODBlWWx3RGVaNzBiSzYyRTdIVFRWd1hIMXdXZWI5Z0FibHpQeFQ1LWVXZDgwYV9mSnVheXV1NlpyWTlfQ1YxOE8xZlJzYjBhOUpsMXpUZ1ZEM2FGUF9mWGpOUFNkbmdqWUlaSzEtTjlN?oc=5",
-        "published": "2026-12-18T14:31:09Z"
+        "title": "Evolve to pay NY AG $1.1M over data breach",
+        "outlet": "Banking Dive",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NYkFxVExwX0tEa3FnVDdWRzdmRV9jSU1JTUJvX0lYZXhQZE5xWlpIOEhuU3Z5c1ZKbUdzOWdtSlAzNUtpTWtCQ215ZzZfWWdWZW8zWi1MSEVzWjNmTDRTdE5WTHRVeTRkUEtmenRKZzM4VWo0Z2NtRi13dW5TU0k?oc=5",
+        "published": "2026-12-15T19:56:30Z"
       },
       {
         "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
@@ -125,10 +119,16 @@
         "published": "2026-12-21T13:21:17Z"
       },
       {
-        "title": "Data breach compromises information of about 42,500 current, former Henrico students",
-        "outlet": "WWBT",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3dmOUNvS2hzYUFBTG0yeU5rUVdEY1g3UGlOVldXaFMxR0JiTVBIVFB5Sjg0ZjZvWl9odWhmZjV5ZDEta0ROdUNnOHY4X1locFdDQnJ5cXVGWTU5bkxDbmxxbmJBaWJyVHh3YzB4YzA2MGtFSmFfNWgzVERoYjIzNkRyZVgwTEtvTlQ3aktWa3ltUVlCRkV0bWVkTjdOS0lfbWZ0dUh5ZnUzZE5sWEV1d9IBxAFBVV95cUxQUmhxYVlCaGJ6MzNIdXNmNzlPYUlOYXF5WTRPbFJ4N3A4Q21SWDBEMjNiampWNGVBWXZna1JXT2Z3WFZEUUdpTXU2RTNIanlBV3k0V3RPZ01vMXFwbUJsOFVxY19telV5Q2NCM0ZsY3NsTWlWYUxDc1RreDhpY21Ma21TcDFpNmw5dmRlUUliV1UxOFlBNzRfRUQ5T0lDbUNORnNGVGZCR1J2VEhXQUR5Z0pOR0tBcjVVWmR6LU5ETkxIMU85?oc=5",
-        "published": "2026-12-14T20:23:00Z"
+        "title": "41,000 Nevadans affected by Nevada Health Link data breach",
+        "outlet": "The Nevada Independent",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS1JxX3ZJVGZNUGwtN3pFZzR5MVNEcHpEci1Ma05uREZqSnpLSklzcDBlbnJuTExmS3haeFdodFZ5YUV6ajJubkN4VE1zVGw2a0Y2enZiZnJiQ0hsNlNZbTNzVy04Vml3U3EwbEVCM1Vvejh6akVvZzJMdWJwODQyVDBhemJBa1ZzbGVNTXlqYVE1WFJ4OW5XRko3bGdyaHc?oc=5",
+        "published": "2026-12-18T17:29:55Z"
+      },
+      {
+        "title": "AT&T to Spend $75 Million on Cybersecurity After FCC Probe Into Data Breach",
+        "outlet": "WSJ",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc3ZqNVBja0FrUjdqWlk1MXY3VFcyOHo3S0JuVmpRSWhrRF9RLTlaYU9YYUhFMEdvYm0talYzUEstazB5ZG5FUTVuT2RpQUxCbW5QZW5ZcS1DSTRTSndES2V2YUlkU2tGQjVOUTVXT0Y3bC1KekZhY0RONTJkdGF2WlB0MmhYeTl5MVhHWjYwVDNyTFh4akFHYktYNzM3Q0NtbnpHUGViWWtkNVl3SXN5S2d4UnRIa2JBMFIzdw?oc=5",
+        "published": "2026-12-21T19:27:00Z"
       }
     ]
   },
