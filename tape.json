@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23T02:51:06Z",
+  "as_of": "2026-12-23T10:47:50Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -9,7 +9,7 @@
     "pwn_2026": 580738000,
     "added_2026": 128,
     "added_7d": 1,
-    "added_30d": 9,
+    "added_30d": 8,
     "latest": [
       {
         "name": "Nestle",
@@ -83,16 +83,16 @@
     "hits_7d": 100,
     "latest": [
       {
-        "title": "AARP sued over alleged data breach as members report increased spam calls, messages",
-        "outlet": "Top Class Actions",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVmtKek5uQWxwTUVnX2N6SjRYT3I2WE5KdHFWbGhkSGhzaWJlNHZYZnlGQ2lEU016SldkcWwyMnFMWm56bTd4dC1RcE5JQWJWcTdQX0N6Y3ZrVGgtc0NZQkFXbzJHUjlzZ0l2VmF5dFcwQU5CMEhIeFFJMGhzVnhUcDlZaFdlSi1SSHNNcUMwZ0dMd001aUwxcEN3R0J4bDFoQ2JCRG1OT1JxWjVBLVJCNFNOS3ZHZ05IaDZ0T2lmZHVtUHZZdnIzZEJTaC1Vb2FxTlc3T1V2NDZRRU9C?oc=5",
-        "published": "2026-12-18T17:00:00Z"
+        "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+        "outlet": "SecurityWeek",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNlBDTzlPOVVSb1NqeHZ2TlNMQkhMV1R0TXJuY2RCZUlUbmlUZDJsYTFqNmNzeVdFTHpvSGg0SWZGUjRVU3Y4bkVDRklWWU9zT3VsWWJScnhESEdsR29PekxSNWN6Vkc1cTYyby1qU0hwb2RmekZ5WFpuWXEtNWNWWmstQ0M5WmPSAYwBQVVfeXFMUDRNazJBYVZiNFdpZkdBWGRFV25hQ3BGRXVwSmZHWnllVkZac3A0RnM5S2ZJWDZzRFBMalJwcGI2ZnhMczBBQW5rUE9EWU0yQ1hneHVqclJXXzhiU05PMlZBOHRGUURUS3FNTExRcDRkTl9UWUNOTmtyZFFuMGZHR1lDNUVBZHQtVHE3SmQ?oc=5",
+        "published": "2026-12-21T10:40:10Z"
       },
       {
-        "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
-        "outlet": "SecurityWeek",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWtTdG9adS1qeDNaeURhZWRXUldpLWx3eVpyeENyM1djQTFOUVVVQU9MZ1M4NVNYR3Byb196bHpvdGR5emNhb0w4MU9ZZ2RiZXh4MS1EN2hWMFhJWVFWbzdYUGpMa0J3TmNsYm5nbnRXLU5NREtianV4b1FKcW9WZ1FYbm9vcTEyUHRvbTlManHSAZYBQVVfeXFMT3NPazl6OGZuU013STB5WnJaeHI0bWVmYnIyczRWLWVrRkh1T21QOUJQOHJERE9Bang0WF9jcWU3T2E4WjlLNW5XVThNV3RHZUtpREdESDFROURtbmNNNUk1UUVKMm1XcUtpYlBlNzhFRVpMbm9YVXlBQTlTUlBEV0hkNzBVSTRYa1lhMlZwYmw3UlhXNjVB?oc=5",
-        "published": "2026-12-21T13:45:35Z"
+        "title": "Konami data breach may have exposed up to 2.24 million accounts dating back to 2003",
+        "outlet": "Help Net Security",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdzV5SDc1LUhFSkhEXzBTOGdnaEhzSXFxbHoyOUxKSDhCdi16Y1dXcl91MmZmWXNNMXI4WjV3SG83WTZmT0s0ZzNVVWFGT19oR19uVGhLRU5vaUZJMUJQcGJFcDJacEZSSzN0NXhzQnFQT2NpY3YwUWhKelRWVmZmQW00RDJrU0RnbWtqcw?oc=5",
+        "published": "2026-12-21T10:38:11Z"
       },
       {
         "title": "Data breach at telehealth company impacted 115,000 current and former Chicago students",
@@ -101,28 +101,28 @@
         "published": "2026-12-23T00:20:00Z"
       },
       {
-        "title": "41,000 Nevadans affected by Nevada Health Link data breach",
-        "outlet": "The Nevada Independent",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS1JxX3ZJVGZNUGwtN3pFZzR5MVNEcHpEci1Ma05uREZqSnpLSklzcDBlbnJuTExmS3haeFdodFZ5YUV6ajJubkN4VE1zVGw2a0Y2enZiZnJiQ0hsNlNZbTNzVy04Vml3U3EwbEVCM1Vvejh6akVvZzJMdWJwODQyVDBhemJBa1ZzbGVNTXlqYVE1WFJ4OW5XRko3bGdyaHc?oc=5",
-        "published": "2026-12-18T17:29:55Z"
-      },
-      {
-        "title": "AT&T to Spend $75 Million on Cybersecurity After FCC Probe Into Data Breach",
-        "outlet": "WSJ",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc3ZqNVBja0FrUjdqWlk1MXY3VFcyOHo3S0JuVmpRSWhrRF9RLTlaYU9YYUhFMEdvYm0talYzUEstazB5ZG5FUTVuT2RpQUxCbW5QZW5ZcS1DSTRTSndES2V2YUlkU2tGQjVOUTVXT0Y3bC1KekZhY0RONTJkdGF2WlB0MmhYeTl5MVhHWjYwVDNyTFh4akFHYktYNzM3Q0NtbnpHUGViWWtkNVl3SXN5S2d4UnRIa2JBMFIzdw?oc=5",
-        "published": "2026-12-21T19:27:00Z"
+        "title": "What now? Trends and tips in data breach class actions",
+        "outlet": "Nixon Peabody",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR3ZJVUxyb0VibDJ0ZmhiZEk4NFRSYjJOUTc4QzAxQ2dQMnlwVnZOZ21wcm4yamJSUW5HQmJVSVdjOG5DdkJIRlZITmd6UW1neXFpS3Z0MXVfUWpzUFJTeWZIQjBlV2FPb0dKQlkxTXFKdkdQSjZPMFh6OVNySzF2RjVTTjhrUmt5TlM3b05MRUkyQXVVakt4RXpSSDN5R3A3bGc?oc=5",
+        "published": "2026-12-22T01:24:39Z"
       },
       {
         "title": "Voya Sued Over Data Breach",
         "outlet": "planadviser",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zSHRXTHItd3F1NTl1UG5NcmFRemRpRWN6Yk50U2NjV2p4X2Y5N3FNbHJ0RndsVWFSU1JiRGp6U0NyVVJhSmtKTGRMa0FvclpZeUdaMmJKeG5MWnhoN0d1djJsZlhrdw?oc=5",
-        "published": "2026-12-22T20:52:25Z"
+        "published": "2026-12-23T02:16:54Z"
       },
       {
-        "title": "What now? Trends and tips in data breach class actions",
-        "outlet": "Nixon Peabody",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR3ZJVUxyb0VibDJ0ZmhiZEk4NFRSYjJOUTc4QzAxQ2dQMnlwVnZOZ21wcm4yamJSUW5HQmJVSVdjOG5DdkJIRlZITmd6UW1neXFpS3Z0MXVfUWpzUFJTeWZIQjBlV2FPb0dKQlkxTXFKdkdQSjZPMFh6OVNySzF2RjVTTjhrUmt5TlM3b05MRUkyQXVVakt4RXpSSDN5R3A3bGc?oc=5",
-        "published": "2026-12-22T01:24:39Z"
+        "title": "Nevada Health Link says data breach affected about 41,000 consumers",
+        "outlet": "FOX5 Vegas",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNl9oWl9SWHk1ZUZEc2hRWHF5bzlpR1ZyQzdzcDM1UnVGd2NjWWVsOFJ1b0RvOW9mOG9aUnUwWU4ydjVNcm9tTUVrSTk1ZXBpem1wSG5xdUVwdW9CTVpYX21DT3A3WXlkVjRpdFBwV2VqRXBGRmxPbmRLbzNPZkdKbTZZdEdLczZFeDEtOHRQV0FnN0VTVTNESG43elVHemI4Q21MdmYyVdIBuwFBVV95cUxQZjRkRDlQWEZUc0xsZkM1VXUtVE5lME9MMXdoaTNfb1BSaTFVQTZQaXhTQ29HQjVPWGJDVGRmX2V5WHFOSHhqUmxQeTFVN2VXZFVlNm1hQjBrd19WMlBsNnp3Zmo1QVRrVWhweGVNbzUzamIyNHZiRHJ6anhUd3JlOTRBTWdZU1pxUUNBdHVrQngwMmY5c2dFQzdJa29tV2kzWE1qek80Nm9ERjBQMGhQdXRiS1dWaWFtQUw0?oc=5",
+        "published": "2026-12-18T01:56:00Z"
+      },
+      {
+        "title": "41,000 Nevadans affected by Nevada Health Link data breach",
+        "outlet": "The Nevada Independent",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS1JxX3ZJVGZNUGwtN3pFZzR5MVNEcHpEci1Ma05uREZqSnpLSklzcDBlbnJuTExmS3haeFdodFZ5YUV6ajJubkN4VE1zVGw2a0Y2enZiZnJiQ0hsNlNZbTNzVy04Vml3U3EwbEVCM1Vvejh6akVvZzJMdWJwODQyVDBhemJBa1ZzbGVNTXlqYVE1WFJ4OW5XRko3bGdyaHc?oc=5",
+        "published": "2026-12-18T17:29:55Z"
       },
       {
         "title": "State Department takes systems offline over potential data breach: Report",
