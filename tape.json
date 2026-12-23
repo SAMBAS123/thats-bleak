@@ -1,16 +1,24 @@
 {
-  "as_of": "2026-12-23T18:09:26Z",
+  "as_of": "2026-12-23T23:27:33Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
     "api": "https://haveibeenpwned.com/api/v3/breaches",
-    "catalog_total": 1063,
-    "breaches_2026": 103,
-    "pwn_2026": 580738000,
-    "added_2026": 128,
-    "added_7d": 1,
-    "added_30d": 8,
+    "catalog_total": 1064,
+    "breaches_2026": 104,
+    "pwn_2026": 585309203,
+    "added_2026": 129,
+    "added_7d": 2,
+    "added_30d": 9,
     "latest": [
+      {
+        "name": "StanleyBlackAndDecker",
+        "title": "Stanley Black & Decker",
+        "added": "2026-12-23T18:38:13Z",
+        "breach_date": "2026-12-17",
+        "pwn_count": 4571203,
+        "url": "https://haveibeenpwned.com/PwnedWebsites#StanleyBlackAndDecker"
+      },
       {
         "name": "Nestle",
         "title": "Nestlé",
@@ -66,14 +74,6 @@
         "breach_date": "2026-11-11",
         "pwn_count": 576724,
         "url": "https://haveibeenpwned.com/PwnedWebsites#ARTE"
-      },
-      {
-        "name": "Decathlon",
-        "title": "Decathlon",
-        "added": "2026-11-29T23:50:14Z",
-        "breach_date": "2026-11-22",
-        "pwn_count": 137535,
-        "url": "https://haveibeenpwned.com/PwnedWebsites#Decathlon"
       }
     ]
   },
