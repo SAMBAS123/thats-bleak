@@ -1,16 +1,24 @@
 {
-  "as_of": "2026-12-24T10:53:48Z",
+  "as_of": "2026-12-24T17:54:14Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
     "api": "https://haveibeenpwned.com/api/v3/breaches",
-    "catalog_total": 1064,
-    "breaches_2026": 104,
-    "pwn_2026": 585309203,
-    "added_2026": 129,
-    "added_7d": 2,
-    "added_30d": 9,
+    "catalog_total": 1065,
+    "breaches_2026": 105,
+    "pwn_2026": 585394147,
+    "added_2026": 130,
+    "added_7d": 3,
+    "added_30d": 10,
     "latest": [
+      {
+        "name": "CCIJP",
+        "title": "CCIJP",
+        "added": "2026-12-24T16:26:38Z",
+        "breach_date": "2026-12-21",
+        "pwn_count": 84944,
+        "url": "https://haveibeenpwned.com/PwnedWebsites#CCIJP"
+      },
       {
         "name": "StanleyBlackAndDecker",
         "title": "Stanley Black & Decker",
@@ -66,14 +74,6 @@
         "breach_date": "2026-12-01",
         "pwn_count": 711462,
         "url": "https://haveibeenpwned.com/PwnedWebsites#BreachForums2026"
-      },
-      {
-        "name": "ARTE",
-        "title": "ARTE",
-        "added": "2026-12-02T05:03:09Z",
-        "breach_date": "2026-11-11",
-        "pwn_count": 576724,
-        "url": "https://haveibeenpwned.com/PwnedWebsites#ARTE"
       }
     ]
   },
@@ -89,22 +89,10 @@
         "published": "2026-12-22T12:26:58Z"
       },
       {
-        "title": "Data breach at telehealth company impacted 115,000 current and former Chicago students",
-        "outlet": "Chalkbeat",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbnhNQjFxdGd4WjVkakFjdFVsMW5mZ3JRbkpsNWVHSTlTNHJzUm9yWGQ3TzdpVW80R2RpRHN2X3puUXlZU0JRRDg4SFdXc2RFN21ZRDRIRG1OR2pUajV1NTNFNzRrZE9mZ2VEa3dTVWt4NDFDWGJpN1NBNUhIOEtTaTRNWlBrRll1V2lpQU55MXg5QXJLbGNkbkEzNHE4MFU?oc=5",
-        "published": "2026-12-23T00:20:00Z"
-      },
-      {
         "title": "Konami data breach may have exposed up to 2.24 million accounts dating back to 2003",
         "outlet": "Help Net Security",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdzV5SDc1LUhFSkhEXzBTOGdnaEhzSXFxbHoyOUxKSDhCdi16Y1dXcl91MmZmWXNNMXI4WjV3SG83WTZmT0s0ZzNVVWFGT19oR19uVGhLRU5vaUZJMUJQcGJFcDJacEZSSzN0NXhzQnFQT2NpY3YwUWhKelRWVmZmQW00RDJrU0RnbWtqcw?oc=5",
         "published": "2026-12-21T10:38:11Z"
-      },
-      {
-        "title": "Voya Sued Over Data Breach",
-        "outlet": "planadviser",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zSHRXTHItd3F1NTl1UG5NcmFRemRpRWN6Yk50U2NjV2p4X2Y5N3FNbHJ0RndsVWFSU1JiRGp6U0NyVVJhSmtKTGRMa0FvclpZeUdaMmJKeG5MWnhoN0d1djJsZlhrdw?oc=5",
-        "published": "2026-12-23T02:16:54Z"
       },
       {
         "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
@@ -119,16 +107,28 @@
         "published": "2026-12-18T01:56:00Z"
       },
       {
-        "title": "Hong Kong pushing for a 48-hour data breach notification law",
-        "outlet": "Hogan Lovells Cadwalader",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzVxWDJOc3BKNktrQWZFSGVydVJweWdVODJMZEQ3OUpLcGNWRzdtY1RzWGRib0ZTc0RRZXpxU0NUV1paYzVWMUFLazRmSUhHdlRvb3JxT2MyLXRqUmVyeVJWTmVDWmZEZmpMTHgwRlFVZlhKRWFobWZQN0xLclA4dDBMQXJfQXRPMG84aVVwT2JzUVUwcEl2OXFsaw?oc=5",
-        "published": "2026-12-23T13:16:32Z"
+        "title": "Data breach at South Korean power corp leads to leak of classified military documents",
+        "outlet": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPck53c1VlN3hRS1ZyVEdxQXgzQWhYQXRxODcwTVZCTVBSSzY4WmtkcnpmVlNuNVo2SjFqVktCVG9aM0pxWUlKSnBvakozR3RCZE9ucHRoX09OZTV2Z2d1OGFlSE5ybGFpM0hxTkxPSHdnLWhvNlhkTnJUVWNJVWxKRm1qbzZBT3NZWjFZZ0x3YU1Kdl9IVGpqeTgxS2ZaSm5ZVk94dVpTRUh1b3M1NkItRllNbXlBb2tHc0J2dWRQNmNiWUZRcEw2YQ?oc=5",
+        "published": "2026-12-24T02:21:37Z"
       },
       {
         "title": "Voya Faces Lawsuit Following Data Breach",
         "outlet": "plansponsor",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82UkVqTU1mdWV1QzZnekIzZUIxekFSWWF6Wmh2WGpvc1AwaEdNQ3EzaXl2TTBBU3MzTDAxdmNyWFkycVJaelFqUzR5dEJWei1tWVg5UURaLVBaWDhxVEg1MFB0OGU1YTMtYU8zZFNfZDBQdHJsd1U5Ug?oc=5",
         "published": "2026-12-23T15:32:08Z"
+      },
+      {
+        "title": "Rethinking Data Breach Notification Laws: When the Data Is Already Out There, What Does Another Notification Accomplish?",
+        "outlet": "JD Supra",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOanRKaWVIVlQxMTdfTFlDX0Q2YUdlZ2RsUWI3Nmo4MFZrcXJuQzIwYXk5SWVYUG9wT3J5WTQxWDJvNWczM2EtclpFMXVXaUNlUjI5MVgyR293bi1QY1BRcEwyb3B5T3drd2d2YVBOMVVjZXl0M3B2YWlKLUhDMThfMnkyV04?oc=5",
+        "published": "2026-12-23T19:53:38Z"
+      },
+      {
+        "title": "Abbott Notifies 14.5 Million Individuals About July 2026 Data Breach",
+        "outlet": "The HIPAA Journal",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NdGlhakVlYnQwRk9HUUlkQTl0d19yNUNvT0xvUDZHd0hQX0ZUa2VweVhvWXpzNFlVOFlkT0w2SWZnMWlIcHdtZHUwVkRNa3hNb2dhSmZzY2xfRDJkSnUyZmRKYXVrNmFkclpxYlpzV3F5elhpTmRmWQ?oc=5",
+        "published": "2026-12-22T22:59:19Z"
       }
     ]
   },
