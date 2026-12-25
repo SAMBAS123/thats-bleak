@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25T03:19:41Z",
+  "as_of": "2026-12-25T11:00:13Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -83,10 +83,10 @@
     "hits_7d": 100,
     "latest": [
       {
-        "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
-        "outlet": "SecurityWeek",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGNkNE43MkxWMlRpRzJyX01HdUJVbHNocmRXTGdTamFsR19fbTVMX2RUTGg4NjdGS0I1aEdacnZZbVoxUjBRb3BMaGhWT1F5OXJUY0NJR19KLXl4SzRpVWtuLXFKTlZ0bXVoNEtrTDl0TGhtZ3RocFFDQmJyUWJ6MW9VeXltVS1SQ1FKWm1B0gGTAUFVX3lxTE9Zci03dFdmVkc1b2txRjUyZk5KdGtEdnA1MVdiYzlIMXhEYkNvVkRBNHBQZlpqa1M2eDhwR0ZSWk14NE9neGRJNGt2TkRmcTR4WmhoQW82YVVDVkNBejZtNUNaS2NxZUNPTGZCQlAzU3kxdXRXRXZIOE9jWXNfT2xRWGVESGp2cjhjSW1ZS05MTmdQOA?oc=5",
-        "published": "2026-12-22T12:26:58Z"
+        "title": "Data breach at telehealth company impacted 115,000 current and former Chicago students",
+        "outlet": "Chalkbeat",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbnhNQjFxdGd4WjVkakFjdFVsMW5mZ3JRbkpsNWVHSTlTNHJzUm9yWGQ3TzdpVW80R2RpRHN2X3puUXlZU0JRRDg4SFdXc2RFN21ZRDRIRG1OR2pUajV1NTNFNzRrZE9mZ2VEa3dTVWt4NDFDWGJpN1NBNUhIOEtTaTRNWlBrRll1V2lpQU55MXg5QXJLbGNkbkEzNHE4MFU?oc=5",
+        "published": "2026-12-23T00:20:00Z"
       },
       {
         "title": "Konami data breach may have exposed up to 2.24 million accounts dating back to 2003",
@@ -95,10 +95,16 @@
         "published": "2026-12-21T10:38:11Z"
       },
       {
-        "title": "Hong Kong pushing for a 48-hour data breach notification law",
-        "outlet": "Hogan Lovells Cadwalader",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzVxWDJOc3BKNktrQWZFSGVydVJweWdVODJMZEQ3OUpLcGNWRzdtY1RzWGRib0ZTc0RRZXpxU0NUV1paYzVWMUFLazRmSUhHdlRvb3JxT2MyLXRqUmVyeVJWTmVDWmZEZmpMTHgwRlFVZlhKRWFobWZQN0xLclA4dDBMQXJfQXRPMG84aVVwT2JzUVUwcEl2OXFsaw?oc=5",
-        "published": "2026-12-23T13:16:32Z"
+        "title": "Brookdale Senior Living implements security enhancements following data breach",
+        "outlet": "McKnight's Senior Living",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ1ZHSktLUjc1aW5tUnMwb1ZDV1hsZTVsbEJTeG1QZThVd09hZHp2dHBMZEd1aDg2X2tsMFJFR0I1OW10QTVxMWNNNG5aWWl0aDNmUFk1Tm1HYS1ZbXFvNUV3Z1d5TXdPSDRITUVmNnZ0Z1NPVXRXYWY2RTQ2aUNRN0ItNDFqTzZ4dUduT3BrRHhwTno0NlJ5VEZaVW1DREN1QXI1eUFqVUpTR0FhbENwV2NEbXFlVDd1SWE0TWxoTQ?oc=5",
+        "published": "2026-12-23T03:04:34Z"
+      },
+      {
+        "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+        "outlet": "SecurityWeek",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR21LSEd2QVc1NUF0RmtrSjdmT1hjMTF6ejdjbU5reEI3cWhwTmQ4enBUT0Y5WXVaSk1IZWd6UXJLcWpDaWRicTBQMkdvdEVzNXFXaEhweThzR2JrZFZEZGE1UXk2b1ZLc2VrazFKTXZnSEMtQ3l1OURwak14MHJ6N1FwMUpCYzFxaDBuS1poSdIBlAFBVV95cUxNbGpDRTFBVWlCNVRZTlZBN3ZtTG1wNDl3Y3liVzgxQ0YzVW42UGhtb01ROEdac05BdlNJV2RsNllvb1l4LWV1eDk5MjRsZmNkLU4yTWxzQ2VvT0kwOFNWSHRvWnNqSGZPUS1WRWhtNVVRRVZnN25NcktPZlJvdHM1dWVIOVFpRlh4ZFdUQzZBSVVhOEFi?oc=5",
+        "published": "2026-12-23T09:15:10Z"
       },
       {
         "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
@@ -107,22 +113,16 @@
         "published": "2026-12-21T13:21:17Z"
       },
       {
-        "title": "Voya Faces Lawsuit Following Data Breach",
-        "outlet": "plansponsor",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82UkVqTU1mdWV1QzZnekIzZUIxekFSWWF6Wmh2WGpvc1AwaEdNQ3EzaXl2TTBBU3MzTDAxdmNyWFkycVJaelFqUzR5dEJWei1tWVg5UURaLVBaWDhxVEg1MFB0OGU1YTMtYU8zZFNfZDBQdHJsd1U5Ug?oc=5",
-        "published": "2026-12-23T15:32:08Z"
+        "title": "41,000 Nevadans affected by Nevada Health Link data breach",
+        "outlet": "The Nevada Independent",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS1JxX3ZJVGZNUGwtN3pFZzR5MVNEcHpEci1Ma05uREZqSnpLSklzcDBlbnJuTExmS3haeFdodFZ5YUV6ajJubkN4VE1zVGw2a0Y2enZiZnJiQ0hsNlNZbTNzVy04Vml3U3EwbEVCM1Vvejh6akVvZzJMdWJwODQyVDBhemJBa1ZzbGVNTXlqYVE1WFJ4OW5XRko3bGdyaHc?oc=5",
+        "published": "2026-12-18T17:29:55Z"
       },
       {
         "title": "Rethinking Data Breach Notification Laws: When the Data Is Already Out There, What Does Another Notification Accomplish?",
-        "outlet": "www.bakerdatacounsel.com",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVWdBS1Fsbk90Uk84aVVTZDNiU2pucmh1b3YyZUVkeG5LUXYwMVZHUG41QW9KR0dibzhIZ0poY2NlOXFtVkpadnJUd3BoZUlpdEw5dFFtZlo3QmFEc25uU0xZbURkU09rb2FRV1A4QVo5RnItZFdRMGdPdjRvZ3RMZkNWeURKYVByMFZDNDNVNDRhOFZkY3ZpRWlTNEQ3MEdJRW1jeGEzUVZTWk55YUpCZVpIbmxlaTlmNWdfdEhYQ0RXa2JZaXBMUlcxQ1NFVjFicEdqYmc3d29GVmhhdEZDMFVmSG5MLVdjZWttR2N3?oc=5",
-        "published": "2026-12-23T18:22:03Z"
-      },
-      {
-        "title": "Brookdale Senior Living implements security enhancements following data breach",
-        "outlet": "McKnight's Senior Living",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ1ZHSktLUjc1aW5tUnMwb1ZDV1hsZTVsbEJTeG1QZThVd09hZHp2dHBMZEd1aDg2X2tsMFJFR0I1OW10QTVxMWNNNG5aWWl0aDNmUFk1Tm1HYS1ZbXFvNUV3Z1d5TXdPSDRITUVmNnZ0Z1NPVXRXYWY2RTQ2aUNRN0ItNDFqTzZ4dUduT3BrRHhwTno0NlJ5VEZaVW1DREN1QXI1eUFqVUpTR0FhbENwV2NEbXFlVDd1SWE0TWxoTQ?oc=5",
-        "published": "2026-12-23T03:04:34Z"
+        "outlet": "JD Supra",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOanRKaWVIVlQxMTdfTFlDX0Q2YUdlZ2RsUWI3Nmo4MFZrcXJuQzIwYXk5SWVYUG9wT3J5WTQxWDJvNWczM2EtclpFMXVXaUNlUjI5MVgyR293bi1QY1BRcEwyb3B5T3drd2d2YVBOMVVjZXl0M3B2YWlKLUhDMThfMnkyV04?oc=5",
+        "published": "2026-12-23T19:53:38Z"
       },
       {
         "title": "Abbott Notifies 14.5 Million Individuals About July 2026 Data Breach",
