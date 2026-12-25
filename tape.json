@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25T11:00:13Z",
+  "as_of": "2026-12-25T17:54:34Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -95,28 +95,22 @@
         "published": "2026-12-21T10:38:11Z"
       },
       {
-        "title": "Brookdale Senior Living implements security enhancements following data breach",
-        "outlet": "McKnight's Senior Living",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ1ZHSktLUjc1aW5tUnMwb1ZDV1hsZTVsbEJTeG1QZThVd09hZHp2dHBMZEd1aDg2X2tsMFJFR0I1OW10QTVxMWNNNG5aWWl0aDNmUFk1Tm1HYS1ZbXFvNUV3Z1d5TXdPSDRITUVmNnZ0Z1NPVXRXYWY2RTQ2aUNRN0ItNDFqTzZ4dUduT3BrRHhwTno0NlJ5VEZaVW1DREN1QXI1eUFqVUpTR0FhbENwV2NEbXFlVDd1SWE0TWxoTQ?oc=5",
-        "published": "2026-12-23T03:04:34Z"
-      },
-      {
         "title": "Voya Financial Discloses Data Breach Impacting Thousands",
         "outlet": "SecurityWeek",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR21LSEd2QVc1NUF0RmtrSjdmT1hjMTF6ejdjbU5reEI3cWhwTmQ4enBUT0Y5WXVaSk1IZWd6UXJLcWpDaWRicTBQMkdvdEVzNXFXaEhweThzR2JrZFZEZGE1UXk2b1ZLc2VrazFKTXZnSEMtQ3l1OURwak14MHJ6N1FwMUpCYzFxaDBuS1poSdIBlAFBVV95cUxNbGpDRTFBVWlCNVRZTlZBN3ZtTG1wNDl3Y3liVzgxQ0YzVW42UGhtb01ROEdac05BdlNJV2RsNllvb1l4LWV1eDk5MjRsZmNkLU4yTWxzQ2VvT0kwOFNWSHRvWnNqSGZPUS1WRWhtNVVRRVZnN25NcktPZlJvdHM1dWVIOVFpRlh4ZFdUQzZBSVVhOEFi?oc=5",
         "published": "2026-12-23T09:15:10Z"
       },
       {
+        "title": "Brookdale Senior Living implements security enhancements following data breach",
+        "outlet": "McKnight's Senior Living",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ1ZHSktLUjc1aW5tUnMwb1ZDV1hsZTVsbEJTeG1QZThVd09hZHp2dHBMZEd1aDg2X2tsMFJFR0I1OW10QTVxMWNNNG5aWWl0aDNmUFk1Tm1HYS1ZbXFvNUV3Z1d5TXdPSDRITUVmNnZ0Z1NPVXRXYWY2RTQ2aUNRN0ItNDFqTzZ4dUduT3BrRHhwTno0NlJ5VEZaVW1DREN1QXI1eUFqVUpTR0FhbENwV2NEbXFlVDd1SWE0TWxoTQ?oc=5",
+        "published": "2026-12-23T03:04:34Z"
+      },
+      {
         "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
         "outlet": "The Record from Recorded Future News",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nTEZSQWlZOVBfTnd6WmI2REJVcjVmNHpfS0hxcjlVVUJIU3lOekFSMzh2QWdsQWRCdHhOb3BabkJOS2ZTMlU0X0haOTNMMk5IdkUtVmNrdUVPVjd5TG9YaGlpbkdXeWNMRWc?oc=5",
         "published": "2026-12-21T13:21:17Z"
-      },
-      {
-        "title": "41,000 Nevadans affected by Nevada Health Link data breach",
-        "outlet": "The Nevada Independent",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS1JxX3ZJVGZNUGwtN3pFZzR5MVNEcHpEci1Ma05uREZqSnpLSklzcDBlbnJuTExmS3haeFdodFZ5YUV6ajJubkN4VE1zVGw2a0Y2enZiZnJiQ0hsNlNZbTNzVy04Vml3U3EwbEVCM1Vvejh6akVvZzJMdWJwODQyVDBhemJBa1ZzbGVNTXlqYVE1WFJ4OW5XRko3bGdyaHc?oc=5",
-        "published": "2026-12-18T17:29:55Z"
       },
       {
         "title": "Rethinking Data Breach Notification Laws: When the Data Is Already Out There, What Does Another Notification Accomplish?",
@@ -129,6 +123,12 @@
         "outlet": "The HIPAA Journal",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NdGlhakVlYnQwRk9HUUlkQTl0d19yNUNvT0xvUDZHd0hQX0ZUa2VweVhvWXpzNFlVOFlkT0w2SWZnMWlIcHdtZHUwVkRNa3hNb2dhSmZzY2xfRDJkSnUyZmRKYXVrNmFkclpxYlpzV3F5elhpTmRmWQ?oc=5",
         "published": "2026-12-22T22:59:19Z"
+      },
+      {
+        "title": "Singapore healthcare data breach impacts 1.1 million people",
+        "outlet": "BleepingComputer",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWENSSnFJZUNCbENRS0lDRnNIdktvbjd2SDlCb1dyTFNxaTc1Q0hSQWZWZmx1SmZhbzNUaWV6RE5GeFI5TXZEZ0VQSGtSbHdQQ0dULW5BdG9DcC11QjFWQV91YWZaWERCNHRLa1EzbFZFMlBzUnh5M1FzZnVodmFobUVrMDNuSTNfcEpMMm5FanZPTVY0TGxQOVJFZEZucFBOT3k4TWtHNFB4QQ?oc=5",
+        "published": "2026-12-24T20:35:45Z"
       }
     ]
   },
