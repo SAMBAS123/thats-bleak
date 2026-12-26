@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25T23:09:48Z",
+  "as_of": "2026-12-26T03:18:06Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -83,40 +83,22 @@
     "hits_7d": 100,
     "latest": [
       {
-        "title": "Data breach at telehealth company impacted 115,000 current and former Chicago students",
-        "outlet": "Chalkbeat",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbnhNQjFxdGd4WjVkakFjdFVsMW5mZ3JRbkpsNWVHSTlTNHJzUm9yWGQ3TzdpVW80R2RpRHN2X3puUXlZU0JRRDg4SFdXc2RFN21ZRDRIRG1OR2pUajV1NTNFNzRrZE9mZ2VEa3dTVWt4NDFDWGJpN1NBNUhIOEtTaTRNWlBrRll1V2lpQU55MXg5QXJLbGNkbkEzNHE4MFU?oc=5",
-        "published": "2026-12-23T00:20:00Z"
-      },
-      {
         "title": "Konami data breach may have exposed up to 2.24 million accounts dating back to 2003",
         "outlet": "Help Net Security",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdzV5SDc1LUhFSkhEXzBTOGdnaEhzSXFxbHoyOUxKSDhCdi16Y1dXcl91MmZmWXNNMXI4WjV3SG83WTZmT0s0ZzNVVWFGT19oR19uVGhLRU5vaUZJMUJQcGJFcDJacEZSSzN0NXhzQnFQT2NpY3YwUWhKelRWVmZmQW00RDJrU0RnbWtqcw?oc=5",
         "published": "2026-12-21T10:38:11Z"
       },
       {
-        "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+        "title": "British Tax Agency Data Breach Impacts 8.5 Million",
         "outlet": "SecurityWeek",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR21LSEd2QVc1NUF0RmtrSjdmT1hjMTF6ejdjbU5reEI3cWhwTmQ4enBUT0Y5WXVaSk1IZWd6UXJLcWpDaWRicTBQMkdvdEVzNXFXaEhweThzR2JrZFZEZGE1UXk2b1ZLc2VrazFKTXZnSEMtQ3l1OURwak14MHJ6N1FwMUpCYzFxaDBuS1poSdIBlAFBVV95cUxNbGpDRTFBVWlCNVRZTlZBN3ZtTG1wNDl3Y3liVzgxQ0YzVW42UGhtb01ROEdac05BdlNJV2RsNllvb1l4LWV1eDk5MjRsZmNkLU4yTWxzQ2VvT0kwOFNWSHRvWnNqSGZPUS1WRWhtNVVRRVZnN25NcktPZlJvdHM1dWVIOVFpRlh4ZFdUQzZBSVVhOEFi?oc=5",
-        "published": "2026-12-23T09:15:10Z"
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNlBDTzlPOVVSb1NqeHZ2TlNMQkhMV1R0TXJuY2RCZUlUbmlUZDJsYTFqNmNzeVdFTHpvSGg0SWZGUjRVU3Y4bkVDRklWWU9zT3VsWWJScnhESEdsR29PekxSNWN6Vkc1cTYyby1qU0hwb2RmekZ5WFpuWXEtNWNWWmstQ0M5WmPSAYwBQVVfeXFMUDRNazJBYVZiNFdpZkdBWGRFV25hQ3BGRXVwSmZHWnllVkZac3A0RnM5S2ZJWDZzRFBMalJwcGI2ZnhMczBBQW5rUE9EWU0yQ1hneHVqclJXXzhiU05PMlZBOHRGUURUS3FNTExRcDRkTl9UWUNOTmtyZFFuMGZHR1lDNUVBZHQtVHE3SmQ?oc=5",
+        "published": "2026-12-21T10:40:10Z"
       },
       {
         "title": "Brookdale Senior Living implements security enhancements following data breach",
         "outlet": "McKnight's Senior Living",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ1ZHSktLUjc1aW5tUnMwb1ZDV1hsZTVsbEJTeG1QZThVd09hZHp2dHBMZEd1aDg2X2tsMFJFR0I1OW10QTVxMWNNNG5aWWl0aDNmUFk1Tm1HYS1ZbXFvNUV3Z1d5TXdPSDRITUVmNnZ0Z1NPVXRXYWY2RTQ2aUNRN0ItNDFqTzZ4dUduT3BrRHhwTno0NlJ5VEZaVW1DREN1QXI1eUFqVUpTR0FhbENwV2NEbXFlVDd1SWE0TWxoTQ?oc=5",
         "published": "2026-12-23T03:04:34Z"
-      },
-      {
-        "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
-        "outlet": "The Record from Recorded Future News",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nTEZSQWlZOVBfTnd6WmI2REJVcjVmNHpfS0hxcjlVVUJIU3lOekFSMzh2QWdsQWRCdHhOb3BabkJOS2ZTMlU0X0haOTNMMk5IdkUtVmNrdUVPVjd5TG9YaGlpbkdXeWNMRWc?oc=5",
-        "published": "2026-12-21T13:21:17Z"
-      },
-      {
-        "title": "Rethinking Data Breach Notification Laws: When the Data Is Already Out There, What Does Another Notification Accomplish?",
-        "outlet": "JD Supra",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOanRKaWVIVlQxMTdfTFlDX0Q2YUdlZ2RsUWI3Nmo4MFZrcXJuQzIwYXk5SWVYUG9wT3J5WTQxWDJvNWczM2EtclpFMXVXaUNlUjI5MVgyR293bi1QY1BRcEwyb3B5T3drd2d2YVBOMVVjZXl0M3B2YWlKLUhDMThfMnkyV04?oc=5",
-        "published": "2026-12-23T19:53:38Z"
       },
       {
         "title": "Abbott Notifies 14.5 Million Individuals About July 2026 Data Breach",
@@ -129,6 +111,24 @@
         "outlet": "BleepingComputer",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWENSSnFJZUNCbENRS0lDRnNIdktvbjd2SDlCb1dyTFNxaTc1Q0hSQWZWZmx1SmZhbzNUaWV6RE5GeFI5TXZEZ0VQSGtSbHdQQ0dULW5BdG9DcC11QjFWQV91YWZaWERCNHRLa1EzbFZFMlBzUnh5M1FzZnVodmFobUVrMDNuSTNfcEpMMm5FanZPTVY0TGxQOVJFZEZucFBOT3k4TWtHNFB4QQ?oc=5",
         "published": "2026-12-24T20:35:45Z"
+      },
+      {
+        "title": "Erie Insurance Discloses Data Breach, Shuts Down Online and App Services",
+        "outlet": "Insurance Journal",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JYmpGT2w2VWdRZTNWWVU3eE5jcG5fNkFwQkhrLTZpZWE4Q2dUZXNYbVhtUjFKVUpIa3MwNmYtbzNRc0tSSDM2eHJrUXBYeEFyMzVwNXNrNnQ1WDNPUHViT3M5ZFBGaWlRcmRJUVdmcHF4LWJuaG9r?oc=5",
+        "published": "2026-12-22T15:28:48Z"
+      },
+      {
+        "title": "Yazio Data Breach Impacts 26.5 Million Users",
+        "outlet": "Security Affairs",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQelBLbjlFWXVMcExWMHRQZ0RVbVM1aWt2d1c2YU1EYWRTS2l5X1paMndCcE1oUWhBZGptSmxtYlpEblRJdmVvY3VNY0kzX0tfVlNkWUl5aUZTNlJZeTN5RF9zUFFSVzNsZkE1WWpaeG0wNEhKTWgwamhoRHA1dEdUWkhNNXlBT3R5VzZjZnI2Y3pzLTJUNkhhWjVzU3jSAaIBQVVfeXFMTWo3TVM0d3lHWmVRUzB4amlvYnVaa3dkclNhYkxLSFVDTXV4Z2dPZ09OYnE4OU9pajlocUJDcU9YZkYyVXFPUGZBa1YwM2ZxNHZpWV8xV2ZiUmdLT0RXaVptNm5MaFdiaHM4TTk1RWpESWo5SS13NjQwanQ2cVlsaW4zN2VwY0NpSzYzLVdKWFZoczVWdnZsTjc3d21ub3BHcm9n?oc=5",
+        "published": "2026-12-22T21:49:07Z"
+      },
+      {
+        "title": "Lexington computer network data breach forwarded to FBI for potential investigation",
+        "outlet": "WKYT",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNnBOVVVWSWZmcTdSR3RjYlEtOWZ6ejJkZWlVTGlnUUhlQ1pOTFBLOHVZb0dUdWd6Q2l2Z0FGbU12bWlLUVZKd05makNzNHVIR2x3NGlHNUpHOS13WlN0X1AyUzdhdm5yd3NKTkR6RmlWUmZGS0VTV283YUJvLTNVSzNWZUNpSWpHM0NpR0ZVd1ZtZzV5QVZqTjlnVlhIb0tLaVFveDZ3YXF2ZHEtVVHSAcIBQVVfeXFMTmNGQkVwaTRXQWhUTFg0U1ZKOFU0ZUJ5T3VPYk83akVKdDlHYjJJWVd6Zko1U2U2MEZpczhSTGhuLXBMNW1yckVRT0xhSF9oWDA5cktXNlh2WW9pWnhmTDVRUWlHNTVYZ3JaU3lqbjdUbjdLRzkyOW9oNXZpQm9RcFRKNW5XNUVTVUU4OEJzanhZb3ZBUnVhR2h4RS1BQS1WVXpSYVFpRlF3VnZrbWEtTHh4bkdWYjZvclpHai1JZmNBWGc?oc=5",
+        "published": "2026-12-23T20:59:00Z"
       }
     ]
   },
