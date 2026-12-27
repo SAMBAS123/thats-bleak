@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-27T06:25:13Z",
+  "as_of": "2026-12-27T13:53:34Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -8,7 +8,7 @@
     "breaches_2026": 105,
     "pwn_2026": 585394147,
     "added_2026": 130,
-    "added_7d": 3,
+    "added_7d": 2,
     "added_30d": 10,
     "latest": [
       {
@@ -113,22 +113,22 @@
         "published": "2026-12-24T20:35:45Z"
       },
       {
-        "title": "Lexington computer network data breach forwarded to FBI for potential investigation",
-        "outlet": "WKYT",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNnBOVVVWSWZmcTdSR3RjYlEtOWZ6ejJkZWlVTGlnUUhlQ1pOTFBLOHVZb0dUdWd6Q2l2Z0FGbU12bWlLUVZKd05makNzNHVIR2x3NGlHNUpHOS13WlN0X1AyUzdhdm5yd3NKTkR6RmlWUmZGS0VTV283YUJvLTNVSzNWZUNpSWpHM0NpR0ZVd1ZtZzV5QVZqTjlnVlhIb0tLaVFveDZ3YXF2ZHEtVVHSAcIBQVVfeXFMTmNGQkVwaTRXQWhUTFg0U1ZKOFU0ZUJ5T3VPYk83akVKdDlHYjJJWVd6Zko1U2U2MEZpczhSTGhuLXBMNW1yckVRT0xhSF9oWDA5cktXNlh2WW9pWnhmTDVRUWlHNTVYZ3JaU3lqbjdUbjdLRzkyOW9oNXZpQm9RcFRKNW5XNUVTVUU4OEJzanhZb3ZBUnVhR2h4RS1BQS1WVXpSYVFpRlF3VnZrbWEtTHh4bkdWYjZvclpHai1JZmNBWGc?oc=5",
-        "published": "2026-12-23T20:59:00Z"
-      },
-      {
         "title": "Erie Insurance Discloses Data Breach, Shuts Down Online and App Services",
         "outlet": "Insurance Journal",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JYmpGT2w2VWdRZTNWWVU3eE5jcG5fNkFwQkhrLTZpZWE4Q2dUZXNYbVhtUjFKVUpIa3MwNmYtbzNRc0tSSDM2eHJrUXBYeEFyMzVwNXNrNnQ1WDNPUHViT3M5ZFBGaWlRcmRJUVdmcHF4LWJuaG9r?oc=5",
         "published": "2026-12-22T15:28:48Z"
       },
       {
-        "title": "Yazio Data Breach Impacts 26.5 Million Users",
-        "outlet": "Security Affairs",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQelBLbjlFWXVMcExWMHRQZ0RVbVM1aWt2d1c2YU1EYWRTS2l5X1paMndCcE1oUWhBZGptSmxtYlpEblRJdmVvY3VNY0kzX0tfVlNkWUl5aUZTNlJZeTN5RF9zUFFSVzNsZkE1WWpaeG0wNEhKTWgwamhoRHA1dEdUWkhNNXlBT3R5VzZjZnI2Y3pzLTJUNkhhWjVzU3jSAaIBQVVfeXFMTWo3TVM0d3lHWmVRUzB4amlvYnVaa3dkclNhYkxLSFVDTXV4Z2dPZ09OYnE4OU9pajlocUJDcU9YZkYyVXFPUGZBa1YwM2ZxNHZpWV8xV2ZiUmdLT0RXaVptNm5MaFdiaHM4TTk1RWpESWo5SS13NjQwanQ2cVlsaW4zN2VwY0NpSzYzLVdKWFZoczVWdnZsTjc3d21ub3BHcm9n?oc=5",
-        "published": "2026-12-22T21:49:07Z"
+        "title": "Lexington computer network data breach forwarded to FBI for potential investigation",
+        "outlet": "WKYT",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNnBOVVVWSWZmcTdSR3RjYlEtOWZ6ejJkZWlVTGlnUUhlQ1pOTFBLOHVZb0dUdWd6Q2l2Z0FGbU12bWlLUVZKd05makNzNHVIR2x3NGlHNUpHOS13WlN0X1AyUzdhdm5yd3NKTkR6RmlWUmZGS0VTV283YUJvLTNVSzNWZUNpSWpHM0NpR0ZVd1ZtZzV5QVZqTjlnVlhIb0tLaVFveDZ3YXF2ZHEtVVHSAcIBQVVfeXFMTmNGQkVwaTRXQWhUTFg0U1ZKOFU0ZUJ5T3VPYk83akVKdDlHYjJJWVd6Zko1U2U2MEZpczhSTGhuLXBMNW1yckVRT0xhSF9oWDA5cktXNlh2WW9pWnhmTDVRUWlHNTVYZ3JaU3lqbjdUbjdLRzkyOW9oNXZpQm9RcFRKNW5XNUVTVUU4OEJzanhZb3ZBUnVhR2h4RS1BQS1WVXpSYVFpRlF3VnZrbWEtTHh4bkdWYjZvclpHai1JZmNBWGc?oc=5",
+        "published": "2026-12-23T20:59:00Z"
+      },
+      {
+        "title": "Before Orlando Health cyberattack, extortion group executed data breach, lawsuit says",
+        "outlet": "WKMG",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZG9GMF9PUU04T3ZYVHJ1ZGQxRjh6cXNVVHh5dHNGLWNRbThJWGxPdkRBZGZoeXEwN2lyTUdZWVVOcGc0Vm9Pbk0yZGlMZnB5ZjFFWV82SmRCejk4b2FwTVFaYURWV2hPMVRBVHB3Mjlibk81OG5jUHkyZjl1RjBPVUZDUUNwT0hjenRobi1ZSWlMaEhld0h3S05rcF83X1E2SVJUV2ZaSzV0OC16MVcwWFIwOWk2YzFDamFfR0w3cmtQTFhlaHJMY0lkS2RodDNP?oc=5",
+        "published": "2026-12-24T19:00:43Z"
       }
     ]
   },
