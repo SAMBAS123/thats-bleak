@@ -1,16 +1,32 @@
 {
-  "as_of": "2026-12-28T12:19:17Z",
+  "as_of": "2026-12-28T22:55:08Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
     "api": "https://haveibeenpwned.com/api/v3/breaches",
-    "catalog_total": 1065,
-    "breaches_2026": 105,
-    "pwn_2026": 585394147,
-    "added_2026": 130,
-    "added_7d": 2,
-    "added_30d": 10,
+    "catalog_total": 1067,
+    "breaches_2026": 107,
+    "pwn_2026": 585779121,
+    "added_2026": 132,
+    "added_7d": 4,
+    "added_30d": 12,
     "latest": [
+      {
+        "name": "LeakedCx",
+        "title": "Leaked.cx",
+        "added": "2026-12-28T14:36:58Z",
+        "breach_date": "2026-12-27",
+        "pwn_count": 327296,
+        "url": "https://haveibeenpwned.com/PwnedWebsites#LeakedCx"
+      },
+      {
+        "name": "MR",
+        "title": "Mouvement Réformateur",
+        "added": "2026-12-28T12:28:49Z",
+        "breach_date": "2026-12-25",
+        "pwn_count": 57678,
+        "url": "https://haveibeenpwned.com/PwnedWebsites#MR"
+      },
       {
         "name": "CCIJP",
         "title": "CCIJP",
@@ -58,22 +74,6 @@
         "breach_date": "2026-10-22",
         "pwn_count": 273905108,
         "url": "https://haveibeenpwned.com/PwnedWebsites#DoorDash2026"
-      },
-      {
-        "name": "LifeStance",
-        "title": "LifeStance",
-        "added": "2026-12-02T20:04:17Z",
-        "breach_date": "2026-12-01",
-        "pwn_count": 1683676,
-        "url": "https://haveibeenpwned.com/PwnedWebsites#LifeStance"
-      },
-      {
-        "name": "BreachForums2026",
-        "title": "BreachForums (2026)",
-        "added": "2026-12-02T06:50:23Z",
-        "breach_date": "2026-12-01",
-        "pwn_count": 711462,
-        "url": "https://haveibeenpwned.com/PwnedWebsites#BreachForums2026"
       }
     ]
   },
@@ -101,16 +101,16 @@
         "published": "2026-12-22T08:00:00Z"
       },
       {
+        "title": "Yale New Haven Health to pay $7M to settle multistate data breach investigation",
+        "outlet": "Hartford Business Journal",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOclVIdVlZWG1Dc21IWExVazZwWUhPX1ZYRmx1bmVndEZNc2FSZXFQRHlaMjVaODdJZ053akdzbjVfYjB3Zi13UXo4bklZR2VBdWJCRHlCczRfNkNqRnhZOFdwdFdHQzJ0ZjBweTV2OGg0d1NRR1lfWUlTcHpXb3g3YzZaMWdQY0pSM3o2RXctdUVKT3FldkZWOG1FY1FDczNIS3pKWE8xS3QtVDFfemFDVWw5VzJpb3M?oc=5",
+        "published": "2026-12-28T18:25:14Z"
+      },
+      {
         "title": "Before Orlando Health cyberattack, extortion group executed data breach, lawsuit says",
         "outlet": "WKMG",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZG9GMF9PUU04T3ZYVHJ1ZGQxRjh6cXNVVHh5dHNGLWNRbThJWGxPdkRBZGZoeXEwN2lyTUdZWVVOcGc0Vm9Pbk0yZGlMZnB5ZjFFWV82SmRCejk4b2FwTVFaYURWV2hPMVRBVHB3Mjlibk81OG5jUHkyZjl1RjBPVUZDUUNwT0hjenRobi1ZSWlMaEhld0h3S05rcF83X1E2SVJUV2ZaSzV0OC16MVcwWFIwOWk2YzFDamFfR0w3cmtQTFhlaHJMY0lkS2RodDNP?oc=5",
         "published": "2026-12-24T19:00:43Z"
-      },
-      {
-        "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
-        "outlet": "The Record from Recorded Future News",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nTEZSQWlZOVBfTnd6WmI2REJVcjVmNHpfS0hxcjlVVUJIU3lOekFSMzh2QWdsQWRCdHhOb3BabkJOS2ZTMlU0X0haOTNMMk5IdkUtVmNrdUVPVjd5TG9YaGlpbkdXeWNMRWc?oc=5",
-        "published": "2026-12-21T13:21:17Z"
       },
       {
         "title": "Erie Insurance Discloses Data Breach, Shuts Down Online and App Services",
