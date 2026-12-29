@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29T13:53:38Z",
+  "as_of": "2026-12-29T21:29:10Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -83,10 +83,10 @@
     "hits_7d": 100,
     "latest": [
       {
-        "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-        "outlet": "SecurityWeek",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQU5VVXhGMTJveENhZHZxeWQ1dXpNQkxaLWRoREMzakRoRlNtZkx1UmR4WnVhaFFyWTdxcUhUN3hsVjBYQk9LNnoybktUUU8yc1hFX0J3a3ZsLXZxb0xsSkpyTzk1eXB0aWRqdlppVmZzZEkyVnkyZmtRdlRqTTlSQmtFRkJiWC12amU4d0hxVkZnYWVTR1gxemJ3SUzSAaIBQVVfeXFMUHhLX3B2LVFKLVRWdmlTLW5IbVdJNkl6c3VqWmstRV9zXzVHRVhKTUxPUHpiNHpQSHN5TEJ6ZmlWRWZjXzRzRDJyTndYY0tneUJ3OWVxOUp5b2RMdDNNTlNlTTVHaUlDSWstWkRXMlU5V2RUbXBvbmNXb2UxWDZFMUZFMmItOUNTVFl3MkNGWlFMdjNhMHhnSXV0czhpajVZdDJn?oc=5",
-        "published": "2026-12-28T05:41:08Z"
+        "title": "Florida wildlife agency confirms recent data breach",
+        "outlet": "Tallahassee Democrat",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWczZWJkSlJIQXBwaTd1MEdNXzlfYkN6aGVKVUtWdmdFM2pIVW5FM2FfRFh2TUtvWmowWlo4YWhzSHhLaDlYSlBWY25CQUtKc2NVSXpza3VZVEdjMGFGZk82dWhZRGZJN3pudjNzSzFYSU9DLXRGN0g2bVExa1Y4SlZFYzJJTkV1cElxY1FzUGNWWWJESVhpN3Jsb1YybjdkRW53czJrZk90Vk1mVlEyb0ViV2ZmRVJrNEktRA?oc=5",
+        "published": "2026-12-29T00:22:00Z"
       },
       {
         "title": "Brookdale Senior Living implements security enhancements following data breach",
@@ -95,10 +95,10 @@
         "published": "2026-12-23T03:04:34Z"
       },
       {
-        "title": "Florida wildlife agency confirms recent data breach",
-        "outlet": "Tallahassee Democrat",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWczZWJkSlJIQXBwaTd1MEdNXzlfYkN6aGVKVUtWdmdFM2pIVW5FM2FfRFh2TUtvWmowWlo4YWhzSHhLaDlYSlBWY25CQUtKc2NVSXpza3VZVEdjMGFGZk82dWhZRGZJN3pudjNzSzFYSU9DLXRGN0g2bVExa1Y4SlZFYzJJTkV1cElxY1FzUGNWWWJESVhpN3Jsb1YybjdkRW53czJrZk90Vk1mVlEyb0ViV2ZmRVJrNEktRA?oc=5",
-        "published": "2026-12-29T00:22:00Z"
+        "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+        "outlet": "SecurityWeek",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR21LSEd2QVc1NUF0RmtrSjdmT1hjMTF6ejdjbU5reEI3cWhwTmQ4enBUT0Y5WXVaSk1IZWd6UXJLcWpDaWRicTBQMkdvdEVzNXFXaEhweThzR2JrZFZEZGE1UXk2b1ZLc2VrazFKTXZnSEMtQ3l1OURwak14MHJ6N1FwMUpCYzFxaDBuS1poSdIBlAFBVV95cUxNbGpDRTFBVWlCNVRZTlZBN3ZtTG1wNDl3Y3liVzgxQ0YzVW42UGhtb01ROEdac05BdlNJV2RsNllvb1l4LWV1eDk5MjRsZmNkLU4yTWxzQ2VvT0kwOFNWSHRvWnNqSGZPUS1WRWhtNVVRRVZnN25NcktPZlJvdHM1dWVIOVFpRlh4ZFdUQzZBSVVhOEFi?oc=5",
+        "published": "2026-12-23T09:15:10Z"
       },
       {
         "title": "Lexington computer network data breach forwarded to FBI for potential investigation",
@@ -113,22 +113,22 @@
         "published": "2026-12-28T18:25:14Z"
       },
       {
-        "title": "Erie Insurance Discloses Data Breach, Shuts Down Online and App Services",
-        "outlet": "Insurance Journal",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JYmpGT2w2VWdRZTNWWVU3eE5jcG5fNkFwQkhrLTZpZWE4Q2dUZXNYbVhtUjFKVUpIa3MwNmYtbzNRc0tSSDM2eHJrUXBYeEFyMzVwNXNrNnQ1WDNPUHViT3M5ZFBGaWlRcmRJUVdmcHF4LWJuaG9r?oc=5",
-        "published": "2026-12-22T15:28:48Z"
-      },
-      {
-        "title": "Vail Resorts probes data breach with possible impact on New England staff and guests",
-        "outlet": "WGME",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOG1lMW5yRTJGTGtnZGxkRVVIZGpGV09PLXlfMElnTVFOS1ZmZFlTQjNrZmJPNmc5MU1fclJQUi1iZnpkV0VxS1Q0RDctV0lCU3pOUDRsMWlubHdsc0dIZmNVRHJMVlkxM2ExWFFlTkRpd09kSlZ2V3ZwY1FraGlaZ0lHR3NzTmpHZkJQWVVMTXE5MzdBcVRpNXhXZ2JsZ1hNcVYyWUdhVm5INklHVlpnUWRB?oc=5",
-        "published": "2026-12-29T00:47:22Z"
+        "title": "Yale New Haven Health to pay $7 million in data breach settlement",
+        "outlet": "WFSB",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNVZtM3k3cS00REtvWGMxRlZpdk9tQzBxWGJ4TVlBT0VIZWhadlU1LWdxN3U5NHFZeEVoTVlrTHo5T3Y3OFQ3bk95ajVSV1QwbFJ0aGg2MGJZcnBOTUJ2SkFndXhqMTkxZlNnXzVwcUh3VWtxZXlLYmotWTFfTVUyVXc1cXlDYmJuTlBzbWxpVUVPeTFVNmfSAaoBQVVfeXFMT2VHT0NhRmlpaDd5VVJJeGpxLThBRTdyVEpYTGo3cTc2R3dHc3lYdFU3YWYydVNZeldqci01YUpNV2M3ZHVJVjU2SzJTMDNCV2Y3Zzc4bjZQQy16WENIWmUzbld5SDk3UEE2eUFKSWlMbTVyUF9DNFNlUFhHS3RnaVU1RllfSERubkhGbGs3cWhIZmpjZVN1QjNabElyRE1mYW1INDA2Yi1oQ2c?oc=5",
+        "published": "2026-12-28T16:53:00Z"
       },
       {
         "title": "State Confirms Data Breach, Public and Employees Affected",
         "outlet": "SweetwaterNOW",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMk8tYUhzTUdaaVkyeWFvNHRKSVpCZ0k0ZEJ6LTdtbnpjbnRNQWpZNDMxWUMxbGYxVXd5RGRGSlNWM1NxS3VDejduSUVpYVBBbDE2Y1lOSUs3bG9jdnFCQVY5U1J4Ykl0MzlOQWJQcFliUDJuUHdfekY0Qjc0RnUwVFdKenBPR1JtMkhaSm1XRXg?oc=5",
         "published": "2026-12-28T22:22:47Z"
+      },
+      {
+        "title": "Before Orlando Health cyberattack, extortion group executed data breach, lawsuit says",
+        "outlet": "WKMG",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZG9GMF9PUU04T3ZYVHJ1ZGQxRjh6cXNVVHh5dHNGLWNRbThJWGxPdkRBZGZoeXEwN2lyTUdZWVVOcGc0Vm9Pbk0yZGlMZnB5ZjFFWV82SmRCejk4b2FwTVFaYURWV2hPMVRBVHB3Mjlibk81OG5jUHkyZjl1RjBPVUZDUUNwT0hjenRobi1ZSWlMaEhld0h3S05rcF83X1E2SVJUV2ZaSzV0OC16MVcwWFIwOWk2YzFDamFfR0w3cmtQTFhlaHJMY0lkS2RodDNP?oc=5",
+        "published": "2026-12-24T19:00:43Z"
       }
     ]
   },
