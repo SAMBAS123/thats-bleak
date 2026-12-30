@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30T02:09:08Z",
+  "as_of": "2026-12-30T09:48:33Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -89,28 +89,22 @@
         "published": "2026-12-29T00:22:00Z"
       },
       {
-        "title": "Brookdale Senior Living implements security enhancements following data breach",
-        "outlet": "McKnight's Senior Living",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ1ZHSktLUjc1aW5tUnMwb1ZDV1hsZTVsbEJTeG1QZThVd09hZHp2dHBMZEd1aDg2X2tsMFJFR0I1OW10QTVxMWNNNG5aWWl0aDNmUFk1Tm1HYS1ZbXFvNUV3Z1d5TXdPSDRITUVmNnZ0Z1NPVXRXYWY2RTQ2aUNRN0ItNDFqTzZ4dUduT3BrRHhwTno0NlJ5VEZaVW1DREN1QXI1eUFqVUpTR0FhbENwV2NEbXFlVDd1SWE0TWxoTQ?oc=5",
-        "published": "2026-12-23T03:04:34Z"
-      },
-      {
-        "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+        "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
         "outlet": "SecurityWeek",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR21LSEd2QVc1NUF0RmtrSjdmT1hjMTF6ejdjbU5reEI3cWhwTmQ4enBUT0Y5WXVaSk1IZWd6UXJLcWpDaWRicTBQMkdvdEVzNXFXaEhweThzR2JrZFZEZGE1UXk2b1ZLc2VrazFKTXZnSEMtQ3l1OURwak14MHJ6N1FwMUpCYzFxaDBuS1poSdIBlAFBVV95cUxNbGpDRTFBVWlCNVRZTlZBN3ZtTG1wNDl3Y3liVzgxQ0YzVW42UGhtb01ROEdac05BdlNJV2RsNllvb1l4LWV1eDk5MjRsZmNkLU4yTWxzQ2VvT0kwOFNWSHRvWnNqSGZPUS1WRWhtNVVRRVZnN25NcktPZlJvdHM1dWVIOVFpRlh4ZFdUQzZBSVVhOEFi?oc=5",
-        "published": "2026-12-23T09:15:10Z"
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUXhPZFU3YWVCV3NkQklIdXVvQ2c2SnhwaTNBa2Y4QVdYMGdzRU9MakgtSDRJaTVXT3ZCd1RXM0dXQl9RMXh2MWxHekViYmx2amxoSTdlUXdTX01XLWJ5ZWVTclpoLUFYanFMVjdzR3ZoVWZBSnE5S0FQQXhJQW1GSmgzazJ4eW_SAYwBQVVfeXFMUGRhSFlSMFJZdE5vSnFYdVZlbk4teTVBZmxlc3Rha21NUk1EbW9INnVPdUw4RDdWR2pZcy1DVjFfaG9YMUJDblh1TGxHVEtwd1R3Z3o4bFoxejU1WGhZWUdkVklMc3VOXzBYR3ZLMUczb1hoYmxuVmRLZ0N3RDRqbDE3UkNteWpLXzVyT2s?oc=5",
+        "published": "2026-12-30T07:23:20Z"
       },
       {
-        "title": "Lexington computer network data breach forwarded to FBI for potential investigation",
-        "outlet": "WKYT",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNnBOVVVWSWZmcTdSR3RjYlEtOWZ6ejJkZWlVTGlnUUhlQ1pOTFBLOHVZb0dUdWd6Q2l2Z0FGbU12bWlLUVZKd05makNzNHVIR2x3NGlHNUpHOS13WlN0X1AyUzdhdm5yd3NKTkR6RmlWUmZGS0VTV283YUJvLTNVSzNWZUNpSWpHM0NpR0ZVd1ZtZzV5QVZqTjlnVlhIb0tLaVFveDZ3YXF2ZHEtVVHSAcIBQVVfeXFMTmNGQkVwaTRXQWhUTFg0U1ZKOFU0ZUJ5T3VPYk83akVKdDlHYjJJWVd6Zko1U2U2MEZpczhSTGhuLXBMNW1yckVRT0xhSF9oWDA5cktXNlh2WW9pWnhmTDVRUWlHNTVYZ3JaU3lqbjdUbjdLRzkyOW9oNXZpQm9RcFRKNW5XNUVTVUU4OEJzanhZb3ZBUnVhR2h4RS1BQS1WVXpSYVFpRlF3VnZrbWEtTHh4bkdWYjZvclpHai1JZmNBWGc?oc=5",
-        "published": "2026-12-23T20:59:00Z"
+        "title": "OhioHealth Data Breach Affects 3 Million Individuals",
+        "outlet": "The HIPAA Journal",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BTjFpVExwWVpYN1pTQkJpVTA4Nk41STc2eEFLNjN5WUh2ZlRNNU5uRVZaZnA3ZnIwNVpScFA1T2gtclduaTdMc0Y1czFFZUp1S3pOcnVCR041cFJma1ZCMktR?oc=5",
+        "published": "2026-12-29T17:06:05Z"
       },
       {
-        "title": "Yale New Haven Health to pay $7M to settle multistate data breach investigation",
-        "outlet": "Hartford Business Journal",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOclVIdVlZWG1Dc21IWExVazZwWUhPX1ZYRmx1bmVndEZNc2FSZXFQRHlaMjVaODdJZ053akdzbjVfYjB3Zi13UXo4bklZR2VBdWJCRHlCczRfNkNqRnhZOFdwdFdHQzJ0ZjBweTV2OGg0d1NRR1lfWUlTcHpXb3g3YzZaMWdQY0pSM3o2RXctdUVKT3FldkZWOG1FY1FDczNIS3pKWE8xS3QtVDFfemFDVWw5VzJpb3M?oc=5",
-        "published": "2026-12-28T18:25:14Z"
+        "title": "How to Detect a Vendor Breach Before Your Vendor Tells You​​ ​",
+        "outlet": "Recorded Future",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Kc3Z5VHBtWmY1OE5mSzFNWl9ZQVFkLUNvQ2JZSFMwYVphWjNMNlZSb3N2cm5IcWtITXlIUnNucVpyT2thTlVKVjN2QldpcWFUbTVEUm84QlpHMy0zeU5Ra1dkeUwwNHdN?oc=5",
+        "published": "2026-12-29T20:39:07Z"
       },
       {
         "title": "Yale New Haven Health to pay $7 million in data breach settlement",
@@ -119,16 +113,22 @@
         "published": "2026-12-28T16:53:00Z"
       },
       {
-        "title": "State Confirms Data Breach, Public and Employees Affected",
-        "outlet": "SweetwaterNOW",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMk8tYUhzTUdaaVkyeWFvNHRKSVpCZ0k0ZEJ6LTdtbnpjbnRNQWpZNDMxWUMxbGYxVXd5RGRGSlNWM1NxS3VDejduSUVpYVBBbDE2Y1lOSUs3bG9jdnFCQVY5U1J4Ykl0MzlOQWJQcFliUDJuUHdfekY0Qjc0RnUwVFdKenBPR1JtMkhaSm1XRXg?oc=5",
-        "published": "2026-12-28T22:22:47Z"
+        "title": "Lexington computer network data breach forwarded to FBI for potential investigation",
+        "outlet": "WKYT",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNnBOVVVWSWZmcTdSR3RjYlEtOWZ6ejJkZWlVTGlnUUhlQ1pOTFBLOHVZb0dUdWd6Q2l2Z0FGbU12bWlLUVZKd05makNzNHVIR2x3NGlHNUpHOS13WlN0X1AyUzdhdm5yd3NKTkR6RmlWUmZGS0VTV283YUJvLTNVSzNWZUNpSWpHM0NpR0ZVd1ZtZzV5QVZqTjlnVlhIb0tLaVFveDZ3YXF2ZHEtVVHSAcIBQVVfeXFMTmNGQkVwaTRXQWhUTFg0U1ZKOFU0ZUJ5T3VPYk83akVKdDlHYjJJWVd6Zko1U2U2MEZpczhSTGhuLXBMNW1yckVRT0xhSF9oWDA5cktXNlh2WW9pWnhmTDVRUWlHNTVYZ3JaU3lqbjdUbjdLRzkyOW9oNXZpQm9RcFRKNW5XNUVTVUU4OEJzanhZb3ZBUnVhR2h4RS1BQS1WVXpSYVFpRlF3VnZrbWEtTHh4bkdWYjZvclpHai1JZmNBWGc?oc=5",
+        "published": "2026-12-23T20:59:00Z"
       },
       {
-        "title": "Before Orlando Health cyberattack, extortion group executed data breach, lawsuit says",
-        "outlet": "WKMG",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZG9GMF9PUU04T3ZYVHJ1ZGQxRjh6cXNVVHh5dHNGLWNRbThJWGxPdkRBZGZoeXEwN2lyTUdZWVVOcGc0Vm9Pbk0yZGlMZnB5ZjFFWV82SmRCejk4b2FwTVFaYURWV2hPMVRBVHB3Mjlibk81OG5jUHkyZjl1RjBPVUZDUUNwT0hjenRobi1ZSWlMaEhld0h3S05rcF83X1E2SVJUV2ZaSzV0OC16MVcwWFIwOWk2YzFDamFfR0w3cmtQTFhlaHJMY0lkS2RodDNP?oc=5",
-        "published": "2026-12-24T19:00:43Z"
+        "title": "What is a Data Breach? Costs, Causes, and How to Respond",
+        "outlet": "ESET",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX2xVUVIxMGprZHV3UWU5MXhDT25JNlNKZ0YyV0NoNmNlV0hObWlpTENudEN5emgtZExOTDcxRl92SXBvd2I4bFpZc1g2TUVMaXExM05GekIwcW9YQ2ZnUE4wcHpPQzF4MXBESThrVENQc1ZSdXZwR3J4VVp1QUtLUHozdDh4VmoyWDdtbElwYw?oc=5",
+        "published": "2026-12-29T12:01:43Z"
+      },
+      {
+        "title": "Yale New Haven Health to pay $7M to settle multistate data breach investigation",
+        "outlet": "Hartford Business Journal",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOclVIdVlZWG1Dc21IWExVazZwWUhPX1ZYRmx1bmVndEZNc2FSZXFQRHlaMjVaODdJZ053akdzbjVfYjB3Zi13UXo4bklZR2VBdWJCRHlCczRfNkNqRnhZOFdwdFdHQzJ0ZjBweTV2OGg0d1NRR1lfWUlTcHpXb3g3YzZaMWdQY0pSM3o2RXctdUVKT3FldkZWOG1FY1FDczNIS3pKWE8xS3QtVDFfemFDVWw5VzJpb3M?oc=5",
+        "published": "2026-12-28T18:25:14Z"
       }
     ]
   },
@@ -176,7 +176,5 @@
       "url": "https://cybernews.com/security/millions-login-records-allegedly-stolen-from-roblox/"
     }
   ],
-  "errors": [
-    "news: HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
