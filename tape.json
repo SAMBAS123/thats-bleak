@@ -1,16 +1,24 @@
 {
-  "as_of": "2026-12-30T09:48:33Z",
+  "as_of": "2026-12-30T17:56:52Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
     "api": "https://haveibeenpwned.com/api/v3/breaches",
-    "catalog_total": 1067,
-    "breaches_2026": 107,
-    "pwn_2026": 585779121,
-    "added_2026": 132,
-    "added_7d": 4,
-    "added_30d": 11,
+    "catalog_total": 1068,
+    "breaches_2026": 108,
+    "pwn_2026": 594724527,
+    "added_2026": 133,
+    "added_7d": 5,
+    "added_30d": 12,
     "latest": [
+      {
+        "name": "Vail",
+        "title": "Vail Resorts",
+        "added": "2026-12-30T14:30:42Z",
+        "breach_date": "2026-12-01",
+        "pwn_count": 8945406,
+        "url": "https://haveibeenpwned.com/PwnedWebsites#Vail"
+      },
       {
         "name": "LeakedCx",
         "title": "Leaked.cx",
@@ -66,14 +74,6 @@
         "breach_date": "2026-12-03",
         "pwn_count": 330428,
         "url": "https://haveibeenpwned.com/PwnedWebsites#BreachForumsBreachedSt"
-      },
-      {
-        "name": "DoorDash2026",
-        "title": "DoorDash (2026)",
-        "added": "2026-12-07T06:46:10Z",
-        "breach_date": "2026-10-22",
-        "pwn_count": 273905108,
-        "url": "https://haveibeenpwned.com/PwnedWebsites#DoorDash2026"
       }
     ]
   },
@@ -83,16 +83,16 @@
     "hits_7d": 100,
     "latest": [
       {
+        "title": "Vendor Data Breach Early Detection Guide",
+        "outlet": "Recorded Future",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nMDBQRHNZNFRsTnlvZU9EWThzUWI1aFgwNk9tRVRyU1lCZTZlNEVkcDRBcTdvZ0c2akJ3bzNOemNwQU1kUlV1SVF4dktZaUJHVkhSQTl0UFBjZktPeXJCSGNGM0E?oc=5",
+        "published": "2026-12-30T08:57:47Z"
+      },
+      {
         "title": "Florida wildlife agency confirms recent data breach",
         "outlet": "Tallahassee Democrat",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWczZWJkSlJIQXBwaTd1MEdNXzlfYkN6aGVKVUtWdmdFM2pIVW5FM2FfRFh2TUtvWmowWlo4YWhzSHhLaDlYSlBWY25CQUtKc2NVSXpza3VZVEdjMGFGZk82dWhZRGZJN3pudjNzSzFYSU9DLXRGN0g2bVExa1Y4SlZFYzJJTkV1cElxY1FzUGNWWWJESVhpN3Jsb1YybjdkRW53czJrZk90Vk1mVlEyb0ViV2ZmRVJrNEktRA?oc=5",
         "published": "2026-12-29T00:22:00Z"
-      },
-      {
-        "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
-        "outlet": "SecurityWeek",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUXhPZFU3YWVCV3NkQklIdXVvQ2c2SnhwaTNBa2Y4QVdYMGdzRU9MakgtSDRJaTVXT3ZCd1RXM0dXQl9RMXh2MWxHekViYmx2amxoSTdlUXdTX01XLWJ5ZWVTclpoLUFYanFMVjdzR3ZoVWZBSnE5S0FQQXhJQW1GSmgzazJ4eW_SAYwBQVVfeXFMUGRhSFlSMFJZdE5vSnFYdVZlbk4teTVBZmxlc3Rha21NUk1EbW9INnVPdUw4RDdWR2pZcy1DVjFfaG9YMUJDblh1TGxHVEtwd1R3Z3o4bFoxejU1WGhZWUdkVklMc3VOXzBYR3ZLMUczb1hoYmxuVmRLZ0N3RDRqbDE3UkNteWpLXzVyT2s?oc=5",
-        "published": "2026-12-30T07:23:20Z"
       },
       {
         "title": "OhioHealth Data Breach Affects 3 Million Individuals",
@@ -101,10 +101,10 @@
         "published": "2026-12-29T17:06:05Z"
       },
       {
-        "title": "How to Detect a Vendor Breach Before Your Vendor Tells You​​ ​",
-        "outlet": "Recorded Future",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Kc3Z5VHBtWmY1OE5mSzFNWl9ZQVFkLUNvQ2JZSFMwYVphWjNMNlZSb3N2cm5IcWtITXlIUnNucVpyT2thTlVKVjN2QldpcWFUbTVEUm84QlpHMy0zeU5Ra1dkeUwwNHdN?oc=5",
-        "published": "2026-12-29T20:39:07Z"
+        "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+        "outlet": "SecurityWeek",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUXhPZFU3YWVCV3NkQklIdXVvQ2c2SnhwaTNBa2Y4QVdYMGdzRU9MakgtSDRJaTVXT3ZCd1RXM0dXQl9RMXh2MWxHekViYmx2amxoSTdlUXdTX01XLWJ5ZWVTclpoLUFYanFMVjdzR3ZoVWZBSnE5S0FQQXhJQW1GSmgzazJ4eW_SAYwBQVVfeXFMUGRhSFlSMFJZdE5vSnFYdVZlbk4teTVBZmxlc3Rha21NUk1EbW9INnVPdUw4RDdWR2pZcy1DVjFfaG9YMUJDblh1TGxHVEtwd1R3Z3o4bFoxejU1WGhZWUdkVklMc3VOXzBYR3ZLMUczb1hoYmxuVmRLZ0N3RDRqbDE3UkNteWpLXzVyT2s?oc=5",
+        "published": "2026-12-30T07:23:20Z"
       },
       {
         "title": "Yale New Haven Health to pay $7 million in data breach settlement",
@@ -119,16 +119,16 @@
         "published": "2026-12-23T20:59:00Z"
       },
       {
-        "title": "What is a Data Breach? Costs, Causes, and How to Respond",
-        "outlet": "ESET",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX2xVUVIxMGprZHV3UWU5MXhDT25JNlNKZ0YyV0NoNmNlV0hObWlpTENudEN5emgtZExOTDcxRl92SXBvd2I4bFpZc1g2TUVMaXExM05GekIwcW9YQ2ZnUE4wcHpPQzF4MXBESThrVENQc1ZSdXZwR3J4VVp1QUtLUHozdDh4VmoyWDdtbElwYw?oc=5",
-        "published": "2026-12-29T12:01:43Z"
-      },
-      {
         "title": "Yale New Haven Health to pay $7M to settle multistate data breach investigation",
         "outlet": "Hartford Business Journal",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOclVIdVlZWG1Dc21IWExVazZwWUhPX1ZYRmx1bmVndEZNc2FSZXFQRHlaMjVaODdJZ053akdzbjVfYjB3Zi13UXo4bklZR2VBdWJCRHlCczRfNkNqRnhZOFdwdFdHQzJ0ZjBweTV2OGg0d1NRR1lfWUlTcHpXb3g3YzZaMWdQY0pSM3o2RXctdUVKT3FldkZWOG1FY1FDczNIS3pKWE8xS3QtVDFfemFDVWw5VzJpb3M?oc=5",
         "published": "2026-12-28T18:25:14Z"
+      },
+      {
+        "title": "Before Orlando Health cyberattack, extortion group executed data breach, lawsuit says",
+        "outlet": "WKMG",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZG9GMF9PUU04T3ZYVHJ1ZGQxRjh6cXNVVHh5dHNGLWNRbThJWGxPdkRBZGZoeXEwN2lyTUdZWVVOcGc0Vm9Pbk0yZGlMZnB5ZjFFWV82SmRCejk4b2FwTVFaYURWV2hPMVRBVHB3Mjlibk81OG5jUHkyZjl1RjBPVUZDUUNwT0hjenRobi1ZSWlMaEhld0h3S05rcF83X1E2SVJUV2ZaSzV0OC16MVcwWFIwOWk2YzFDamFfR0w3cmtQTFhlaHJMY0lkS2RodDNP?oc=5",
+        "published": "2026-12-24T19:00:43Z"
       }
     ]
   },
