@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30T17:56:52Z",
+  "as_of": "2026-12-30T23:57:18Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -8,7 +8,7 @@
     "breaches_2026": 108,
     "pwn_2026": 594724527,
     "added_2026": 133,
-    "added_7d": 5,
+    "added_7d": 4,
     "added_30d": 12,
     "latest": [
       {
@@ -89,10 +89,10 @@
         "published": "2026-12-30T08:57:47Z"
       },
       {
-        "title": "Florida wildlife agency confirms recent data breach",
-        "outlet": "Tallahassee Democrat",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWczZWJkSlJIQXBwaTd1MEdNXzlfYkN6aGVKVUtWdmdFM2pIVW5FM2FfRFh2TUtvWmowWlo4YWhzSHhLaDlYSlBWY25CQUtKc2NVSXpza3VZVEdjMGFGZk82dWhZRGZJN3pudjNzSzFYSU9DLXRGN0g2bVExa1Y4SlZFYzJJTkV1cElxY1FzUGNWWWJESVhpN3Jsb1YybjdkRW53czJrZk90Vk1mVlEyb0ViV2ZmRVJrNEktRA?oc=5",
-        "published": "2026-12-29T00:22:00Z"
+        "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+        "outlet": "SecurityWeek",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUXhPZFU3YWVCV3NkQklIdXVvQ2c2SnhwaTNBa2Y4QVdYMGdzRU9MakgtSDRJaTVXT3ZCd1RXM0dXQl9RMXh2MWxHekViYmx2amxoSTdlUXdTX01XLWJ5ZWVTclpoLUFYanFMVjdzR3ZoVWZBSnE5S0FQQXhJQW1GSmgzazJ4eW_SAYwBQVVfeXFMUGRhSFlSMFJZdE5vSnFYdVZlbk4teTVBZmxlc3Rha21NUk1EbW9INnVPdUw4RDdWR2pZcy1DVjFfaG9YMUJDblh1TGxHVEtwd1R3Z3o4bFoxejU1WGhZWUdkVklMc3VOXzBYR3ZLMUczb1hoYmxuVmRLZ0N3RDRqbDE3UkNteWpLXzVyT2s?oc=5",
+        "published": "2026-12-30T07:23:20Z"
       },
       {
         "title": "OhioHealth Data Breach Affects 3 Million Individuals",
@@ -101,10 +101,10 @@
         "published": "2026-12-29T17:06:05Z"
       },
       {
-        "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
-        "outlet": "SecurityWeek",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUXhPZFU3YWVCV3NkQklIdXVvQ2c2SnhwaTNBa2Y4QVdYMGdzRU9MakgtSDRJaTVXT3ZCd1RXM0dXQl9RMXh2MWxHekViYmx2amxoSTdlUXdTX01XLWJ5ZWVTclpoLUFYanFMVjdzR3ZoVWZBSnE5S0FQQXhJQW1GSmgzazJ4eW_SAYwBQVVfeXFMUGRhSFlSMFJZdE5vSnFYdVZlbk4teTVBZmxlc3Rha21NUk1EbW9INnVPdUw4RDdWR2pZcy1DVjFfaG9YMUJDblh1TGxHVEtwd1R3Z3o4bFoxejU1WGhZWUdkVklMc3VOXzBYR3ZLMUczb1hoYmxuVmRLZ0N3RDRqbDE3UkNteWpLXzVyT2s?oc=5",
-        "published": "2026-12-30T07:23:20Z"
+        "title": "Data breach exposes Oregon behavioral health records",
+        "outlet": "KPTV",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWWdQWWd5blZhZjJobFBha3pkczlGX1MxS0xJQWl0SEpKR1d3SjduRzRnWXYtRWNLa3RVM3JxZ1A4cm9rWVpUWnlCOEJJRkZiWDhFcWZQME9TUHBfUU1CVDJPU29pLUhaM1lYU2NZblhiWlRhS3RvVFpxQjRIal8xa3pXelRmdW16YWUyblJR?oc=5",
+        "published": "2026-12-30T20:02:00Z"
       },
       {
         "title": "Yale New Haven Health to pay $7 million in data breach settlement",
@@ -113,16 +113,16 @@
         "published": "2026-12-28T16:53:00Z"
       },
       {
-        "title": "Lexington computer network data breach forwarded to FBI for potential investigation",
-        "outlet": "WKYT",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNnBOVVVWSWZmcTdSR3RjYlEtOWZ6ejJkZWlVTGlnUUhlQ1pOTFBLOHVZb0dUdWd6Q2l2Z0FGbU12bWlLUVZKd05makNzNHVIR2x3NGlHNUpHOS13WlN0X1AyUzdhdm5yd3NKTkR6RmlWUmZGS0VTV283YUJvLTNVSzNWZUNpSWpHM0NpR0ZVd1ZtZzV5QVZqTjlnVlhIb0tLaVFveDZ3YXF2ZHEtVVHSAcIBQVVfeXFMTmNGQkVwaTRXQWhUTFg0U1ZKOFU0ZUJ5T3VPYk83akVKdDlHYjJJWVd6Zko1U2U2MEZpczhSTGhuLXBMNW1yckVRT0xhSF9oWDA5cktXNlh2WW9pWnhmTDVRUWlHNTVYZ3JaU3lqbjdUbjdLRzkyOW9oNXZpQm9RcFRKNW5XNUVTVUU4OEJzanhZb3ZBUnVhR2h4RS1BQS1WVXpSYVFpRlF3VnZrbWEtTHh4bkdWYjZvclpHai1JZmNBWGc?oc=5",
-        "published": "2026-12-23T20:59:00Z"
-      },
-      {
         "title": "Yale New Haven Health to pay $7M to settle multistate data breach investigation",
         "outlet": "Hartford Business Journal",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOclVIdVlZWG1Dc21IWExVazZwWUhPX1ZYRmx1bmVndEZNc2FSZXFQRHlaMjVaODdJZ053akdzbjVfYjB3Zi13UXo4bklZR2VBdWJCRHlCczRfNkNqRnhZOFdwdFdHQzJ0ZjBweTV2OGg0d1NRR1lfWUlTcHpXb3g3YzZaMWdQY0pSM3o2RXctdUVKT3FldkZWOG1FY1FDczNIS3pKWE8xS3QtVDFfemFDVWw5VzJpb3M?oc=5",
         "published": "2026-12-28T18:25:14Z"
+      },
+      {
+        "title": "Schumer calls for AI guardrails after Google data breach",
+        "outlet": "The Hill",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xWkhnSkNmRm9NLThLaHExak9QX1V3UVhhMF9Qd2NGckozQ1c1RzdkejgyUWthdlhvTlZXMzAwZkQ0M1hMbm5kUVJNVE55Ym9FelUtTkZNcGRtTDd2TUJ3UXNzNGVPYlRBY2w3MlRpM1ZhWVpseG00US1XaldNWTDSAYQBQVVfeXFMTTNXYndQQy1PMldySHh0RmVWS3ZZNWstY1ljbXRwTFdlY1VUckFSdWhuSVhyT2xNWGFsNElqVmJWUVNkUDJfT1hxSERNODU2QkRxUzkwMnl3enJXV1Y1XzhSRDFsa0hndTg0RkIxcG9wUmZqdEJ4SnFqYnd0OGQ5aE1YNjI2?oc=5",
+        "published": "2026-12-30T22:21:00Z"
       },
       {
         "title": "Before Orlando Health cyberattack, extortion group executed data breach, lawsuit says",
