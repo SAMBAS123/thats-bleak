@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31T07:11:55Z",
+  "as_of": "2026-12-31T15:40:39Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -89,16 +89,16 @@
         "published": "2026-12-30T08:57:47Z"
       },
       {
+        "title": "Baylor Scott & White Health data breach affects almost 8 million Texans",
+        "outlet": "KERA News Breakthroughs",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY0hwd1FHWnNydEZ3SFA4akJoTloxVGVsZ09jWnJJRVNfQWdTelRwM0g2emljYVJIMzhtM2FzbUU0LTBRMmx3UTNXZFp1c2YxMDE0TUtQbmQ0MFE2S0RTZm1KVzFtU2I0cnN2NU1aMUVhVWdLNVR3Wm1BNDVLMWNyU0taM1JwZlNra3FtX2pqSXJXSzB1dVJ2RGF5ZHhoQmg0STF0VQ?oc=5",
+        "published": "2026-12-31T14:11:15Z"
+      },
+      {
         "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
         "outlet": "SecurityWeek",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUXhPZFU3YWVCV3NkQklIdXVvQ2c2SnhwaTNBa2Y4QVdYMGdzRU9MakgtSDRJaTVXT3ZCd1RXM0dXQl9RMXh2MWxHekViYmx2amxoSTdlUXdTX01XLWJ5ZWVTclpoLUFYanFMVjdzR3ZoVWZBSnE5S0FQQXhJQW1GSmgzazJ4eW_SAYwBQVVfeXFMUGRhSFlSMFJZdE5vSnFYdVZlbk4teTVBZmxlc3Rha21NUk1EbW9INnVPdUw4RDdWR2pZcy1DVjFfaG9YMUJDblh1TGxHVEtwd1R3Z3o4bFoxejU1WGhZWUdkVklMc3VOXzBYR3ZLMUczb1hoYmxuVmRLZ0N3RDRqbDE3UkNteWpLXzVyT2s?oc=5",
         "published": "2026-12-30T07:23:20Z"
-      },
-      {
-        "title": "Florida wildlife agency confirms recent data breach",
-        "outlet": "Tallahassee Democrat",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWczZWJkSlJIQXBwaTd1MEdNXzlfYkN6aGVKVUtWdmdFM2pIVW5FM2FfRFh2TUtvWmowWlo4YWhzSHhLaDlYSlBWY25CQUtKc2NVSXpza3VZVEdjMGFGZk82dWhZRGZJN3pudjNzSzFYSU9DLXRGN0g2bVExa1Y4SlZFYzJJTkV1cElxY1FzUGNWWWJESVhpN3Jsb1YybjdkRW53czJrZk90Vk1mVlEyb0ViV2ZmRVJrNEktRA?oc=5",
-        "published": "2026-12-29T00:22:00Z"
       },
       {
         "title": "Florida faces third data breach this year",
