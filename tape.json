@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01T02:04:13Z",
+  "as_of": "2027-01-01T10:08:21Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -9,7 +9,7 @@
     "pwn_2026": 594724527,
     "added_2026": 133,
     "added_7d": 3,
-    "added_30d": 12,
+    "added_30d": 10,
     "latest": [
       {
         "name": "Vail",
@@ -95,16 +95,16 @@
         "published": "2026-12-30T07:23:20Z"
       },
       {
-        "title": "Florida wildlife agency confirms recent data breach",
-        "outlet": "Tallahassee Democrat",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWczZWJkSlJIQXBwaTd1MEdNXzlfYkN6aGVKVUtWdmdFM2pIVW5FM2FfRFh2TUtvWmowWlo4YWhzSHhLaDlYSlBWY25CQUtKc2NVSXpza3VZVEdjMGFGZk82dWhZRGZJN3pudjNzSzFYSU9DLXRGN0g2bVExa1Y4SlZFYzJJTkV1cElxY1FzUGNWWWJESVhpN3Jsb1YybjdkRW53czJrZk90Vk1mVlEyb0ViV2ZmRVJrNEktRA?oc=5",
-        "published": "2026-12-29T00:22:00Z"
-      },
-      {
         "title": "Basecamp Just Had a Data Breach. I Wish More Companies Would Respond This Way",
         "outlet": "Inc.com",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeUZaRFRkNWNfWGxvaDRkWFFEWWdrZnk4V3o4anNXU0Q5Y1lHQTRlMDdLTGpqZ1AwMGcxY3c4ck1pOGZ5MEVhSFZKNldTTmZhMjhYVFg3SkRTMW5Ra05JYU1KYXlncHl2VWc0dmRobGU0R0RTR2JSV3Q3cWRPVF80WWQ3dkJYeHFxcVdOQnB0TDlySEM3WXVKeWM3ZTN4dFVpT0M1UF9jb290RWh0OV8yZVd1cFE3WkU?oc=5",
         "published": "2026-12-31T18:44:58Z"
+      },
+      {
+        "title": "Florida wildlife agency confirms recent data breach",
+        "outlet": "Tallahassee Democrat",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWczZWJkSlJIQXBwaTd1MEdNXzlfYkN6aGVKVUtWdmdFM2pIVW5FM2FfRFh2TUtvWmowWlo4YWhzSHhLaDlYSlBWY25CQUtKc2NVSXpza3VZVEdjMGFGZk82dWhZRGZJN3pudjNzSzFYSU9DLXRGN0g2bVExa1Y4SlZFYzJJTkV1cElxY1FzUGNWWWJESVhpN3Jsb1YybjdkRW53czJrZk90Vk1mVlEyb0ViV2ZmRVJrNEktRA?oc=5",
+        "published": "2026-12-29T00:22:00Z"
       },
       {
         "title": "Florida faces third data breach this year",
@@ -113,16 +113,16 @@
         "published": "2026-12-30T22:25:00Z"
       },
       {
+        "title": "Apache Software Foundation data breach exposed backups and credentials",
+        "outlet": "CSO Online",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcEFVOUx5WmNhb2R3bk8zN1lZQ1R0dVZRNEJJTjVUTjRoSzktS3hybGFNX3ZHRl9jZlZmRmxEZG9JdUFrS2ZISHZ1ZW9QeWtfWjJTZjJfczJ0NmhHb0dqenR5c19UdHMwaDhzSjRib01WSHFlakszaUhuUnRwMzNSak42VV9kamRCdTQxcVo3TG5XTHVlWG5GaTV4MjV2MXFtZ25CM3dXTXd4SDJDZVJMeG9sdy1DNzEx?oc=5",
+        "published": "2026-12-31T20:44:50Z"
+      },
+      {
         "title": "Data breach exposes Oregon behavioral health records",
         "outlet": "KPTV",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWWdQWWd5blZhZjJobFBha3pkczlGX1MxS0xJQWl0SEpKR1d3SjduRzRnWXYtRWNLa3RVM3JxZ1A4cm9rWVpUWnlCOEJJRkZiWDhFcWZQME9TUHBfUU1CVDJPU29pLUhaM1lYU2NZblhiWlRhS3RvVFpxQjRIal8xa3pXelRmdW16YWUyblJR?oc=5",
         "published": "2026-12-30T20:02:00Z"
-      },
-      {
-        "title": "Baylor Scott & White Health Data Breach May Affect Almost 8.78M Individuals",
-        "outlet": "The HIPAA Journal",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xM1dsVF8yMGtYamh6T2JfZEtmdHRlOVdqTkdvaFVzZ2FJa2F0NTRJZVA2a292RVdQUHMyTHJGZkJmam9oMlFrUlFGelBJM1pLTEcyS3RaU1Baa0xuc2JxMHFfUFl2SEU3M3RINjQxUmppRDJXN2c?oc=5",
-        "published": "2026-12-31T13:16:50Z"
       },
       {
         "title": "Data breach hits platform running Colorado Springs data center survey",
