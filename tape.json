@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-02T00:02:44Z",
+  "as_of": "2027-01-02T06:59:16Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -101,6 +101,12 @@
         "published": "2026-12-29T12:01:43Z"
       },
       {
+        "title": "Apache Software Foundation data breach exposed backups and credentials",
+        "outlet": "CSO Online",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcEFVOUx5WmNhb2R3bk8zN1lZQ1R0dVZRNEJJTjVUTjRoSzktS3hybGFNX3ZHRl9jZlZmRmxEZG9JdUFrS2ZISHZ1ZW9QeWtfWjJTZjJfczJ0NmhHb0dqenR5c19UdHMwaDhzSjRib01WSHFlakszaUhuUnRwMzNSak42VV9kamRCdTQxcVo3TG5XTHVlWG5GaTV4MjV2MXFtZ25CM3dXTXd4SDJDZVJMeG9sdy1DNzEx?oc=5",
+        "published": "2026-12-31T20:44:50Z"
+      },
+      {
         "title": "Basecamp Just Had a Data Breach. I Wish More Companies Would Respond This Way",
         "outlet": "Inc.com",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeUZaRFRkNWNfWGxvaDRkWFFEWWdrZnk4V3o4anNXU0Q5Y1lHQTRlMDdLTGpqZ1AwMGcxY3c4ck1pOGZ5MEVhSFZKNldTTmZhMjhYVFg3SkRTMW5Ra05JYU1KYXlncHl2VWc0dmRobGU0R0RTR2JSV3Q3cWRPVF80WWQ3dkJYeHFxcVdOQnB0TDlySEM3WXVKeWM3ZTN4dFVpT0M1UF9jb290RWh0OV8yZVd1cFE3WkU?oc=5",
@@ -119,16 +125,10 @@
         "published": "2026-12-31T14:01:50Z"
       },
       {
-        "title": "Florida faces third data breach this year",
-        "outlet": "WCTV",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EWjlQUEkyejRXSnBIWmRXTEhjQm40REQ4RGtJaGZFbTBROUVJU0xKcng4alhPOEVLSTFpYm1OQjBQMTZSak5QTk1vdS1IMkFVTm5ZTTNfdHdWODAxX2xWTXFBVUs5RFpXTk5kLVA1NUFNQjRMZjRXWC1LblJsQQ?oc=5",
-        "published": "2026-12-30T22:25:00Z"
-      },
-      {
-        "title": "Apache Software Foundation data breach exposed backups and credentials",
-        "outlet": "CSO Online",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcEFVOUx5WmNhb2R3bk8zN1lZQ1R0dVZRNEJJTjVUTjRoSzktS3hybGFNX3ZHRl9jZlZmRmxEZG9JdUFrS2ZISHZ1ZW9QeWtfWjJTZjJfczJ0NmhHb0dqenR5c19UdHMwaDhzSjRib01WSHFlakszaUhuUnRwMzNSak42VV9kamRCdTQxcVo3TG5XTHVlWG5GaTV4MjV2MXFtZ25CM3dXTXd4SDJDZVJMeG9sdy1DNzEx?oc=5",
-        "published": "2026-12-31T20:44:50Z"
+        "title": "Data breach hits platform running Colorado Springs data center survey",
+        "outlet": "Colorado Springs Gazette",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc0lzeW9DOXMzN01fYmZGRHVSRGltcU5hOHRNOVl0WlJ6VmtTMWw1OHpLM1ctMGNmZ3EtanNhamJ4WjMtbXlrWXNSWE5DRnQydFdTOEdlNVJjUVlseVZPMEU0dzQwdzZHZTFPMnVZRzhERzl6Rmw2ZmFrd1dfVEp1dmdBZDZVZUNSYkRPYjctcC1hLXR6OFhuN2F3VDhBc0kzWXhF?oc=5",
+        "published": "2026-12-31T20:38:53Z"
       }
     ]
   },
