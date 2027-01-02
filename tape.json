@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-02T06:59:16Z",
+  "as_of": "2027-01-02T14:46:19Z",
   "token": null,
   "catalog": {
     "source": "https://haveibeenpwned.com/PwnedWebsites",
@@ -113,12 +113,6 @@
         "published": "2026-12-31T18:44:58Z"
       },
       {
-        "title": "Florida wildlife agency confirms recent data breach",
-        "outlet": "Tallahassee Democrat",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWczZWJkSlJIQXBwaTd1MEdNXzlfYkN6aGVKVUtWdmdFM2pIVW5FM2FfRFh2TUtvWmowWlo4YWhzSHhLaDlYSlBWY25CQUtKc2NVSXpza3VZVEdjMGFGZk82dWhZRGZJN3pudjNzSzFYSU9DLXRGN0g2bVExa1Y4SlZFYzJJTkV1cElxY1FzUGNWWWJESVhpN3Jsb1YybjdkRW53czJrZk90Vk1mVlEyb0ViV2ZmRVJrNEktRA?oc=5",
-        "published": "2026-12-29T00:22:00Z"
-      },
-      {
         "title": "MCBS Agrees to Pay $2.3 Million to Settle Data Breach Lawsuit",
         "outlet": "The HIPAA Journal",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2UUVaWlIwTC1JWXNoNmZzeUxEbllYRTJxVlhpUGhFVG1XTWFaUV9IQTd2VFBSdnVXUjJsNThtZG5TQ2M4YzBMX0FjMkxSX0JFY3BUdXNVUVU2MFp4QkhJTVlrX2wxeHNt?oc=5",
@@ -129,6 +123,12 @@
         "outlet": "Colorado Springs Gazette",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc0lzeW9DOXMzN01fYmZGRHVSRGltcU5hOHRNOVl0WlJ6VmtTMWw1OHpLM1ctMGNmZ3EtanNhamJ4WjMtbXlrWXNSWE5DRnQydFdTOEdlNVJjUVlseVZPMEU0dzQwdzZHZTFPMnVZRzhERzl6Rmw2ZmFrd1dfVEp1dmdBZDZVZUNSYkRPYjctcC1hLXR6OFhuN2F3VDhBc0kzWXhF?oc=5",
         "published": "2026-12-31T20:38:53Z"
+      },
+      {
+        "title": "Data breach exposes Oregon behavioral health records",
+        "outlet": "KPTV",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWWdQWWd5blZhZjJobFBha3pkczlGX1MxS0xJQWl0SEpKR1d3SjduRzRnWXYtRWNLa3RVM3JxZ1A4cm9rWVpUWnlCOEJJRkZiWDhFcWZQME9TUHBfUU1CVDJPU29pLUhaM1lYU2NZblhiWlRhS3RvVFpxQjRIal8xa3pXelRmdW16YWUyblJR?oc=5",
+        "published": "2026-12-30T20:02:00Z"
       }
     ]
   },
